@@ -1,0 +1,159 @@
+{
+  "id": "aceite-caja-automatica",
+  "titulo": "Cambio de aceite de caja automática, CVT o doble embrague",
+  "sistema": "transmision",
+  "pieza": "Aceite de caja automática",
+  "escena": "caja-automatica",
+  "dificultad": 3,
+  "tiempoMin": 90,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "requiere": {
+    "combustible": ["bencina", "diesel", "hibrido"],
+    "motivos": {
+      "electrico": "Los vehículos 100 % eléctricos no tienen caja automática: tienen un reductor de una velocidad con su propio aceite, que se revisa o cambia según el procedimiento del fabricante."
+    },
+    "caja": ["automatica", "cvt", "doble-embrague"],
+    "motivosCaja": {
+      "mecanica": "Esta versión tiene caja mecánica. Usa la guía de aceite de caja manual.",
+      "amt": "La caja automatizada (AMT) es una caja mecánica con un actuador que hace los cambios. Su aceite se cambia como el de una caja manual.",
+      "hibrida": "La transmisión híbrida (e-CVT o DHT) no es una caja automática común: lleva un aceite específico y un procedimiento propio del fabricante. Usa el manual de servicio.",
+      "reductor": "Los vehículos eléctricos tienen un reductor de una velocidad, no una caja automática."
+    }
+  },
+  "alternativas": ["aceite-caja-manual"],
+  "resumen": "Las cajas automáticas, CVT y de doble embrague trabajan con un aceite hidráulico muy específico que lubrica, enfría y además mueve los embragues y válvulas internas. Por eso el tipo exacto de aceite y el nivel final importan más que en una caja manual. En la mayoría de las cajas el vaciado saca solo una parte del aceite (una parte queda en el convertidor y en los conductos), así que un cambio completo puede necesitar dos o tres vaciados.",
+  "cuandoCambiar": [
+    "Según el plan del fabricante: muchas cajas entre 40.000 y 100.000 km. Algunas se venden como «de por vida», pero en uso exigente (ciudad, calor, remolque) conviene cambiarlo igual.",
+    "Las cajas de doble embrague con embragues en aceite suelen pedir cambio cada 60.000 km aprox.",
+    "Cambios bruscos, golpes al pasar a D o R, patinaje o demora en engranar.",
+    "Aceite oscuro, con olor a quemado o con partículas.",
+    "Después de comprar un auto usado sin historial de la caja."
+  ],
+  "herramientas": [
+    "Gata y caballetes, o elevador, con el auto nivelado",
+    "Llaves o dados para tapones (a veces Allen, Torx o cuadrado)",
+    "Bomba de llenado con manguera, o embudo largo si la caja tiene varilla",
+    "Jarro graduado para medir lo que sale",
+    "Termómetro infrarrojo o escáner que lea la temperatura del aceite de caja",
+    "Escáner para reiniciar adaptaciones o el contador de desgaste del aceite (según marca)"
+  ],
+  "repuestos": [
+    "Aceite del tipo EXACTO del manual o del tapón de la varilla (ejemplos: ATF WS, Dexron VI, Mercon LV, SP-IV, CVTF NS-3, HCF-2, aceite DSG). Compra un poco más de lo que vas a sacar.",
+    "Golillas nuevas para los tapones",
+    "Filtro y empaquetadura del cárter de la caja, si tu caja los lleva y el plan los pide"
+  ],
+  "seguridad": [
+    "El aceite de caja sale caliente: con la caja a temperatura de trabajo puede pasar de 40 °C. Usa guantes y lentes.",
+    "Nunca te metas bajo un auto sostenido solo por la gata: usa caballetes. El auto debe quedar nivelado para que el nivel sea correcto.",
+    "No mezcles tipos de aceite. Un ATF en una CVT, o un aceite genérico en una caja de doble embrague, puede dañarla en pocos kilómetros.",
+    "Si el aceite viene con limaduras metálicas o trozos de material de embrague, no sigas: la caja necesita diagnóstico."
+  ],
+  "torques": [
+    { "componente": "Tapón de vaciado", "valor": "según manual (muchos entre 20 y 50 N·m)", "verificar": true },
+    { "componente": "Tapón de nivel o llenado", "valor": "según manual", "verificar": true },
+    { "componente": "Pernos del cárter de la caja (si se baja)", "valor": "muy bajo, según manual (a menudo menos de 12 N·m)", "verificar": true }
+  ],
+  "pasos": [
+    {
+      "titulo": "Identifica la caja y el aceite exacto",
+      "detalle": [
+        "Confirma qué caja tiene el auto: {{caja|automática, CVT o de doble embrague}}. Mira la placa de la caja, el manual o la ficha del vehículo.",
+        "Busca el tipo de aceite exacto en el manual, en la tapa de la varilla o en la etiqueta del motor. Anota también la capacidad de un vaciado y la total.",
+        "Averigua cómo se revisa el nivel en esta caja: con varilla, o sin varilla por un tapón de nivel con tubo rebalse (cajas «selladas»)."
+      ],
+      "consejo": "Si la caja no tiene varilla, el nivel se revisa a una temperatura precisa. Sin escáner o termómetro no se puede dejar bien."
+    },
+    {
+      "titulo": "Lleva el aceite a temperatura y nivela el auto",
+      "detalle": [
+        "Maneja unos minutos o deja el motor en ralentí hasta que el aceite de caja llegue a temperatura de trabajo suave. Así sale más fácil y arrastra más suciedad.",
+        "Sube el auto y déjalo nivelado adelante y atrás, sobre caballetes o elevador.",
+        "Apaga el motor, pon P y freno de mano."
+      ]
+    },
+    {
+      "titulo": "Vacía el aceite viejo",
+      "detalle": [
+        "Pon el jarro graduado o un recipiente limpio bajo el tapón de vaciado.",
+        "Suelta el tapón y deja escurrir hasta que caiga gota a gota.",
+        "Si tu caja tiene filtro en el cárter y el plan pide cambiarlo, baja el cárter, cambia filtro y empaquetadura, y limpia los imanes."
+      ],
+      "advertencia": "El aceite puede salir caliente y con fuerza. Mantén la cara y las manos fuera del chorro."
+    },
+    {
+      "titulo": "Mide lo que salió y revisa el aceite",
+      "detalle": [
+        "Mide cuántos litros salieron: esa es la cantidad que vas a poner, no la capacidad total de la caja.",
+        "Mira color y olor. Rojo o ámbar oscuro es normal con uso. Negro, con olor a quemado o con partículas indica un problema.",
+        "Revisa el imán del tapón: un poco de lodo fino es normal; trozos o virutas no."
+      ]
+    },
+    {
+      "titulo": "Cierra el tapón de vaciado",
+      "detalle": [
+        "Limpia la rosca y pon golilla nueva.",
+        "Aprieta con llave de torque al valor del manual. Las roscas de caja suelen ser de aluminio: no te pases."
+      ]
+    },
+    {
+      "titulo": "Llena con la misma cantidad",
+      "detalle": [
+        "Llena por el tubo de la varilla o por el tapón de llenado, con la bomba o un embudo limpio.",
+        "Pon la misma cantidad que salió, del aceite exacto del manual.",
+        "Cierra el tapón de llenado sin apretarlo del todo si después vas a revisar nivel por ahí."
+      ]
+    },
+    {
+      "titulo": "Revisa el nivel en caliente",
+      "detalle": [
+        "Con el auto nivelado, enciende el motor y, pisando el freno, pasa la palanca por todas las posiciones (P, R, N, D) dejando unos segundos en cada una. Vuelve a P.",
+        "Con el motor en marcha y el aceite a la temperatura que indica el manual (muchas cajas piden entre 35 y 45 °C), revisa el nivel con la varilla o abriendo el tapón de nivel.",
+        "Con tapón de nivel: si escurre un hilo fino, está bien; espera a que pase a gotas y cierra. Si no sale nada, agrega de a poco hasta que escurra."
+      ],
+      "advertencia": "Revisar el nivel fuera del rango de temperatura indicado deja la caja con aceite de más o de menos."
+    },
+    {
+      "titulo": "Cierra, reinicia y prueba",
+      "detalle": [
+        "Aprieta el tapón de nivel o llenado al torque del manual.",
+        "Si la marca lo pide, reinicia con escáner las adaptaciones de la caja o el contador de desgaste del aceite.",
+        "Haz una prueba de ruta suave: los cambios deben entrar firmes y sin golpes. Revisa que no haya fugas.",
+        "Para un recambio más completo, repite el vaciado y llenado después de unos 100 a 200 km."
+      ]
+    }
+  ],
+  "variantes": [
+    {
+      "si": { "caja": "cvt" },
+      "nota": "Caja CVT: usa SOLO el aceite CVT que pide el fabricante (por ejemplo NS-2 o NS-3 en Nissan, HCF-2 en Honda, CVTF FE en Toyota). Un ATF común daña la correa o cadena metálica. Muchas CVT (Nissan, Renault) piden reiniciar con escáner el contador de deterioro del aceite al terminar.",
+      "pasos": {
+        "reemplazar": {
+          "0": {
+            "titulo": "Identifica la CVT y su aceite exacto",
+            "detalle": [
+              "Confirma que la caja es CVT: {{caja|automática CVT}}.",
+              "Busca en el manual el aceite CVT exacto. No sirve un ATF ni un aceite «multivehículo» que no diga expresamente que cumple esa norma CVT.",
+              "Averigua si la CVT tiene varilla o se revisa por tapón de nivel, y a qué temperatura."
+            ],
+            "consejo": "Las CVT son las más sensibles al tipo de aceite. Ante la duda, compra el aceite original de la marca."
+          }
+        }
+      }
+    },
+    {
+      "si": { "caja": "doble-embrague" },
+      "nota": "Caja de doble embrague: hay dos tipos. Las de embragues en aceite (por ejemplo DSG de 6 marchas y DSG de 7 marchas para motores grandes) llevan aceite y filtro que se cambian cada 60.000 km aprox. Las de embragues en seco (muchas de 7 marchas para motores chicos) solo llevan aceite de engranajes, con cambio poco frecuente. Confirma cuál tienes antes de comprar repuestos."
+    },
+    {
+      "si": { "vehiculo": { "traccion": ["Trasera o 4x4", "Trasera", "Trasera o integral", "Integral"] } },
+      "nota": "Tracción trasera, 4x4 o integral: los diferenciales y la caja de transferencia tienen su propio aceite, distinto del de la caja automática. Se cambian por separado."
+    }
+  ],
+  "fuentes": [
+    { "titulo": "AAA: servicio de aceite de caja automática", "url": "https://www.aaa.com/autorepair/articles/automatic-transmission-fluid-service" },
+    { "titulo": "Jalopnik: cómo se hace el servicio de cajas selladas", "url": "https://jalopnik.com/2205225/how-mechanics-service-sealed-transmissions/" },
+    { "titulo": "Valvoline: por qué una CVT usa un aceite distinto", "url": "https://shop.valvolineglobal.com/blog/cvt-fluid-101-why-a-cvt-transmission-uses-different-fluid" },
+    { "titulo": "Motor1: diferencias entre cajas de doble embrague en seco y en aceite", "url": "https://www.motor1.com/news/813847/dry-clutch-vs-wet-clutch-dct-differences/" }
+  ]
+}

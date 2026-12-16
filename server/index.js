@@ -24,6 +24,7 @@ function cargarDatos() {
     .map((f) => leerJson(path.join(dirGuias, f)));
     for (const v of vehiculos) {
     for (const mid of v.motores) if (!motores.some((m) => m.id === mid)) throw new Error(`Motor ${mid} de ${v.id} no existe en motores.json`);
+    for (const c of v.cajas || []) for (const mid of c.motores || []) if (!v.motores.includes(mid)) throw new Error(`Caja ${c.id} de ${v.id} usa un motor ajeno: ${mid}`);
   }
   return { sistemas, vehiculos, motores, guias };
 }
@@ -31,14 +32,20 @@ function cargarDatos() {
 const datos = cargarDatos();
 const motorPorId = (id) => datos.motores.find((m) => m.id === id);
 
-/** Contexto de vehículo y motor a partir de la consulta (?vehiculo=&motor=). */
-function contexto(vid, mid) {
+/** Cajas del vehículo que existen con ese motor (o todas si no hay motor elegido). */
+const cajasPara = (vehiculo, motor) => (vehiculo?.cajas || []).filter((c) => !motor || !c.motores || c.motores.includes(motor.id));
+
+/** Contexto de vehículo, motor y caja a partir de la consulta (?vehiculo=&motor=&caja=). */
+function contexto(vid, mid, cid) {
   const vehiculo = vid ? datos.vehiculos.find((v) => v.id === vid) : undefined;
   const motoresVehiculo = vehiculo ? vehiculo.motores.map(motorPorId) : [];
   let motor = mid ? motorPorId(mid) : undefined;
   if (motor && vehiculo && !vehiculo.motores.includes(motor.id)) motor = undefined;
   if (!motor && motoresVehiculo.length === 1) motor = motoresVehiculo[0];
-  return { vehiculo, motor, motoresVehiculo };
+  const cajasVehiculo = cajasPara(vehiculo, motor);
+  let caja = cid ? cajasVehiculo.find((c) => c.id === cid) : undefined;
+  if (!caja && cajasVehiculo.length === 1) caja = cajasVehiculo[0];
+  return { vehiculo, motor, motoresVehiculo, caja, cajasVehiculo };
 }
 
 /** Si la guía no aplica, la primera guía alternativa que sí aplica a este vehículo y motor. */
@@ -57,7 +64,7 @@ const resumenGuia = (g, ctx) => ({
   noAplica: ctx ? motivoNoAplica(g, ctx) : null,
   alternativa: alternativaDe(g, ctx),
   adaptada: ctx ? [...(g.variantes || []), ...Object.keys(g.notasVehiculo || {}).map((vid) => ({ si: { vehiculos: [vid] } }))]
-    .some((v) => cumple(v.si, ctx) && (v.si.vehiculos || v.si.vehiculo || ctx.motor)) : false,
+    .some((v) => cumple(v.si, ctx) && (v.si.vehiculos || v.si.vehiculo || v.si.caja || ctx.motor)) : false,
 });
 
 const app = express();
@@ -68,12 +75,14 @@ app.get('/api/sistemas', (_req, res) => res.json(datos.sistemas));
 app.get('/api/vehiculos', (_req, res) => res.json(datos.vehiculos.map((v) => ({ ...v, motores: v.motores.map(motorPorId) }))));
 app.get('/api/motores', (_req, res) => res.json(datos.motores));
 app.get('/api/vehiculos/:id', (req, res) => {
-  const ctx = contexto(req.params.id, req.query.motor);
+  const ctx = contexto(req.params.id, req.query.motor, req.query.caja);
   if (!ctx.vehiculo) return res.status(404).json({ error: 'Vehículo no encontrado' });
   res.json({
     ...ctx.vehiculo,
     motores: ctx.motoresVehiculo,
     motorElegido: ctx.motor?.id ?? null,
+    cajas: ctx.vehiculo.cajas || [],
+    cajaElegida: ctx.caja?.id ?? null,
     guias: datos.guias.map((g) => resumenGuia(g, ctx)),
   });
 });
@@ -81,7 +90,7 @@ app.get('/api/guias', (_req, res) => res.json(datos.guias.map((g) => resumenGuia
 app.get('/api/guias/:id', (req, res) => {
   const g = datos.guias.find((x) => x.id === req.params.id);
   if (!g) return res.status(404).json({ error: 'Guía no encontrada' });
-  const ctx = contexto(req.query.vehiculo, req.query.motor);
+  const ctx = contexto(req.query.vehiculo, req.query.motor, req.query.caja);
   res.json({ ...resolverGuia(g, ctx), alternativa: req.query.vehiculo ? alternativaDe(g, ctx) : null });
 });
 app.use('/api', (_req, res) => res.status(404).json({ error: 'Ruta no encontrada' }));

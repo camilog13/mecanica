@@ -1072,5 +1072,266 @@
     "cilindros": 4,
     "cilindradaCc": 1498,
     "distribucion": "correa"
+  },
+  {
+    "id": "toyota-1kr-fe",
+    "nombre": "1.0 1KR-FE",
+    "fabricante": "Toyota",
+    "combustible": "bencina",
+    "cilindros": 3,
+    "cilindradaCc": 998,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "toyota-1gr-fe",
+    "nombre": "4.0 V6 1GR-FE",
+    "fabricante": "Toyota",
+    "combustible": "bencina",
+    "cilindros": 6,
+    "cilindradaCc": 3956,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "toyota-m20a-fxs",
+    "nombre": "2.0 Hybrid M20A-FXS",
+    "fabricante": "Toyota",
+    "combustible": "hibrido",
+    "cilindros": 4,
+    "cilindradaCc": 1987,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "suzuki-j24b",
+    "nombre": "2.4 J24B",
+    "fabricante": "Suzuki",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 2393,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "chevrolet-14t",
+    "nombre": "1.4 Turbo",
+    "fabricante": "GM",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1399,
+    "distribucion": "correa"
+  },
+  {
+    "id": "hyundai-ioniq5-ev",
+    "nombre": "Eléctrico Ioniq 5",
+    "fabricante": "Hyundai",
+    "combustible": "electrico",
+    "cilindros": 0
+  },
+  {
+    "id": "kia-ev6-ev",
+    "nombre": "Eléctrico EV6",
+    "fabricante": "Kia",
+    "combustible": "electrico",
+    "cilindros": 0
+  },
+  {
+    "id": "nissan-vk56vd",
+    "nombre": "5.6 V8 VK56VD",
+    "fabricante": "Nissan",
+    "combustible": "bencina",
+    "cilindros": 8,
+    "cilindradaCc": 5552,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "mitsubishi-4a91",
+    "nombre": "1.5 4A91",
+    "fabricante": "Mitsubishi",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1499,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "mitsubishi-4b40",
+    "nombre": "1.5 Turbo 4B40",
+    "fabricante": "Mitsubishi",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1499,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "mazda-skyg-25t",
+    "nombre": "2.5 Skyactiv-G Turbo",
+    "fabricante": "Mazda",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 2488,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "ford-23-ecoboost",
+    "nombre": "2.3 EcoBoost",
+    "fabricante": "Ford",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 2261,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "vw-10-mpi",
+    "nombre": "1.0 MPI",
+    "fabricante": "Volkswagen",
+    "combustible": "bencina",
+    "cilindros": 3,
+    "cilindradaCc": 999,
+    "distribucion": "correa"
+  },
+  {
+    "id": "bmw-b58",
+    "nombre": "3.0 B58",
+    "fabricante": "BMW",
+    "combustible": "bencina",
+    "cilindros": 6,
+    "cilindradaCc": 2998,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "fca-13t",
+    "nombre": "1.3 Turbo T270",
+    "fabricante": "Stellantis",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1332,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "gwm-20t",
+    "nombre": "2.0 Turbo",
+    "fabricante": "Great Wall",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1967
+  },
+  {
+    "id": "chery-16t",
+    "nombre": "1.6 TGDI",
+    "fabricante": "Chery",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1598
+  },
+  {
+    "id": "mg-4-ev",
+    "nombre": "Eléctrico MG4",
+    "fabricante": "SAIC",
+    "combustible": "electrico",
+    "cilindros": 0
+  },
+  {
+    "id": "byd-seal-ev",
+    "nombre": "Eléctrico Seal",
+    "fabricante": "BYD",
+    "combustible": "electrico",
+    "cilindros": 0
+  },
+  {
+    "id": "jac-20-diesel",
+    "nombre": "2.0 CTI diésel",
+    "fabricante": "JAC",
+    "combustible": "diesel",
+    "cilindros": 4,
+    "cilindradaCc": 1999
+  },
+  {
+    "id": "jac-15t",
+    "nombre": "1.5 Turbo",
+    "fabricante": "JAC",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1499
+  },
+  {
+    "id": "geely-15t",
+    "nombre": "1.5 Turbo",
+    "fabricante": "Geely",
+    "combustible": "bencina",
+    "cilindros": 3,
+    "cilindradaCc": 1477
+  },
+  {
+    "id": "geely-15",
+    "nombre": "1.5",
+    "fabricante": "Geely",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1498
+  },
+  {
+    "id": "maxus-28-diesel",
+    "nombre": "2.8 diésel",
+    "fabricante": "SAIC",
+    "combustible": "diesel",
+    "cilindros": 4,
+    "cilindradaCc": 2771
+  },
+  {
+    "id": "dfsk-15t",
+    "nombre": "1.5 Turbo",
+    "fabricante": "DFSK",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1499
+  },
+  {
+    "id": "jlr-20-ingenium",
+    "nombre": "2.0 Ingenium P300",
+    "fabricante": "Jaguar Land Rover",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1997,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "mahindra-22-mhawk",
+    "nombre": "2.2 mHawk",
+    "fabricante": "Mahindra",
+    "combustible": "diesel",
+    "cilindros": 4,
+    "cilindradaCc": 2179
+  },
+  {
+    "id": "renault-m9r",
+    "nombre": "2.0 dCi M9R",
+    "fabricante": "Renault",
+    "combustible": "diesel",
+    "cilindros": 4,
+    "cilindradaCc": 1995,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "psa-12-puretech-t",
+    "nombre": "1.2 PureTech Turbo",
+    "fabricante": "Stellantis",
+    "combustible": "bencina",
+    "cilindros": 3,
+    "cilindradaCc": 1199,
+    "distribucion": "correa"
+  },
+  {
+    "id": "ford-20-ecoblue",
+    "nombre": "2.0 EcoBlue",
+    "fabricante": "Ford",
+    "combustible": "diesel",
+    "cilindros": 4,
+    "cilindradaCc": 1996
+  },
+  {
+    "id": "vw-20-tfsi-evo",
+    "nombre": "2.0 TFSI",
+    "fabricante": "Volkswagen",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1984,
+    "distribucion": "cadena"
   }
 ]

@@ -5,10 +5,13 @@ export interface Motor {
   cilindros: number; cilindradaCc?: number; distribucion?: string;
   ficha?: Record<string, Record<string, string>>; fuentes?: Fuente[];
 }
+export type TipoCaja = 'mecanica' | 'automatica' | 'cvt' | 'doble-embrague' | 'amt' | 'hibrida' | 'reductor';
+export interface Caja { id: string; tipo: TipoCaja; nombre: string; motores?: string[] }
 export interface Vehiculo {
   id: string; marca: string; modelo: string; generacion?: string;
   anios: [number, number?]; motores: Motor[]; traccion?: string;
   carroceria?: string; suspensionDelantera?: string; frenoTrasero?: 'tambor' | 'disco';
+  cajas?: Caja[];
 }
 export interface Torque { componente: string; valor: string; verificar: boolean }
 export interface Paso {
@@ -23,9 +26,12 @@ export interface Guia {
   herramientas: string[]; repuestos: string[]; seguridad: string[]; torques: Torque[];
   pasos: Paso[];
   notas?: string[]; noAplica?: string | null; alternativa?: { id: string; titulo: string } | null; necesitaMotor?: boolean; motor?: Motor | null;
+  caja?: Caja | null; necesitaCaja?: boolean;
 }
 export interface ResumenGuia {
   id: string; titulo: string; sistema: string; pieza: string; dificultad: 1 | 2 | 3;
   tiempoMin: number; estado: Guia['estado']; nPasos: number; noAplica?: string | null; alternativa?: { id: string; titulo: string } | null; adaptada?: boolean;
 }
-export type VehiculoConGuias = Vehiculo & { guias: ResumenGuia[]; motorElegido: string | null };
+export type VehiculoConGuias = Vehiculo & { guias: ResumenGuia[]; motorElegido: string | null; cajaElegida: string | null };
+/** Cajas que existen para ese motor (todas si aún no se elige motor). */
+export const cajasDe = (v: { cajas?: Caja[] } | undefined, motor?: string | null) => (v?.cajas ?? []).filter((c) => !motor || !c.motores || c.motores.includes(motor));

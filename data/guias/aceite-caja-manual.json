@@ -16,6 +16,17 @@
     ],
     "motivos": {
       "electrico": "Los vehículos 100 % eléctricos no tienen caja de cambios manual: tienen un reductor cuyo aceite, si se cambia, sigue el procedimiento del fabricante."
+    },
+    "caja": [
+      "mecanica",
+      "amt"
+    ],
+    "motivosCaja": {
+      "automatica": "Esta versión tiene caja automática. Usa la guía de aceite de caja automática.",
+      "cvt": "Esta versión tiene caja CVT, que usa un aceite CVT específico. Usa la guía de aceite de caja automática, CVT o doble embrague.",
+      "doble-embrague": "Esta versión tiene caja de doble embrague. Usa la guía de aceite de caja automática, CVT o doble embrague.",
+      "hibrida": "Los híbridos no tienen caja manual: llevan una transmisión propia (e-CVT o DHT) con aceite específico. Usa el manual de servicio.",
+      "reductor": "Los vehículos 100 % eléctricos no tienen caja de cambios manual: tienen un reductor cuyo aceite, si se cambia, sigue el procedimiento del fabricante."
     }
   },
   "resumen": "La caja de cambios manual tiene su propio aceite, distinto del aceite del motor. Se cambia con mucho menos frecuencia, pero con el tiempo pierde sus propiedades y los cambios se ponen duros. La regla de oro: antes de vaciar, asegúrate de que puedes abrir el tapón de llenado.",
@@ -122,9 +133,12 @@
     },
     {
       "si": {
-        "combustible": "hibrido"
+        "caja": "amt"
       },
-      "nota": "Los híbridos no tienen caja manual: llevan una transmisión propia (eCVT o similar) con aceite específico. Usa el manual de servicio."
+      "nota": "Caja automatizada (AMT): por dentro es una caja mecánica con un actuador que hace los cambios y maneja el embrague. El aceite se cambia igual que aquí. Al terminar, algunas marcas piden reaprender con escáner el punto de embrague y las posiciones de cambio."
     }
+  ],
+  "alternativas": [
+    "aceite-caja-automatica"
   ]
 }

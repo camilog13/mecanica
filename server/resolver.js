@@ -6,6 +6,8 @@
 //  - variantes: [{ si, nota, pasos }]          -> cambios para ciertos vehículos o motores
 //      si:    { vehiculos?, motores?, combustible?, cilindros?, vehiculo? } (todas deben cumplirse)
 //             vehiculo: { carroceria?, suspensionDelantera?, frenoTrasero?, traccion? } compara atributos del vehículo
+//             caja: ['mecanica', 'automatica', 'cvt', 'doble-embrague', 'amt', 'hibrida', 'reductor'] tipo de caja elegida
+//  - requiere.caja: [tipos] + requiere.motivosCaja: { tipo: texto } -> la guía solo aplica a esas cajas
 //  - excluyeSi: [{ si, motivo }]                -> no aplica cuando se cumple la condición
 //      pasos: { reemplazar?: { [indice]: Paso }, agregar?: [{ despuesDe, paso }], quitar?: [indice] }
 //  - textos con marcadores {{ruta|texto alternativo}} que se completan con la ficha del motor,
@@ -14,11 +16,17 @@
 const CAMPOS_MOTOR = ['combustible', 'cilindros'];
 const NOMBRE_COMBUSTIBLE = { bencina: 'bencina', diesel: 'diésel', hibrido: 'híbrido', electrico: 'eléctrico' };
 const combustibles = (lista) => lista.map((c) => NOMBRE_COMBUSTIBLE[c] || c).join(' o ');
+const NOMBRE_CAJA = {
+  mecanica: 'mecánica', automatica: 'automática con convertidor de par', cvt: 'CVT', 'doble-embrague': 'de doble embrague',
+  amt: 'mecánica automatizada', hibrida: 'híbrida', reductor: 'reductor de vehículo eléctrico',
+};
+const cajas = (lista) => lista.map((c) => NOMBRE_CAJA[c] || c).join(' o ');
 
 function cumple(si, ctx) {
   if (!si) return true;
   if (si.vehiculos && !si.vehiculos.includes(ctx.vehiculo?.id)) return false;
   if (si.motores && !si.motores.includes(ctx.motor?.id)) return false;
+  if (si.caja && !(Array.isArray(si.caja) ? si.caja : [si.caja]).includes(ctx.caja?.tipo)) return false;
   for (const [campo, esperado] of Object.entries(si.vehiculo || {})) {
     const valor = ctx.vehiculo?.[campo];
     if (valor === undefined) return false;
@@ -49,6 +57,14 @@ function motivoNoAplica(g, ctx) {
   if (g.requiere?.combustible && !ctx.motor && ctx.motoresVehiculo?.length) {
     const algunoSirve = ctx.motoresVehiculo.some((m) => g.requiere.combustible.includes(m.combustible));
     if (!algunoSirve) return `Ningún motor de este vehículo es a ${combustibles(g.requiere.combustible)}.`;
+  }
+  const pide = g.requiere?.caja;
+  if (pide && ctx.caja && !pide.includes(ctx.caja.tipo)) {
+    return g.requiere.motivosCaja?.[ctx.caja.tipo] || `Esta guía es para cajas ${cajas(pide)}. Este vehículo tiene caja ${cajas([ctx.caja.tipo])}.`;
+  }
+  if (pide && !ctx.caja && ctx.cajasVehiculo?.length && !ctx.cajasVehiculo.some((c) => pide.includes(c.tipo))) {
+    const tipos = [...new Set(ctx.cajasVehiculo.map((c) => c.tipo))];
+    return (tipos.length === 1 && g.requiere.motivosCaja?.[tipos[0]]) || `Este vehículo no tiene caja ${cajas(pide)}.`;
   }
   return null;
 }
@@ -109,7 +125,7 @@ function resolverGuia(g, ctx) {
   const torques = aplicadas.reduce((t, v) => (v.torques ? v.torques : t), g.torques);
 
   const ficha = ctx.motor?.ficha || {};
-  const datos = { ...ficha, motor: ctx.motor?.nombre, cilindros: ctx.motor?.cilindros, combustible: ctx.motor?.combustible };
+  const datos = { ...ficha, motor: ctx.motor?.nombre, cilindros: ctx.motor?.cilindros, combustible: ctx.motor?.combustible, caja: ctx.caja?.nombre };
 
   const { variantes: _v, notasVehiculo: _n, ...resto } = g;
   return completarProfundo(
@@ -121,6 +137,9 @@ function resolverGuia(g, ctx) {
       noAplica: motivoNoAplica(g, ctx),
       necesitaMotor: !ctx.motor && (ctx.motoresVehiculo?.length ?? 0) > 1,
       motor: ctx.motor ? { ...ctx.motor } : null,
+      caja: ctx.caja ? { ...ctx.caja } : null,
+      necesitaCaja: !ctx.caja && new Set((ctx.cajasVehiculo || []).map((c) => c.tipo)).size > 1
+        && (!!g.requiere?.caja || (g.variantes || []).some((v) => v.si?.caja)),
     },
     datos,
   );

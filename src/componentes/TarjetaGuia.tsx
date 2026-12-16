@@ -4,21 +4,21 @@ import { DIFICULTAD, conMotor, tiempo } from '../api';
 import type { ResumenGuia } from '../tipos';
 
 /** Fila de la lista de trabajos: pieza, dificultad, tiempo y pasos. */
-export default function TarjetaGuia({ g, vid, motor }: { g: ResumenGuia; vid?: string; motor?: string | null }) {
+export default function TarjetaGuia({ g, vid, motor, caja }: { g: ResumenGuia; vid?: string; motor?: string | null; caja?: string | null }) {
   if (g.noAplica) {
     return (
       <li className="fila fila--noaplica">
         <div className="fila__principal">
           <span className="fila__pieza">{g.pieza}</span>
           <span className="fila__motivo">{g.noAplica}</span>
-          {g.alternativa && vid && <Link className="fila__alt" to={conMotor(`/v/${vid}/guia/${g.alternativa.id}`, motor)}>Abrir la guía que corresponde</Link>}
+          {g.alternativa && vid && <Link className="fila__alt" to={conMotor(`/v/${vid}/guia/${g.alternativa.id}`, motor, caja)}>Abrir la guía que corresponde</Link>}
         </div>
       </li>
     );
   }
   return (
     <li className="fila">
-      <Link to={vid ? conMotor(`/v/${vid}/guia/${g.id}`, motor) : `/guia/${g.id}`} className="fila__enlace">
+      <Link to={vid ? conMotor(`/v/${vid}/guia/${g.id}`, motor, caja) : `/guia/${g.id}`} className="fila__enlace">
         <div className="fila__principal">
           <span className="fila__pieza">{g.pieza}</span>
           <span className="fila__titulo">{g.titulo}</span>

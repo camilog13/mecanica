@@ -25,6 +25,7 @@ import EscenaTermostato from './Termostato';
 import EscenaFiltroCombustible from './FiltroCombustible';
 import EscenaBieletas from './Bieletas';
 import EscenaCajaManual from './CajaManual';
+import EscenaCajaAutomatica from './CajaAutomatica';
 import EscenaLimpiaparabrisas from './Limpiaparabrisas';
 
 /** Registro de escenas animadas. Cada guía indica en su campo `escena` cuál usa. */
@@ -55,5 +56,6 @@ export const ESCENAS: Record<string, ComponentType<PropsEscena>> = {
   'filtro-combustible': EscenaFiltroCombustible,
   bieletas: EscenaBieletas,
   'caja-manual': EscenaCajaManual,
+  'caja-automatica': EscenaCajaAutomatica,
   limpiaparabrisas: EscenaLimpiaparabrisas,
 };

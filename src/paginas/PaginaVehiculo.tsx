@@ -1,20 +1,29 @@
 import { Link, useParams, useSearchParams } from 'react-router';
-import { CARROCERIA, COMBUSTIBLE, SUSPENSION, conMotor, rangoAnios, useApi } from '../api';
+import { CARROCERIA, COMBUSTIBLE, SUSPENSION, TIPO_CAJA, conMotor, rangoAnios, useApi } from '../api';
 import TarjetaGuia from '../componentes/TarjetaGuia';
 import FichaMotor from '../componentes/FichaMotor';
-import type { Sistema, VehiculoConGuias } from '../tipos';
+import { cajasDe, type Sistema, type VehiculoConGuias } from '../tipos';
 
 export default function PaginaVehiculo() {
   const { vid } = useParams();
   const [q, setQ] = useSearchParams();
   const motorQ = q.get('motor');
-  const { datos: v, error } = useApi<VehiculoConGuias>(conMotor(`/vehiculos/${vid}`, motorQ));
+  const cajaQ = q.get('caja');
+  const { datos: v, error } = useApi<VehiculoConGuias>(conMotor(`/vehiculos/${vid}`, motorQ, cajaQ));
   const { datos: sistemas = [] } = useApi<Sistema[]>('/sistemas');
   if (error) return <div className="vacio"><p>No encontramos ese vehículo.</p><Link className="boton" to="/">Elegir otro vehículo</Link></div>;
   if (!v) return <p className="cargando">Cargando vehículo…</p>;
 
   const motor = v.motores.find((m) => m.id === v.motorElegido);
-  const elegir = (id: string) => setQ((p) => { p.set('motor', id); return p; }, { replace: true });
+  const elegir = (id: string) => setQ((p) => {
+    p.set('motor', id);
+    // Si la caja elegida no existe con este motor, se quita para no mostrar una combinación imposible.
+    if (p.get('caja') && !cajasDe(v, id).some((c) => c.id === p.get('caja'))) p.delete('caja');
+    return p;
+  }, { replace: true });
+  const elegirCaja = (id: string) => setQ((p) => { p.set('caja', id); return p; }, { replace: true });
+  const cajas = cajasDe(v, v.motorElegido);
+  const caja = cajas.find((c) => c.id === v.cajaElegida);
   const grupos = sistemas.map((s) => {
     const todas = v.guias.filter((g) => g.sistema === s.id);
     // Si una guía no aplica pero hay otra que sí, se muestra solo la que sirve para este vehículo.
@@ -52,6 +61,19 @@ export default function PaginaVehiculo() {
           ))}
         </div>
         {motor && <FichaMotor motor={motor} compacta />}
+        {cajas.length > 0 && (
+          <div className="caja-elige">
+            <h3 id="caja-titulo" className="motor__titulo">{caja ? 'Caja de cambios' : 'Elige la caja de cambios'}</h3>
+            <div className="segmentos" role="radiogroup" aria-labelledby="caja-titulo">
+              {cajas.map((c) => (
+                <button key={c.id} role="radio" aria-checked={c.id === v.cajaElegida} className="segmento" onClick={() => elegirCaja(c.id)}>
+                  <span className="segmento__nombre">{TIPO_CAJA[c.tipo]}</span>
+                  <span className="segmento__detalle">{c.nombre}</span>
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
       </section>
 
       <nav className="sistemas-nav" aria-label="Sistemas">
@@ -65,7 +87,7 @@ export default function PaginaVehiculo() {
         <section key={s.id} id={`sis-${s.id}`} className="sistema">
           <h2 className="sistema__titulo">{s.nombre}</h2>
           <ul className="filas">
-            {guias.map((g) => <TarjetaGuia key={g.id} g={g} vid={v.id} motor={v.motorElegido} />)}
+            {guias.map((g) => <TarjetaGuia key={g.id} g={g} vid={v.id} motor={v.motorElegido} caja={v.cajaElegida} />)}
           </ul>
           {pendientes.length > 0 && <p className="sistema__pendientes">En preparación: {pendientes.join(', ')}.</p>}
         </section>

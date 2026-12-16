@@ -28,6 +28,16 @@ export const tiempo = (m: number) => (m < 60 ? `${m} min` : `${Math.floor(m / 60
 export const nombreVehiculo = (v: { marca: string; modelo: string }) => `${v.marca} ${v.modelo}`;
 export const rangoAnios = (a: [number, number?]) => `${a[0]} a ${a[1] ?? 'hoy'}`;
 export const COMBUSTIBLE = { bencina: 'Bencina', diesel: 'Diésel', hibrido: 'Híbrido', electrico: 'Eléctrico' } as const;
-export const CARROCERIA: Record<string, string> = { hatchback: 'Hatchback', sedan: 'Sedán', suv: 'SUV', pickup: 'Camioneta', van: 'Furgón o van' };
+export const CARROCERIA: Record<string, string> = { hatchback: 'Hatchback', sedan: 'Sedán', suv: 'SUV', pickup: 'Camioneta', van: 'Furgón o van', descapotable: 'Descapotable' };
 export const SUSPENSION: Record<string, string> = { mcpherson: 'McPherson', 'doble-horquilla': 'doble horquilla', 'eje-rigido': 'eje rígido', multibrazo: 'multibrazo' };
-export const conMotor = (ruta: string, motor?: string | null) => (motor ? `${ruta}?motor=${encodeURIComponent(motor)}` : ruta);
+export const TIPO_CAJA: Record<string, string> = {
+  mecanica: 'Mecánica', automatica: 'Automática', cvt: 'CVT', 'doble-embrague': 'Doble embrague',
+  amt: 'Automatizada', hibrida: 'Híbrida', reductor: 'Eléctrica',
+};
+/** Agrega a la ruta el motor y la caja elegidos, si los hay. */
+export const conMotor = (ruta: string, motor?: string | null, caja?: string | null) => {
+  const q = new URLSearchParams();
+  if (motor) q.set('motor', motor);
+  if (caja) q.set('caja', caja);
+  return q.size ? `${ruta}?${q}` : ruta;
+};

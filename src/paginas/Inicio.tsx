@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate } from 'react-router';
 import { COMBUSTIBLE, rangoAnios, useApi } from '../api';
-import type { Vehiculo } from '../tipos';
+import { cajasDe, type Vehiculo } from '../tipos';
 
 const CLAVE_RECIENTES = 'mecanica:recientes';
 export const recordarVehiculo = (id: string) => {
@@ -26,6 +26,7 @@ export default function Inicio() {
   const [vid, setVid] = useState('');
   const [anio, setAnio] = useState('');
   const [motor, setMotor] = useState('');
+  const [caja, setCaja] = useState('');
   const [busca, setBusca] = useState('');
   const ancho = useAncho();
   const navegar = useNavigate();
@@ -47,6 +48,7 @@ export default function Inicio() {
     if (anio) q.set('anio', anio);
     const m = motor || (elegido.motores.length === 1 ? elegido.motores[0].id : '');
     if (m) q.set('motor', m);
+    if (caja) q.set('caja', caja);
     navegar(`/v/${elegido.id}${q.size ? `?${q}` : ''}`);
   };
 
@@ -59,17 +61,19 @@ export default function Inicio() {
           {error && <p className="alerta">No se pudo cargar el catálogo. Revisa la conexión y vuelve a intentar.</p>}
           <form className="selector" aria-busy={cargando} onSubmit={(e) => { e.preventDefault(); ir(); }}>
             <Campo n={1} etiqueta="Marca" valor={marca} vacio="Elige la marca"
-              onCambio={(m) => { setMarca(m); setVid(''); setAnio(''); setMotor(''); }}
+              onCambio={(m) => { setMarca(m); setVid(''); setAnio(''); setMotor(''); setCaja(''); }}
               opciones={marcas.map((m) => ({ valor: m, texto: m }))} />
             <Campo n={2} etiqueta="Modelo" valor={vid} vacio="Elige el modelo" bloqueado={!marca ? 'Primero la marca' : ''}
-              onCambio={(id) => { setVid(id); setAnio(''); const v = vehiculos.find((x) => x.id === id); setMotor(v && v.motores.length === 1 ? v.motores[0].id : ''); }}
+              onCambio={(id) => { setVid(id); setAnio(''); const v = vehiculos.find((x) => x.id === id); const m = v && v.motores.length === 1 ? v.motores[0].id : ''; setMotor(m); const cs = cajasDe(v, m || null); setCaja(cs.length === 1 ? cs[0].id : ''); }}
               opciones={modelos.map((v) => ({ valor: v.id, texto: `${v.modelo} (${v.generacion}, ${rangoAnios(v.anios)})` }))} />
             <Campo n={3} etiqueta="Año" valor={anio} vacio="Elige el año" bloqueado={!elegido ? 'Primero el modelo' : ''} onCambio={setAnio}
               opciones={anios.map((a) => ({ valor: String(a), texto: String(a) }))} />
-            <Campo n={4} etiqueta="Motor" valor={motor} vacio="Elige el motor" bloqueado={!elegido ? 'Primero el modelo' : ''} onCambio={setMotor}
+            <Campo n={4} etiqueta="Motor" valor={motor} vacio="Elige el motor" bloqueado={!elegido ? 'Primero el modelo' : ''} onCambio={(m) => { setMotor(m); const cs = cajasDe(elegido, m || null); setCaja((c) => (cs.length === 1 ? cs[0].id : cs.some((x) => x.id === c) ? c : '')); }}
               opciones={(elegido?.motores ?? []).map((m) => ({ valor: m.id, texto: `${m.nombre}, ${COMBUSTIBLE[m.combustible].toLowerCase()}` }))} />
+            <Campo n={5} etiqueta="Caja" valor={caja} vacio="Elige la caja" bloqueado={!elegido ? 'Primero el modelo' : ''} onCambio={setCaja}
+              opciones={cajasDe(elegido, motor || null).map((c) => ({ valor: c.id, texto: c.nombre }))} />
             <button className="boton boton--grande selector__ir" disabled={!elegido}>Ver guías de este auto</button>
-            {!elegido && <p className="selector__ayuda">Con marca y modelo basta para empezar. El año y el motor afinan los datos.</p>}
+            {!elegido && <p className="selector__ayuda">Con marca y modelo basta para empezar. Año, motor y caja afinan los pasos y los datos.</p>}
           </form>
         </div>
       </section>

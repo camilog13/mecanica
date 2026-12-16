@@ -1,0 +1,125 @@
+{
+  "id": "pernos-rueda",
+  "titulo": "Revisión y apriete de pernos de rueda",
+  "sistema": "neumaticos",
+  "pieza": "Pernos de rueda",
+  "escena": "repuesto",
+  "dificultad": 1,
+  "tiempoMin": 20,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "resumen": "Los pernos o tuercas de rueda sujetan toda la carga del vehículo. Un perno flojo, con la rosca dañada o apretado de más puede terminar en una rueda suelta. Esta guía sirve para revisarlos, cambiar uno dañado y dar el torque correcto.",
+  "cuandoCambiar": [
+    "Después de cualquier trabajo con la rueda fuera: reapriete a los 50 a 100 km.",
+    "Perno o tuerca con la rosca dañada, oxidado o con el hexágono redondeado.",
+    "Ruido o vibración en una rueda."
+  ],
+  "herramientas": [
+    "Llave de ruedas",
+    "Llave de torque",
+    "Llave de la tuerca antirrobo (si tiene)",
+    "Escobilla de acero"
+  ],
+  "repuestos": [
+    "Perno o tuerca de rueda del tipo exacto (asiento cónico, esférico o plano)"
+  ],
+  "seguridad": [
+    "No uses llave de impacto para el apriete final: se pasa del torque y estira los espárragos.",
+    "No lubriques las roscas salvo que el manual lo indique: cambia el torque real."
+  ],
+  "torques": [
+    {
+      "componente": "Pernos o tuercas de rueda",
+      "valor": "90 a 140 N·m según vehículo",
+      "verificar": true
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "Tire Rack: instrucciones de rotación y montaje",
+      "url": "https://tirerack.com/tires/tiretech/techpage.jsp?techid=229"
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Asegura el auto",
+      "detalle": [
+        "Suelo plano, freno de mano y cambio puesto."
+      ],
+      "estadoEscena": 0
+    },
+    {
+      "titulo": "Revisa cada perno a la vista",
+      "detalle": [
+        "Busca pernos oxidados, roscas dañadas o hexágonos redondeados.",
+        "Si tiene perno antirrobo, confirma que la llave esté en el auto."
+      ],
+      "estadoEscena": 0
+    },
+    {
+      "titulo": "Suelta el perno dañado con la rueda en el suelo",
+      "detalle": [
+        "Afloja solo el que vas a cambiar."
+      ],
+      "estadoEscena": 2
+    },
+    {
+      "titulo": "Levanta si necesitas sacar la rueda",
+      "detalle": [
+        "Si el espárrago está dañado, hay que sacar la rueda y cambiarlo desde la maza: es trabajo de taller."
+      ],
+      "estadoEscena": 3
+    },
+    {
+      "titulo": "Cambia el perno o tuerca",
+      "detalle": [
+        "Limpia la rosca con escobilla y pon el perno nuevo del mismo tipo de asiento."
+      ],
+      "estadoEscena": 5
+    },
+    {
+      "titulo": "Aprieta en estrella con la llave de torque",
+      "detalle": [
+        "Siempre en estrella y en dos pasadas: primero a la mitad del torque y luego al torque final."
+      ],
+      "estadoEscena": 6
+    },
+    {
+      "titulo": "Da el torque final con el auto en el suelo",
+      "detalle": [
+        "Torque final al valor del manual y vuelve a revisar a los 50 a 100 km."
+      ],
+      "estadoEscena": 7
+    }
+  ],
+  "variantes": [
+    {
+      "si": {
+        "vehiculo": {
+          "marca": [
+            "Volkswagen",
+            "Audi",
+            "Skoda",
+            "BMW",
+            "Mercedes-Benz",
+            "Volvo",
+            "Peugeot",
+            "Citroën",
+            "Renault",
+            "Fiat",
+            "MG"
+          ]
+        }
+      },
+      "nota": "Este vehículo usa pernos que se atornillan en la maza (no tuercas sobre espárragos). Al montar la rueda, enrosca primero un perno arriba para alinearla. El asiento del perno puede ser esférico: no uses pernos cónicos de otra marca."
+    },
+    {
+      "si": {
+        "vehiculo": {
+          "carroceria": "pickup"
+        }
+      },
+      "nota": "Camioneta: las tuercas son más grandes y el torque es mayor que en un auto. Confírmalo en el manual."
+    }
+  ]
+}

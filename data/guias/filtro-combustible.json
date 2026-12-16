@@ -1,0 +1,136 @@
+{
+  "id": "filtro-combustible",
+  "titulo": "Cambio de filtro de combustible diésel",
+  "sistema": "filtros",
+  "pieza": "Filtro de combustible",
+  "escena": "filtro-combustible",
+  "dificultad": 2,
+  "tiempoMin": 45,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "requiere": {
+    "combustible": [
+      "diesel"
+    ],
+    "motivos": {
+      "bencina": "En la mayoría de los autos a bencina modernos el filtro de combustible va dentro del estanque, junto a la bomba, y no tiene cambio periódico. Revisa el plan de mantenimiento: si tu modelo tiene filtro externo, se cambia con el estanque despresurizado.",
+      "hibrido": "En los híbridos a bencina el filtro de combustible va dentro del estanque y no tiene cambio periódico.",
+      "electrico": "Los vehículos 100 % eléctricos no tienen filtro de combustible."
+    }
+  },
+  "resumen": "En los diésel el filtro de combustible es clave: retiene suciedad y separa el agua que puede traer el petróleo. El agua y la suciedad destruyen los inyectores y la bomba de alta presión, que son caros. Por eso el filtro se cambia según el plan y el agua se drena seguido.",
+  "cuandoCambiar": [
+    "Según el plan de mantenimiento (muchos diésel cada 20.000 a 40.000 km).",
+    "Se enciende la luz de agua en el combustible.",
+    "Pérdida de fuerza o tirones a carga alta.",
+    "Después de cargar combustible de dudosa calidad."
+  ],
+  "herramientas": [
+    "Llave para filtro o dados según el modelo",
+    "Recipiente y paños",
+    "Guantes de nitrilo y lentes"
+  ],
+  "repuestos": [
+    "Filtro de combustible para el {{motor|motor}} con sus anillos de goma"
+  ],
+  "seguridad": [
+    "No fumes ni trabajes cerca de chispas.",
+    "Trabaja con el motor frío: el sistema common rail trabaja a presiones muy altas y nunca se abre la parte de alta presión.",
+    "Limpieza total: una mota de tierra puede dañar un inyector."
+  ],
+  "torques": [
+    {
+      "componente": "Tapa o cartucho del filtro",
+      "valor": "según manual (muchas tapas plásticas: 25 N·m)",
+      "verificar": true
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "Kia: drenaje de agua del filtro de combustible diésel (manual del propietario)",
+      "url": "https://ownersmanual.kia.com/full_webhelp/PU/2024/en_RG/topics/chapter8_14_1.html"
+    },
+    {
+      "titulo": "Utah State University Extension: purgar aire de líneas y filtros diésel",
+      "url": "https://extension.usu.edu/smallfarms/research/bleeding-air-from-diesel-fuel-lines-and-filters.php"
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Ubica el filtro y limpia alrededor",
+      "detalle": [
+        "Suele ir en el vano del motor, en el chasis o cerca del estanque. Tiene un tapón de drenaje abajo y a veces una bomba manual arriba.",
+        "Limpia muy bien el exterior antes de abrir."
+      ],
+      "estadoEscena": 0
+    },
+    {
+      "titulo": "Drena el agua y el combustible",
+      "detalle": [
+        "Pon el recipiente bajo el tapón de drenaje y ábrelo.",
+        "Deja salir el combustible hasta que salga limpio y sin agua. Cierra el tapón."
+      ],
+      "estadoEscena": 1
+    },
+    {
+      "titulo": "Desconecta el sensor de agua",
+      "detalle": [
+        "Si el filtro tiene un sensor eléctrico abajo, desconéctalo antes de sacarlo."
+      ],
+      "estadoEscena": 2
+    },
+    {
+      "titulo": "Saca el filtro viejo",
+      "detalle": [
+        "Gira el filtro o la tapa a la izquierda. Si es tipo cartucho, saca el elemento de la carcasa.",
+        "Compara el filtro viejo con el nuevo."
+      ],
+      "estadoEscena": 3
+    },
+    {
+      "titulo": "Prepara y monta el filtro nuevo",
+      "detalle": [
+        "Moja los anillos de goma con petróleo limpio.",
+        "Si el manual lo permite, llena el filtro con petróleo limpio para facilitar el cebado.",
+        "Aprieta a mano o al torque indicado. Reconecta el sensor."
+      ],
+      "estadoEscena": 4
+    },
+    {
+      "titulo": "Purga el aire del sistema",
+      "detalle": [
+        "Bombea la bomba manual (pera o perilla) hasta que se ponga dura.",
+        "Si tu modelo no tiene bomba manual, da contacto varias veces sin arrancar para que la bomba eléctrica llene el filtro."
+      ],
+      "estadoEscena": 5,
+      "advertencia": "Nunca abras las cañerías de los inyectores para purgar en un common rail."
+    },
+    {
+      "titulo": "Arranca y revisa fugas",
+      "detalle": [
+        "Arranca: puede tardar un poco y tironear al principio.",
+        "Revisa que no haya fugas y que la luz de agua esté apagada."
+      ],
+      "estadoEscena": 6
+    }
+  ],
+  "variantes": [
+    {
+      "si": {
+        "motores": [
+          "toyota-1gd-ftv",
+          "toyota-2gd-ftv"
+        ]
+      },
+      "nota": "Motores Toyota GD: el filtro tiene bomba manual en la parte de arriba. Bombea hasta que se ponga dura antes de arrancar."
+    },
+    {
+      "si": {
+        "vehiculo": {
+          "carroceria": "pickup"
+        }
+      },
+      "nota": "Camioneta: en varias pickups el filtro va en el chasis, cerca de la cabina o del estanque. Revisa el manual antes de buscarlo en el motor."
+    }
+  ]
+}

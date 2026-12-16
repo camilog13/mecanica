@@ -1,0 +1,130 @@
+{
+  "id": "aceite-caja-manual",
+  "titulo": "Cambio de aceite de caja manual",
+  "sistema": "transmision",
+  "pieza": "Aceite de caja manual",
+  "escena": "caja-manual",
+  "dificultad": 2,
+  "tiempoMin": 60,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "requiere": {
+    "combustible": [
+      "bencina",
+      "diesel",
+      "hibrido"
+    ],
+    "motivos": {
+      "electrico": "Los vehículos 100 % eléctricos no tienen caja de cambios manual: tienen un reductor cuyo aceite, si se cambia, sigue el procedimiento del fabricante."
+    }
+  },
+  "resumen": "La caja de cambios manual tiene su propio aceite, distinto del aceite del motor. Se cambia con mucho menos frecuencia, pero con el tiempo pierde sus propiedades y los cambios se ponen duros. La regla de oro: antes de vaciar, asegúrate de que puedes abrir el tapón de llenado.",
+  "cuandoCambiar": [
+    "Según el plan del fabricante (muchas cajas entre 60.000 y 100.000 km, otras sin cambio programado).",
+    "Cambios duros o que raspan en frío.",
+    "Fuga de aceite por la caja.",
+    "Después de comprar un auto usado sin historial."
+  ],
+  "herramientas": [
+    "Gata y caballetes, con el auto nivelado",
+    "Llave o dado para los tapones (a veces cuadrado de 3/8 o 1/2, Allen o Torx)",
+    "Bomba de trasvasije o jeringa grande",
+    "Recipiente"
+  ],
+  "repuestos": [
+    "Aceite de caja del tipo exacto del manual (ejemplo: 75W-90 GL-4)",
+    "Golillas nuevas para los tapones"
+  ],
+  "seguridad": [
+    "El auto debe quedar nivelado: si queda inclinado, el nivel queda mal.",
+    "Usa solo el aceite que pide el manual: un aceite GL-5 en una caja que pide GL-4 puede dañar los sincronizadores."
+  ],
+  "torques": [
+    {
+      "componente": "Tapones de llenado y vaciado",
+      "valor": "según manual (muchos entre 30 y 50 N·m)",
+      "verificar": true
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "2CarPros: cómo hacer el servicio de una caja manual",
+      "url": "https://2carpros.com/articles/how-to-service-a-manual-transmission"
+    },
+    {
+      "titulo": "eBay Motors: cómo cambiar el aceite de caja manual",
+      "url": "https://www.ebay.com/motors/diy/how-manual-transmission-fluid"
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Confirma que tu caja es manual y nivela el auto",
+      "detalle": [
+        "Esta guía es solo para cajas manuales. Las automáticas usan otro aceite y otro procedimiento.",
+        "Levanta el auto parejo, adelante y atrás, sobre caballetes."
+      ],
+      "estadoEscena": 0
+    },
+    {
+      "titulo": "Suelta primero el tapón de llenado",
+      "detalle": [
+        "Está al costado de la caja, más arriba que el de vaciado.",
+        "Si no puedes soltarlo, no vacíes la caja: quedarías sin poder rellenarla."
+      ],
+      "estadoEscena": 1,
+      "advertencia": "Primero el tapón de llenado, después el de vaciado. Siempre."
+    },
+    {
+      "titulo": "Vacía el aceite viejo",
+      "detalle": [
+        "Pon el recipiente, saca el tapón de vaciado y deja escurrir.",
+        "Revisa el imán del tapón: una pasta fina gris es normal, trozos de metal no."
+      ],
+      "estadoEscena": 2
+    },
+    {
+      "titulo": "Cierra el tapón de vaciado",
+      "detalle": [
+        "Limpia el imán, pon golilla nueva y aprieta al torque."
+      ],
+      "estadoEscena": 3
+    },
+    {
+      "titulo": "Llena por el tapón de llenado",
+      "detalle": [
+        "Con la bomba, mete aceite nuevo por el orificio de llenado hasta que empiece a rebalsar.",
+        "En la mayoría de las cajas, ese es el nivel correcto."
+      ],
+      "estadoEscena": 4
+    },
+    {
+      "titulo": "Cierra el tapón de llenado y prueba",
+      "detalle": [
+        "Pon golilla nueva, aprieta al torque y limpia.",
+        "Prueba todos los cambios con el motor en marcha y en una vuelta corta."
+      ],
+      "estadoEscena": 5
+    }
+  ],
+  "variantes": [
+    {
+      "si": {
+        "vehiculo": {
+          "traccion": [
+            "Trasera o 4x4",
+            "Trasera",
+            "Trasera o integral",
+            "Integral"
+          ]
+        }
+      },
+      "nota": "Tracción trasera, 4x4 o integral: además de la caja hay diferenciales (y caja de transferencia en 4x4) con su propio aceite. Se cambian igual, siempre llenado antes que vaciado, con el aceite que pide cada uno."
+    },
+    {
+      "si": {
+        "combustible": "hibrido"
+      },
+      "nota": "Los híbridos no tienen caja manual: llevan una transmisión propia (eCVT o similar) con aceite específico. Usa el manual de servicio."
+    }
+  ]
+}

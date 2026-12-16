@@ -1,0 +1,139 @@
+{
+  "id": "bobinas-encendido",
+  "titulo": "Cambio de bobinas de encendido",
+  "sistema": "motor",
+  "pieza": "Bobinas de encendido",
+  "escena": "bujias",
+  "dificultad": 1,
+  "tiempoMin": 40,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "requiere": {
+    "combustible": [
+      "bencina",
+      "hibrido"
+    ],
+    "motivos": {
+      "diesel": "Los motores diésel no tienen bobinas de encendido: encienden por compresión.",
+      "electrico": "Los vehículos 100 % eléctricos no tienen bobinas de encendido."
+    }
+  },
+  "resumen": "En los motores modernos cada cilindro tiene su propia bobina montada sobre la bujía. Cuando una falla, el motor tirita, pierde fuerza y la luz del motor puede parpadear. El {{motor|motor}} tiene {{cilindros|varias}} bobinas; lo normal es cambiar solo la que falla, después de confirmarlo.",
+  "cuandoCambiar": [
+    "Motor que tirita en ralentí o tironea al acelerar.",
+    "Luz de motor encendida o parpadeando, con código de falla de encendido en un cilindro (P0301, P0302, etc.).",
+    "Bobina con grietas, marcas de quemado o aceite en el pozo de la bujía."
+  ],
+  "herramientas": [
+    "Escáner OBD2",
+    "Dados de 8 o 10 mm y extensión",
+    "Aire comprimido",
+    "Grasa dieléctrica"
+  ],
+  "repuestos": [
+    "Bobina de encendido para el {{motor|motor}}",
+    "Bujías si están en su kilometraje de cambio"
+  ],
+  "seguridad": [
+    "Trabaja con el motor frío y el contacto apagado.",
+    "No desconectes bobinas con el motor en marcha para \"probar\": se puede dañar la bobina o el catalizador."
+  ],
+  "torques": [
+    {
+      "componente": "Perno de fijación de la bobina",
+      "valor": "8 a 10 N·m",
+      "verificar": true
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "O'Reilly Auto Parts: cómo probar una bobina de encendido",
+      "url": "https://www.oreillyauto.com/how-to-hub/car-and-truck/how-to-test-an-ignition-coil-on-your-car"
+    },
+    {
+      "titulo": "Advance Auto Parts: cómo cambiar bobinas de encendido",
+      "url": "https://content.advanceautoparts.com/advice/how-tos/how-to-replace-ignition-coils"
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Lee el código de falla con el escáner",
+      "detalle": [
+        "Conecta el escáner y busca códigos P030X: el último número es el cilindro que falla (P0302 es el cilindro 2).",
+        "Anota el cilindro y borra los códigos."
+      ],
+      "estadoEscena": 0,
+      "herramientas": [
+        "Escáner OBD2"
+      ]
+    },
+    {
+      "titulo": "Confirma con la prueba de intercambio",
+      "detalle": [
+        "Con el motor frío, cambia la bobina sospechosa con la de un cilindro vecino.",
+        "Maneja o deja en ralentí hasta que vuelva el código. Si la falla se mudó al otro cilindro, la bobina está mala. Si se quedó en el mismo, revisa bujía o inyector."
+      ],
+      "estadoEscena": 3
+    },
+    {
+      "titulo": "Limpia alrededor de la bobina",
+      "detalle": [
+        "Sopla con aire la suciedad para que no caiga al pozo de la bujía."
+      ],
+      "estadoEscena": 1
+    },
+    {
+      "titulo": "Desconecta el conector",
+      "detalle": [
+        "Presiona la traba y tira del conector, nunca de los cables."
+      ],
+      "estadoEscena": 2
+    },
+    {
+      "titulo": "Saca el perno y la bobina",
+      "detalle": [
+        "Saca el perno y tira de la bobina hacia arriba girándola un poco.",
+        "Revisa si hay aceite en el pozo: indica que la empaquetadura de la tapa de válvulas está filtrando."
+      ],
+      "estadoEscena": 3
+    },
+    {
+      "titulo": "Monta la bobina nueva",
+      "detalle": [
+        "Pon una capa delgada de grasa dieléctrica dentro del capuchón.",
+        "Empuja hasta que calce sobre la bujía y aprieta el perno al torque."
+      ],
+      "estadoEscena": 9
+    },
+    {
+      "titulo": "Conecta, borra códigos y prueba",
+      "detalle": [
+        "Conecta hasta escuchar el clic, borra los códigos y prueba el motor en ralentí y en marcha."
+      ],
+      "estadoEscena": 10
+    }
+  ],
+  "variantes": [
+    {
+      "si": {
+        "combustible": "hibrido"
+      },
+      "nota": "Híbrido: el motor a bencina puede arrancar solo si el auto está en modo READY. Apaga el sistema por completo y deja la llave lejos antes de trabajar."
+    },
+    {
+      "si": {
+        "cilindros": [
+          6,
+          8
+        ]
+      },
+      "nota": "Motor V6 o V8: hay bobinas en las dos bancadas. Las de la bancada de atrás pueden requerir sacar el múltiple de admisión o tapas; confirma el número de cilindro en el manual antes de desarmar."
+    },
+    {
+      "si": {
+        "cilindros": 3
+      },
+      "nota": "Motor de 3 cilindros: los códigos van de P0301 a P0303."
+    }
+  ]
+}

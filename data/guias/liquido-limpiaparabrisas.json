@@ -1,0 +1,72 @@
+{
+  "id": "liquido-limpiaparabrisas",
+  "titulo": "Rellenar líquido limpiaparabrisas",
+  "sistema": "filtros",
+  "pieza": "Líquido limpiaparabrisas",
+  "escena": "limpiaparabrisas",
+  "dificultad": 1,
+  "tiempoMin": 10,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "resumen": "El depósito del limpiaparabrisas se rellena con líquido específico, que limpia mejor que el agua sola, no deja sarro y no se congela en invierno. Es el trabajo más simple del auto, pero conviene no confundir el depósito con el del refrigerante o el de frenos.",
+  "cuandoCambiar": [
+    "El chorro sale débil o no sale.",
+    "Aviso de nivel bajo en el tablero.",
+    "Antes de un viaje o del invierno."
+  ],
+  "herramientas": [
+    "Embudo"
+  ],
+  "repuestos": [
+    "Líquido limpiaparabrisas (concentrado o listo para usar)"
+  ],
+  "seguridad": [
+    "No uses detergente de loza: deja espuma y daña la pintura y las gomas.",
+    "No lo mezcles con refrigerante ni lo eches en otro depósito."
+  ],
+  "torques": [],
+  "fuentes": [],
+  "pasos": [
+    {
+      "titulo": "Ubica el depósito correcto",
+      "detalle": [
+        "Busca la tapa con el símbolo del parabrisas con un chorro de agua, normalmente azul o negra."
+      ],
+      "estadoEscena": 0
+    },
+    {
+      "titulo": "Prepara el líquido",
+      "detalle": [
+        "Si es concentrado, mézclalo con agua según la proporción del envase (más concentrado para zonas frías)."
+      ],
+      "estadoEscena": 1
+    },
+    {
+      "titulo": "Rellena con embudo",
+      "detalle": [
+        "Llena hasta el cuello del depósito, sin rebalsar."
+      ],
+      "estadoEscena": 2
+    },
+    {
+      "titulo": "Prueba los eyectores",
+      "detalle": [
+        "Acciona el limpiaparabrisas. Si el chorro sale desviado, apunta el eyector con una aguja fina."
+      ],
+      "estadoEscena": 3
+    }
+  ],
+  "variantes": [
+    {
+      "si": {
+        "vehiculo": {
+          "carroceria": [
+            "hatchback",
+            "suv"
+          ]
+        }
+      },
+      "nota": "Si tu vehículo tiene limpiaparabrisas trasero, normalmente usa el mismo depósito."
+    }
+  ]
+}

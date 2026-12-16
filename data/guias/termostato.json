@@ -1,0 +1,139 @@
+{
+  "id": "termostato",
+  "titulo": "Cambio de termostato",
+  "sistema": "refrigeracion",
+  "pieza": "Termostato",
+  "escena": "termostato",
+  "dificultad": 2,
+  "tiempoMin": 90,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "requiere": {
+    "combustible": [
+      "bencina",
+      "diesel",
+      "hibrido"
+    ],
+    "motivos": {
+      "electrico": "Los vehículos 100 % eléctricos no tienen termostato de motor como los a combustión; su gestión térmica es electrónica."
+    }
+  },
+  "resumen": "El termostato es una válvula que se abre cuando el motor llega a su temperatura de trabajo y deja pasar el refrigerante al radiador. Si se queda cerrado, el motor se recalienta; si se queda abierto, el motor demora en calentar y la calefacción entrega poco calor.",
+  "cuandoCambiar": [
+    "El indicador de temperatura sube sobre lo normal (termostato pegado cerrado).",
+    "El motor demora mucho en calentar o la calefacción sale tibia (pegado abierto).",
+    "La manguera superior del radiador sigue fría con el motor ya caliente.",
+    "Fuga por la carcasa del termostato."
+  ],
+  "herramientas": [
+    "Dados y llaves de 10 a 13 mm",
+    "Alicate para abrazaderas",
+    "Recipiente para el refrigerante",
+    "Raspador plástico"
+  ],
+  "repuestos": [
+    "Termostato o carcasa con termostato para el {{motor|motor}}",
+    "Empaquetadura o anillo de goma nuevo",
+    "Refrigerante del tipo que pide el manual"
+  ],
+  "seguridad": [
+    "Trabaja con el motor frío: el sistema caliente está a presión y quema.",
+    "El refrigerante es tóxico: recógelo y llévalo a un punto limpio."
+  ],
+  "torques": [
+    {
+      "componente": "Pernos de la carcasa del termostato",
+      "valor": "8 a 12 N·m",
+      "verificar": true
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "Haynes: cambio de termostato",
+      "url": "https://us.haynes.com/blogs/tips-tutorials/thermostat-replacement"
+    },
+    {
+      "titulo": "NAPA Know How: consejos para cambiar el termostato",
+      "url": "https://knowhow.napaonline.com/tips-on-how-to-change-a-car-thermostat/"
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Deja enfriar y baja el nivel de refrigerante",
+      "detalle": [
+        "Con el motor frío, vacía refrigerante por el tapón del radiador hasta bajar el nivel bajo la carcasa del termostato."
+      ],
+      "estadoEscena": 0
+    },
+    {
+      "titulo": "Ubica la carcasa del termostato",
+      "detalle": [
+        "Sigue la manguera superior (o la inferior, según el motor) hasta donde se une al motor: ahí está la carcasa."
+      ],
+      "estadoEscena": 1
+    },
+    {
+      "titulo": "Suelta la manguera y la carcasa",
+      "detalle": [
+        "Suelta la abrazadera y saca la manguera.",
+        "Saca los pernos de la carcasa y retírala."
+      ],
+      "estadoEscena": 2
+    },
+    {
+      "titulo": "Saca el termostato y fíjate en su posición",
+      "detalle": [
+        "Fíjate hacia dónde apunta el resorte y dónde queda el pequeño orificio o válvula de purga (suele ir arriba)."
+      ],
+      "estadoEscena": 3
+    },
+    {
+      "titulo": "Limpia la superficie",
+      "detalle": [
+        "Raspa los restos de empaquetadura sin rayar el aluminio y limpia."
+      ],
+      "estadoEscena": 4
+    },
+    {
+      "titulo": "Monta el termostato nuevo y la carcasa",
+      "detalle": [
+        "Termostato con el resorte hacia el motor, empaquetadura nueva, carcasa y pernos al torque en cruz."
+      ],
+      "estadoEscena": 5
+    },
+    {
+      "titulo": "Rellena y purga el aire",
+      "detalle": [
+        "Conecta la manguera, rellena con refrigerante y purga el aire como en la guía de refrigerante.",
+        "Calienta el motor y comprueba que la manguera superior se caliente cuando el termostato abre."
+      ],
+      "estadoEscena": 6
+    }
+  ],
+  "variantes": [
+    {
+      "si": {
+        "combustible": "hibrido"
+      },
+      "nota": "Híbrido: el motor a bencina puede arrancar solo si el auto está en modo READY. Apaga el sistema por completo y deja la llave lejos antes de trabajar."
+    },
+    {
+      "si": {
+        "motores": [
+          "vw-14-tsi",
+          "vw-10-tsi",
+          "vw-20-tsi",
+          "skoda-15-tsi",
+          "vw-16-msi"
+        ]
+      },
+      "nota": "Motores VW TSI y MSI: el termostato va integrado en un módulo plástico junto a la bomba de agua o en la carcasa de distribución de refrigerante. Se cambia el módulo completo y el acceso es más difícil que lo que muestra esta guía."
+    },
+    {
+      "si": {
+        "combustible": "diesel"
+      },
+      "nota": "Diésel: algunos motores tienen dos termostatos o un termostato para el enfriador de gases (EGR). Confirma cuál es el que falla."
+    }
+  ]
+}

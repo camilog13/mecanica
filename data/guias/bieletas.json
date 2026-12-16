@@ -1,0 +1,108 @@
+{
+  "id": "bieletas",
+  "titulo": "Cambio de bieletas de la barra estabilizadora",
+  "sistema": "suspension",
+  "pieza": "Bieletas",
+  "escena": "bieletas",
+  "dificultad": 1,
+  "tiempoMin": 45,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "resumen": "La bieleta es una barra corta con una rótula en cada punta que une la barra estabilizadora con la suspensión. Cuando se gasta, aparece un golpeteo seco al pasar baches o lomos de toro a baja velocidad. Es un cambio sencillo si se sujeta bien el pasador para que no gire en falso.",
+  "cuandoCambiar": [
+    "Golpeteo o \"clac\" en la parte delantera al pasar baches lentos.",
+    "Guardapolvo de la rótula roto.",
+    "Juego al mover la bieleta con la mano o con una barra."
+  ],
+  "herramientas": [
+    "Gata y caballetes",
+    "Llave de 14 a 17 mm (llave punta corona)",
+    "Llave Allen o Torx para sujetar el pasador",
+    "Aceite penetrante",
+    "Llave de torque"
+  ],
+  "repuestos": [
+    "Bieletas (se recomienda el par) con sus tuercas nuevas"
+  ],
+  "seguridad": [
+    "Apoya el auto en caballetes.",
+    "No uses llave de impacto para apretar: el pasador gira y daña la rótula nueva."
+  ],
+  "torques": [
+    {
+      "componente": "Tuercas de la bieleta",
+      "valor": "40 a 60 N·m",
+      "verificar": true
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "Delphi: cómo cambiar una bieleta",
+      "url": "https://www.delphiautoparts.com/usa/en-US/resource-center/how-replace-sway-bar-link"
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Levanta y saca la rueda",
+      "detalle": [
+        "Suelta pernos en el suelo, levanta, pon caballetes y saca la rueda."
+      ],
+      "estadoEscena": 0
+    },
+    {
+      "titulo": "Aplica penetrante en las tuercas",
+      "detalle": [
+        "Rocía las dos tuercas de la bieleta y espera unos minutos."
+      ],
+      "estadoEscena": 1
+    },
+    {
+      "titulo": "Suelta la tuerca de arriba sujetando el pasador",
+      "detalle": [
+        "Mete la llave Allen o Torx en el centro del pasador y gira la tuerca con la llave punta corona.",
+        "Si las dos bieletas van conectadas a la barra, soltar ambos lados descarga la tensión de la barra."
+      ],
+      "estadoEscena": 2
+    },
+    {
+      "titulo": "Suelta la tuerca de abajo y saca la bieleta",
+      "detalle": [
+        "Repite en la tuerca inferior y saca la bieleta. Si la barra queda tensa, levanta un poco la suspensión con la gata."
+      ],
+      "estadoEscena": 3
+    },
+    {
+      "titulo": "Monta la bieleta nueva",
+      "detalle": [
+        "Mete los pasadores y pon las tuercas nuevas a mano.",
+        "Aprieta sujetando el pasador con la llave Allen o Torx, al torque indicado."
+      ],
+      "estadoEscena": 4
+    },
+    {
+      "titulo": "Rueda, baja y prueba",
+      "detalle": [
+        "Monta la rueda, baja el auto y prueba en una calle con baches lentos: el golpeteo debe desaparecer."
+      ],
+      "estadoEscena": 5
+    }
+  ],
+  "variantes": [
+    {
+      "si": {
+        "vehiculo": {
+          "suspensionDelantera": "doble-horquilla"
+        }
+      },
+      "nota": "Doble horquilla: la bieleta va unida a la bandeja inferior en vez del amortiguador. Es más larga y en camionetas suele llevar bujes de goma en vez de rótulas."
+    },
+    {
+      "si": {
+        "vehiculo": {
+          "suspensionDelantera": "eje-rigido"
+        }
+      },
+      "nota": "Eje rígido: las bieletas son largas y unen la barra con el eje. En 4x4 con desconexión de barra, revisa el sistema de desconexión antes de cambiarlas."
+    }
+  ]
+}

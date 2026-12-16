@@ -20,6 +20,12 @@ import EscenaHorquilla from './Horquilla';
 import EscenaEjeRigido from './EjeRigido';
 import EscenaRotacion from './Rotacion';
 import EscenaPresion from './Presion';
+import EscenaFusibles from './Fusibles';
+import EscenaTermostato from './Termostato';
+import EscenaFiltroCombustible from './FiltroCombustible';
+import EscenaBieletas from './Bieletas';
+import EscenaCajaManual from './CajaManual';
+import EscenaLimpiaparabrisas from './Limpiaparabrisas';
 
 /** Registro de escenas animadas. Cada guía indica en su campo `escena` cuál usa. */
 export const ESCENAS: Record<string, ComponentType<PropsEscena>> = {
@@ -44,4 +50,10 @@ export const ESCENAS: Record<string, ComponentType<PropsEscena>> = {
   'eje-rigido': EscenaEjeRigido,
   rotacion: EscenaRotacion,
   presion: EscenaPresion,
+  fusibles: EscenaFusibles,
+  termostato: EscenaTermostato,
+  'filtro-combustible': EscenaFiltroCombustible,
+  bieletas: EscenaBieletas,
+  'caja-manual': EscenaCajaManual,
+  limpiaparabrisas: EscenaLimpiaparabrisas,
 };

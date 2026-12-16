@@ -1,0 +1,110 @@
+{
+  "id": "fusibles-reles",
+  "titulo": "Revisar y cambiar fusibles y relés",
+  "sistema": "electrico",
+  "pieza": "Fusibles y relés",
+  "escena": "fusibles",
+  "dificultad": 1,
+  "tiempoMin": 20,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "resumen": "Cuando algo eléctrico deja de funcionar de golpe (una luz, el encendedor, los vidrios), lo primero es revisar su fusible. Los autos suelen tener una caja en el vano del motor y otra en la cabina. Un fusible quemado se cambia por otro del mismo amperaje, nunca mayor.",
+  "cuandoCambiar": [
+    "Un accesorio dejó de funcionar de un momento a otro.",
+    "Se quemó un fusible al conectar algo al enchufe de 12 V.",
+    "Un relé hace clic pero el componente no funciona, o no hace clic."
+  ],
+  "herramientas": [
+    "Pinza saca fusibles (suele venir en la tapa de la caja)",
+    "Linterna",
+    "Probador de corriente o multímetro"
+  ],
+  "repuestos": [
+    "Fusibles del mismo tipo y amperaje",
+    "Relé igual al original (mismo número de parte)"
+  ],
+  "seguridad": [
+    "Apaga el contacto y el accesorio antes de sacar un fusible.",
+    "Nunca pongas un fusible de más amperaje ni un alambre: puede quemarse el cableado y provocar un incendio.",
+    "Si el fusible nuevo se quema de inmediato, hay un cortocircuito: busca la causa antes de seguir."
+  ],
+  "torques": [],
+  "fuentes": [
+    {
+      "titulo": "NAPA Know How: cómo cambiar un fusible",
+      "url": "https://knowhow.napaonline.com/learn-how-to-replace-a-car-fuse/"
+    },
+    {
+      "titulo": "Honda: inspección y cambio de fusibles (manual del propietario)",
+      "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3BM2626IOM/enu/details/66163663179847-07912902.html"
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Ubica la caja de fusibles correcta",
+      "detalle": [
+        "Busca en el manual: suele haber una en el vano del motor y otra bajo el tablero o al costado de la guantera.",
+        "Apaga el contacto."
+      ],
+      "estadoEscena": 0
+    },
+    {
+      "titulo": "Identifica el fusible en el diagrama",
+      "detalle": [
+        "El diagrama está en la tapa de la caja o en el manual. Ubica el fusible del componente que no funciona y su amperaje."
+      ],
+      "estadoEscena": 1
+    },
+    {
+      "titulo": "Saca el fusible con la pinza",
+      "detalle": [
+        "Tira derecho hacia afuera, sin girarlo."
+      ],
+      "estadoEscena": 2
+    },
+    {
+      "titulo": "Revisa si está quemado",
+      "detalle": [
+        "Mira el filamento a contraluz: si está cortado o el plástico está ennegrecido, está quemado.",
+        "Con multímetro: un fusible bueno marca continuidad."
+      ],
+      "estadoEscena": 3
+    },
+    {
+      "titulo": "Pon uno nuevo del mismo amperaje",
+      "detalle": [
+        "El color y el número indican el amperaje: debe ser idéntico.",
+        "Empuja hasta el fondo."
+      ],
+      "estadoEscena": 4,
+      "advertencia": "Nunca pongas un fusible de mayor amperaje."
+    },
+    {
+      "titulo": "Prueba el componente y revisa el relé si sigue igual",
+      "detalle": [
+        "Da contacto y prueba.",
+        "Si el fusible está bueno y no funciona, cambia el relé por otro idéntico de la misma caja (por ejemplo, el de la bocina) para descartar."
+      ],
+      "estadoEscena": 5
+    }
+  ],
+  "variantes": [
+    {
+      "si": {
+        "combustible": [
+          "hibrido",
+          "electrico"
+        ]
+      },
+      "nota": "En híbridos y eléctricos revisa solo las cajas de fusibles de 12 V. Los fusibles del sistema de alto voltaje no se tocan."
+    },
+    {
+      "si": {
+        "vehiculo": {
+          "carroceria": "pickup"
+        }
+      },
+      "nota": "Camioneta: si usas focos o accesorios extra, revisa también los fusibles en línea que se agregan junto a la batería."
+    }
+  ]
+}

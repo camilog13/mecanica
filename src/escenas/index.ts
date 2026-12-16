@@ -9,6 +9,12 @@ import EscenaFiltroAire from './FiltroAire';
 import EscenaFiltroPolen from './FiltroPolen';
 import EscenaPlumillas from './Plumillas';
 import EscenaRefrigerante from './Refrigerante';
+import EscenaBalatas from './Balatas';
+import EscenaLiquidoFrenos from './LiquidoFrenos';
+import EscenaCorrea from './Correa';
+import EscenaAmpolleta from './Ampolleta';
+import EscenaRepuesto from './Repuesto';
+import EscenaAmortiguador from './Amortiguador';
 
 /** Registro de escenas animadas. Cada guía indica en su campo `escena` cuál usa. */
 export const ESCENAS: Record<string, ComponentType<PropsEscena>> = {
@@ -21,4 +27,10 @@ export const ESCENAS: Record<string, ComponentType<PropsEscena>> = {
   'filtro-polen': EscenaFiltroPolen,
   plumillas: EscenaPlumillas,
   refrigerante: EscenaRefrigerante,
+  balatas: EscenaBalatas,
+  'liquido-frenos': EscenaLiquidoFrenos,
+  correa: EscenaCorrea,
+  ampolleta: EscenaAmpolleta,
+  repuesto: EscenaRepuesto,
+  amortiguador: EscenaAmortiguador,
 };

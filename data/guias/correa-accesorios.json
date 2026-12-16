@@ -1,0 +1,121 @@
+{
+  "id": "correa-accesorios",
+  "titulo": "Cambio de correa de accesorios",
+  "sistema": "motor",
+  "pieza": "Correa de accesorios",
+  "escena": "correa",
+  "dificultad": 2,
+  "tiempoMin": 45,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "resumen": "La correa de accesorios mueve el alternador, la bomba de dirección (si es hidráulica), el compresor del aire acondicionado y en algunos motores la bomba de agua. Es distinta de la correa de distribución, que va escondida dentro del motor. Si se corta, el auto se queda sin carga de batería y puede recalentarse.",
+  "cuandoCambiar": [
+    "Grietas en las nervaduras, pedazos faltantes o bordes deshilachados.",
+    "Chillido al partir en frío o al encender el aire acondicionado.",
+    "Según el plan de mantenimiento, normalmente entre 60.000 y 100.000 km."
+  ],
+  "herramientas": [
+    "Llave de tensor o barra con el dado o punta que calce en el tensor",
+    "Llaves para el tensor manual si no es automático",
+    "Linterna",
+    "Celular para sacar foto del recorrido"
+  ],
+  "repuestos": [
+    "Correa de accesorios del largo y número de nervaduras correcto para el motor {{motor|de tu auto}}",
+    "Tensor automático y poleas guía si hacen ruido o tienen juego (recomendado cambiarlos juntos)"
+  ],
+  "seguridad": [
+    "Trabaja con el motor apagado, la llave fuera y, si puedes, la batería desconectada.",
+    "Mantén los dedos fuera de las poleas mientras el tensor está cargado.",
+    "El motor debe estar frío: el múltiple de escape quema."
+  ],
+  "torques": [],
+  "pasos": [
+    {
+      "titulo": "Saca una foto del recorrido",
+      "detalle": [
+        "Antes de tocar nada, saca una foto clara de cómo pasa la correa por cada polea.",
+        "Muchos autos tienen un adhesivo con el diagrama bajo el capó."
+      ],
+      "consejo": "Si no hay diagrama, dibújalo a mano con flechas. Es el paso que más tiempo ahorra."
+    },
+    {
+      "titulo": "Identifica el tensor",
+      "detalle": [
+        "El tensor automático es una polea montada en un brazo con resorte; suele tener un hexágono o un cuadrado para meter la llave.",
+        "Si el tensor es manual, tendrá un perno de ajuste y otro de bloqueo."
+      ]
+    },
+    {
+      "titulo": "Destensa y saca la correa",
+      "detalle": [
+        "Gira el tensor en el sentido que afloja la correa y mantenlo.",
+        "Saca la correa de la polea más fácil (normalmente una polea lisa) y suelta el tensor despacio.",
+        "Saca la correa del resto de las poleas."
+      ],
+      "advertencia": "No sueltes el tensor de golpe: el brazo puede golpear y romperse."
+    },
+    {
+      "titulo": "Revisa poleas y tensor",
+      "detalle": [
+        "Gira cada polea a mano: debe girar suave, sin ruido ni juego lateral.",
+        "Revisa que el tensor no tenga óxido ni marcas de que su brazo golpea.",
+        "Una polea ruidosa destruye la correa nueva en poco tiempo."
+      ]
+    },
+    {
+      "titulo": "Compara la correa nueva con la vieja",
+      "detalle": [
+        "Estíralas lado a lado: deben tener el mismo número de nervaduras y un largo muy parecido (la vieja puede estar algo estirada)."
+      ]
+    },
+    {
+      "titulo": "Pasa la correa nueva según la foto",
+      "detalle": [
+        "Pon la correa por todas las poleas siguiendo la foto, dejando para el final la polea lisa más accesible.",
+        "Las nervaduras deben calzar en las ranuras de cada polea dentada. La cara lisa va contra las poleas lisas."
+      ]
+    },
+    {
+      "titulo": "Tensa y monta en la última polea",
+      "detalle": [
+        "Gira el tensor, pasa la correa por la última polea y suelta el tensor despacio.",
+        "Revisa con la linterna que la correa quede centrada en todas las ranuras."
+      ]
+    },
+    {
+      "titulo": "Prueba el motor",
+      "detalle": [
+        "Conecta la batería si la desconectaste y arranca.",
+        "Mira la correa unos segundos: debe girar derecha, sin saltar ni chillar.",
+        "Enciende el aire acondicionado y las luces: no debe chillar."
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "O'Reilly Auto Parts: cómo cambiar la correa de accesorios",
+      "url": "https://www.oreillyauto.com/how-to-hub/belts-and-hoses/diy-change-serpentine-belt"
+    },
+    {
+      "titulo": "Autodoc Club: tutorial de cambio de correa de accesorios (PDF)",
+      "url": "https://club.autodoc.co.uk/pdf-manuals/club/new/universal/serpentine-belt/pdf/EN-how-to-change-serpentine-belt-on-a-car-replacement-tutorial.pdf"
+    }
+  ],
+  "variantes": [
+    {
+      "si": {
+        "motores": [
+          "psa-eb2-puretech"
+        ]
+      },
+      "nota": "PureTech 1.2: la correa de accesorios es elástica en algunas versiones y no tiene tensor. Se monta con una herramienta especial de montaje que la va calzando en la polea mientras giras el cigüeñal. No la cortes ni la fuerces con destornillador."
+    },
+    {
+      "si": {
+        "combustible": "diesel"
+      },
+      "nota": "Motor diésel: la correa suele mover también una bomba de vacío o un alternador de mayor capacidad. Respeta la referencia exacta de la correa."
+    }
+  ]
+}

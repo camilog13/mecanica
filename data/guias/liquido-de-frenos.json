@@ -1,0 +1,152 @@
+{
+  "id": "liquido-de-frenos",
+  "titulo": "Cambio de líquido de frenos y purga",
+  "sistema": "frenos",
+  "pieza": "Líquido de frenos",
+  "escena": "liquido-frenos",
+  "dificultad": 2,
+  "tiempoMin": 60,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "resumen": "El líquido de frenos transmite la fuerza del pedal a las ruedas. Absorbe humedad del aire con el tiempo, lo que baja su punto de ebullición y oxida el sistema por dentro. Se cambia purgando cada rueda hasta que sale líquido nuevo y sin burbujas. Se hace entre dos personas.",
+  "cuandoCambiar": [
+    "Cada 2 años, aunque el auto ande poco.",
+    "Si el líquido se ve oscuro en el depósito.",
+    "Si el pedal se siente esponjoso.",
+    "Después de cambiar un cáliper, cilindro o flexible."
+  ],
+  "herramientas": [
+    "Llave de corona para los purgadores (normalmente 8, 10 u 11 mm)",
+    "Manguera transparente que calce en el purgador",
+    "Botella para recibir el líquido",
+    "Jeringa para vaciar el depósito",
+    "Gata, caballetes y llave de ruedas",
+    "Paños y agua para limpiar derrames",
+    "Un ayudante para pisar el pedal"
+  ],
+  "repuestos": [
+    "Líquido de frenos {{frenos.liquido|del tipo indicado en la tapa del depósito (por ejemplo DOT 4)}}, en envase nuevo y sellado (normalmente 1 litro alcanza)"
+  ],
+  "seguridad": [
+    "El líquido de frenos daña la pintura: cubre la carrocería con paños y limpia cualquier gota con agua al tiro.",
+    "Usa lentes: si salpica a los ojos, lava con abundante agua.",
+    "Nunca dejes que el depósito se vacíe durante la purga: entra aire al sistema.",
+    "Usa líquido de un envase recién abierto: el que lleva meses abierto ya absorbió humedad.",
+    "No mezcles DOT 5 (silicona) con DOT 3, 4 o 5.1."
+  ],
+  "torques": [
+    {
+      "componente": "Purgadores",
+      "valor": "7 a 10 N·m (firme, sin forzar)",
+      "verificar": true
+    },
+    {
+      "componente": "Pernos o tuercas de rueda",
+      "valor": "90 a 120 N·m",
+      "verificar": true
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Vacía el depósito y rellena con líquido nuevo",
+      "detalle": [
+        "Con la jeringa saca la mayor parte del líquido viejo del depósito, sin dejarlo vacío.",
+        "Limpia el fondo con un paño sin pelusa y rellena hasta MAX con líquido nuevo."
+      ]
+    },
+    {
+      "titulo": "Levanta el auto y saca las ruedas",
+      "detalle": [
+        "Levanta el auto completo sobre caballetes o trabaja un eje a la vez.",
+        "Saca las ruedas para tener acceso cómodo a los purgadores."
+      ]
+    },
+    {
+      "titulo": "Ubica el orden de purga",
+      "detalle": [
+        "Sigue el orden del manual. Si no lo tienes, el habitual es empezar por la rueda más lejana al cilindro maestro: trasera derecha, trasera izquierda, delantera derecha y delantera izquierda (auto con volante a la izquierda).",
+        "El purgador es un tornillo pequeño con capuchón de goma en la parte de atrás del cáliper o del plato del tambor."
+      ]
+    },
+    {
+      "titulo": "Conecta la manguera al purgador",
+      "detalle": [
+        "Saca el capuchón y pon la llave de corona en el purgador.",
+        "Conecta la manguera transparente y deja su otro extremo dentro de la botella, sumergido en un poco de líquido."
+      ],
+      "consejo": "Con el extremo sumergido, el aire no puede volver a entrar por la manguera."
+    },
+    {
+      "titulo": "Purga: pisar, abrir, cerrar, soltar",
+      "detalle": [
+        "Ayudante: pisa el pedal varias veces y mantenlo apretado.",
+        "Tú: abre el purgador un cuarto de vuelta. El pedal baja y sale líquido.",
+        "Cierra el purgador y recién ahí el ayudante suelta el pedal.",
+        "Repite hasta que por la manguera salga líquido limpio y sin burbujas."
+      ],
+      "advertencia": "Si el ayudante suelta el pedal con el purgador abierto, entra aire. Coordinen con palabras claras: 'pisa', 'abierto', 'cerrado', 'suelta'."
+    },
+    {
+      "titulo": "Vigila el depósito todo el tiempo",
+      "detalle": [
+        "Cada 4 o 5 bombeos revisa el depósito y rellena con líquido nuevo.",
+        "Nunca dejes que baje del MIN."
+      ]
+    },
+    {
+      "titulo": "Repite en cada rueda en orden",
+      "detalle": [
+        "Pasa a la siguiente rueda según el orden y repite.",
+        "Al terminar cada una, aprieta el purgador sin forzar y pon su capuchón."
+      ],
+      "torque": {
+        "componente": "Purgadores",
+        "valor": "7 a 10 N·m (firme, sin forzar)",
+        "verificar": true
+      }
+    },
+    {
+      "titulo": "Revisa el pedal",
+      "detalle": [
+        "Con el motor apagado, el pedal debe quedar firme y alto.",
+        "Enciende el motor: el pedal baja un poco por el servofreno y debe mantenerse firme."
+      ],
+      "advertencia": "Si el pedal se va al fondo o se siente esponjoso, queda aire: vuelve a purgar."
+    },
+    {
+      "titulo": "Monta ruedas, nivel final y prueba",
+      "detalle": [
+        "Monta las ruedas, baja el auto y aprieta en estrella.",
+        "Deja el depósito en MAX y cierra bien la tapa.",
+        "Prueba los frenos a baja velocidad en un lugar seguro.",
+        "Lleva el líquido usado a un punto limpio."
+      ],
+      "torque": {
+        "componente": "Pernos o tuercas de rueda",
+        "valor": "90 a 120 N·m",
+        "verificar": true
+      }
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "Haynes: cómo cambiar el líquido de frenos",
+      "url": "https://us.haynes.com/blogs/tips-tutorials/how-change-your-brake-fluid"
+    },
+    {
+      "titulo": "Brake & Front End: líquido de frenos y secuencia de purga (ASE A5)",
+      "url": "https://www.brakeandfrontend.com/ase-a5-brake-fluid-and-bleeding-sequence/"
+    }
+  ],
+  "variantes": [
+    {
+      "si": {
+        "vehiculos": [
+          "toyota-hilux-2016",
+          "mitsubishi-l200-2016"
+        ]
+      },
+      "nota": "En camionetas con válvula sensora de carga (LSPV) en el eje trasero, el orden y el procedimiento de purga pueden ser distintos. Revisa el manual de servicio antes de empezar."
+    }
+  ]
+}

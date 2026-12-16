@@ -1,0 +1,179 @@
+{
+  "id": "balatas-tambor",
+  "titulo": "Cambio de balatas de freno de tambor (traseras)",
+  "sistema": "frenos",
+  "pieza": "Balatas de tambor",
+  "escena": "balatas",
+  "dificultad": 3,
+  "tiempoMin": 120,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "resumen": "Muchos autos chicos y camionetas llevan frenos de tambor atrás. Por dentro hay dos balatas (zapatas) que se abren contra el tambor, un cilindro de rueda que las empuja y varios resortes. Es un trabajo de paciencia: trabaja un lado a la vez y deja el otro armado como modelo.",
+  "cuandoCambiar": [
+    "El freno de mano sube muchos puntos antes de frenar.",
+    "Ruido de roce metálico atrás al frenar.",
+    "Material de fricción de menos de 1,5 mm o contaminado con líquido o grasa.",
+    "Al revisar mantenciones, según el plan del fabricante."
+  ],
+  "herramientas": [
+    "Gata, caballetes y calzos",
+    "Llave de ruedas y llave de torque",
+    "Alicate para resortes de freno o alicate punta",
+    "Herramienta para retenes de resorte (copa)",
+    "Destornillador plano",
+    "Mazo de goma",
+    "Limpiador de frenos",
+    "Pie de metro para medir el diámetro del tambor"
+  ],
+  "repuestos": [
+    "Juego de balatas traseras para tu modelo",
+    "Kit de resortes (recomendado)",
+    "Grasa de alta temperatura para puntos de apoyo"
+  ],
+  "seguridad": [
+    "Trabaja con el auto sobre caballetes, nunca solo con la gata.",
+    "No sopletees el polvo de frenos: límpialo con limpiador y usa mascarilla.",
+    "Cambia las balatas de ambos lados del eje.",
+    "Los resortes están tensos: usa lentes, pueden saltar."
+  ],
+  "torques": [
+    {
+      "componente": "Pernos o tuercas de rueda",
+      "valor": "90 a 120 N·m",
+      "verificar": true
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Suelta pernos, levanta y saca la rueda",
+      "detalle": [
+        "Piso plano, freno de mano y calzos en las ruedas que no vas a levantar.",
+        "Suelta los pernos con la rueda en el suelo, levanta el auto, apóyalo en caballetes y saca la rueda.",
+        "Baja el freno de mano: con el freno puesto el tambor no sale."
+      ]
+    },
+    {
+      "titulo": "Saca el tambor",
+      "detalle": [
+        "Si tiene tornillos de fijación en la cara del tambor, sácalos.",
+        "Tira del tambor hacia afuera. Si se traba en el borde gastado, golpea alrededor con el mazo de goma o retrae el ajustador por el agujero de la placa trasera."
+      ],
+      "consejo": "Algunos tambores tienen dos agujeros con hilo: atornilla pernos ahí para empujarlo hacia afuera de forma pareja."
+    },
+    {
+      "titulo": "Limpia y fotografía el conjunto",
+      "detalle": [
+        "Limpia el polvo con limpiador de frenos sobre una bandeja.",
+        "Saca fotos de cerca: la posición de cada resorte y del ajustador es lo que más se olvida.",
+        "Revisa el cilindro de rueda: si hay líquido o humedad bajo sus gomas, hay que cambiarlo."
+      ],
+      "advertencia": "Un cilindro de rueda que pierde líquido contamina las balatas nuevas y deja el freno sin fuerza."
+    },
+    {
+      "titulo": "Saca los resortes de retorno",
+      "detalle": [
+        "Con el alicate de resortes, desengancha los resortes superiores.",
+        "Saca el resorte inferior y la barra del ajustador automático."
+      ],
+      "advertencia": "Usa lentes de seguridad: los resortes pueden saltar."
+    },
+    {
+      "titulo": "Saca los retenes y las balatas",
+      "detalle": [
+        "Cada balata va sujeta a la placa por un pasador con un resorte y una copa. Presiona la copa, gírala 90° y suéltala.",
+        "Saca las balatas y desconecta el cable del freno de mano de la palanca de la balata trasera."
+      ]
+    },
+    {
+      "titulo": "Revisa el tambor",
+      "detalle": [
+        "Mide el diámetro interior con el pie de metro y compáralo con el máximo grabado en el tambor (MAX DIA).",
+        "Si tiene rayas profundas, está ovalado o pasó el máximo, cámbialo."
+      ]
+    },
+    {
+      "titulo": "Prepara las balatas nuevas",
+      "detalle": [
+        "Pasa la palanca del freno de mano a la balata nueva si no viene armada (lleva un clip en C).",
+        "Pon una capa delgada de grasa en los puntos de apoyo de la placa donde roza la balata. Nunca en el material de fricción."
+      ]
+    },
+    {
+      "titulo": "Monta las balatas y los retenes",
+      "detalle": [
+        "Conecta el cable del freno de mano a la palanca.",
+        "Pon cada balata en su posición, apoyada en el pistón del cilindro arriba y en el anclaje abajo.",
+        "Monta los pasadores con su resorte y copa: presiona y gira 90° para trabarlos."
+      ]
+    },
+    {
+      "titulo": "Monta el ajustador y los resortes",
+      "detalle": [
+        "Limpia y lubrica el hilo del ajustador y déjalo casi cerrado.",
+        "Monta la barra del ajustador y los resortes de retorno igual que en tu foto.",
+        "Comprueba que todo quede asentado y que las balatas estén centradas."
+      ]
+    },
+    {
+      "titulo": "Monta el tambor y ajusta",
+      "detalle": [
+        "Pon el tambor. Debe entrar con un leve roce; si no entra, cierra un poco el ajustador.",
+        "Gira el tambor a mano: debe rozar apenas.",
+        "Repite todo en el otro lado."
+      ]
+    },
+    {
+      "titulo": "Rueda, torque y ajuste final",
+      "detalle": [
+        "Monta la rueda, baja el auto y aprieta en estrella al torque indicado.",
+        "Bombea el pedal varias veces y tira el freno de mano 10 a 15 veces: así el ajustador automático acerca las balatas.",
+        "El freno de mano debe quedar firme en pocos puntos. Si no, ajusta el cable según el manual."
+      ],
+      "torque": {
+        "componente": "Pernos o tuercas de rueda",
+        "valor": "90 a 120 N·m",
+        "verificar": true
+      },
+      "advertencia": "Prueba el freno a baja velocidad antes de entregar el auto."
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "Haynes: reemplazo de balatas de freno de tambor traseras",
+      "url": "https://us.haynes.com/blogs/tips-tutorials/rear-drum-brake-shoe-replacement"
+    },
+    {
+      "titulo": "O'Reilly Auto Parts: cómo cambiar frenos de tambor",
+      "url": "https://oreillyauto.com/how-to-hub/diy-change-drum-brakes"
+    }
+  ],
+  "variantes": [
+    {
+      "si": {
+        "vehiculos": [
+          "toyota-hilux-2016",
+          "mitsubishi-l200-2016"
+        ]
+      },
+      "nota": "Camioneta: el tambor trasero es grande y pesado, y el eje es rígido. Usa caballetes bajo el eje trasero y revisa si el tambor tiene tornillos de extracción."
+    },
+    {
+      "si": {
+        "vehiculos": [
+          "mg-zs-2018"
+        ]
+      },
+      "nota": "Verifica primero tu versión: si al mirar entre los rayos ves un disco y un cáliper atrás, tu auto no tiene tambor y esta guía no aplica."
+    },
+    {
+      "si": {
+        "vehiculos": [
+          "chery-tiggo-2-2018",
+          "chevrolet-groove-2021",
+          "hyundai-accent-2018"
+        ]
+      },
+      "nota": "Según la versión, atrás puede llevar tambor o disco. Mira entre los rayos de la rueda trasera antes de comprar repuestos."
+    }
+  ]
+}

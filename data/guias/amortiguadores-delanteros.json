@@ -1,0 +1,151 @@
+{
+  "id": "amortiguadores-delanteros",
+  "titulo": "Cambio de amortiguadores delanteros (McPherson)",
+  "sistema": "suspension",
+  "pieza": "Amortiguadores delanteros",
+  "escena": "amortiguador",
+  "dificultad": 3,
+  "tiempoMin": 180,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "resumen": "En la mayoría de los autos chicos y medianos, el amortiguador delantero forma un conjunto con el espiral (torre McPherson) que se saca completo. El espiral está comprimido con mucha fuerza: desarmarlo sin un compresor adecuado es peligroso. Si no tienes compresor de espirales de buena calidad, compra el conjunto completo ya armado.",
+  "cuandoCambiar": [
+    "El auto rebota más de una vez al empujarlo hacia abajo sobre la rueda.",
+    "Aceite escurrido en el cuerpo del amortiguador.",
+    "Ruido seco en lomos de toro o hoyos.",
+    "Desgaste irregular del neumático (con zonas lisas o 'manchas')."
+  ],
+  "herramientas": [
+    "Gata, caballetes y calzos",
+    "Llave de ruedas y llave de torque",
+    "Dados y llaves de 14 a 22 mm",
+    "Compresor de espirales de buena calidad (o conjunto ya armado)",
+    "Llave para la tuerca superior del vástago y llave Allen o Torx para sujetar el vástago",
+    "Barra de fuerza",
+    "Desoxidante",
+    "Marcador para marcar posiciones"
+  ],
+  "repuestos": [
+    "Par de amortiguadores delanteros (se cambian de a pares)",
+    "Kit de cazoleta, rodamiento superior, fuelle y tope (recomendado)",
+    "Tuercas autoblocantes nuevas si el fabricante lo indica"
+  ],
+  "seguridad": [
+    "El espiral comprimido acumula muchísima energía: un compresor que se zafa puede causar lesiones graves. Usa uno de buena calidad, con las mordazas opuestas y bien calzadas.",
+    "Nunca sueltes la tuerca superior del vástago con el espiral sin comprimir.",
+    "Trabaja con el auto sobre caballetes.",
+    "Después del cambio la alineación es obligatoria."
+  ],
+  "torques": [
+    {
+      "componente": "Pernos de unión amortiguador-mangueta",
+      "valor": "Según manual de servicio (suelen ser torques altos)",
+      "verificar": true
+    },
+    {
+      "componente": "Tuercas superiores de la torre",
+      "valor": "Según manual de servicio",
+      "verificar": true
+    },
+    {
+      "componente": "Pernos o tuercas de rueda",
+      "valor": "90 a 120 N·m",
+      "verificar": true
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Suelta pernos, levanta y saca la rueda",
+      "detalle": [
+        "Piso plano, freno de mano y calzos atrás.",
+        "Suelta los pernos en el suelo, levanta, pon el caballete bajo el chasis y saca la rueda."
+      ]
+    },
+    {
+      "titulo": "Suelta lo que va sujeto al amortiguador",
+      "detalle": [
+        "Saca el soporte del flexible de freno y el cable del sensor ABS del cuerpo del amortiguador.",
+        "Suelta la bieleta de la barra estabilizadora si va conectada al amortiguador."
+      ],
+      "advertencia": "Nunca dejes el cáliper o el flexible colgando o tensionados."
+    },
+    {
+      "titulo": "Marca y suelta los pernos inferiores",
+      "detalle": [
+        "Marca con el marcador la posición del amortiguador en la mangueta: ayuda a que la alineación no se mueva tanto.",
+        "Echa desoxidante y suelta los dos pernos que unen el amortiguador con la mangueta."
+      ]
+    },
+    {
+      "titulo": "Suelta las tuercas superiores de la torre",
+      "detalle": [
+        "Desde el capó, suelta las tuercas que fijan la parte superior de la torre a la carrocería.",
+        "Sujeta la torre desde abajo mientras sacas la última: es pesada."
+      ],
+      "advertencia": "NO sueltes la tuerca central del vástago: esa mantiene el espiral comprimido."
+    },
+    {
+      "titulo": "Saca la torre completa",
+      "detalle": [
+        "Empuja la mangueta hacia abajo y saca la torre por el tapabarro."
+      ]
+    },
+    {
+      "titulo": "Comprime el espiral (o usa conjunto armado)",
+      "detalle": [
+        "Pon el compresor en dos lados opuestos del espiral, tomando varias espiras.",
+        "Aprieta cada lado de a poco y alternando hasta que el espiral quede suelto entre sus platos."
+      ],
+      "advertencia": "Si no tienes compresor de buena calidad, detente aquí y usa una torre completa ya armada. Es la opción más segura."
+    },
+    {
+      "titulo": "Pasa las piezas al amortiguador nuevo",
+      "detalle": [
+        "Con el espiral comprimido, suelta la tuerca central sujetando el vástago.",
+        "Pasa la cazoleta, el rodamiento, el espiral comprimido, el tope y el fuelle al amortiguador nuevo, en el mismo orden.",
+        "Aprieta la tuerca central y descomprime el espiral de a poco y alternando, comprobando que asiente en los extremos de sus platos."
+      ]
+    },
+    {
+      "titulo": "Monta la torre y aprieta",
+      "detalle": [
+        "Sube la torre a su lugar y pon las tuercas superiores.",
+        "Une la parte inferior a la mangueta, alineando con tus marcas, y aprieta los pernos al torque del manual.",
+        "Vuelve a montar bieleta, soportes de flexible y sensor ABS."
+      ],
+      "torque": {
+        "componente": "Pernos de unión amortiguador-mangueta",
+        "valor": "Según manual de servicio (suelen ser torques altos)",
+        "verificar": true
+      }
+    },
+    {
+      "titulo": "Rueda, torque y repite al otro lado",
+      "detalle": [
+        "Monta la rueda, baja el auto y aprieta en estrella.",
+        "Repite todo en el otro lado: los amortiguadores se cambian de a pares."
+      ],
+      "torque": {
+        "componente": "Pernos o tuercas de rueda",
+        "valor": "90 a 120 N·m",
+        "verificar": true
+      }
+    },
+    {
+      "titulo": "Asienta y alinea",
+      "detalle": [
+        "Con el auto en el suelo, mueve la suspensión empujando la carrocería varias veces.",
+        "Si el fabricante lo indica, da el torque final de las tuercas superiores con el peso del auto sobre las ruedas.",
+        "Lleva el auto a alinear: es obligatorio tras cambiar amortiguadores McPherson."
+      ],
+      "advertencia": "Sin alineación el auto puede tirar hacia un lado y los neumáticos se gastarán rápido."
+    }
+  ],
+  "fuentes": [],
+  "variantes": [],
+  "excluye": [
+    "toyota-hilux-2016",
+    "mitsubishi-l200-2016"
+  ],
+  "excluyeMotivo": "Esta camioneta usa suspensión delantera de doble horquilla, no McPherson. El procedimiento es distinto y se recomienda en taller con el manual de servicio."
+}

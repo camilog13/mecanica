@@ -30,7 +30,7 @@ function cumple(si, ctx) {
 /** Por qué la guía no aplica (o null si aplica). */
 function motivoNoAplica(g, ctx) {
   const vid = ctx.vehiculo?.id;
-  if (vid && (g.excluye || []).includes(vid)) return 'Esta guía no aplica a este vehículo.';
+  if (vid && (g.excluye || []).includes(vid)) return g.excluyeMotivo || 'Esta guía no aplica a este vehículo.';
   if (vid && Array.isArray(g.aplicaA) && !g.aplicaA.includes(vid)) return 'Esta guía no aplica a este vehículo.';
   if (g.requiere?.combustible && ctx.motor && !g.requiere.combustible.includes(ctx.motor.combustible)) {
     return `Esta guía es para motores a ${combustibles(g.requiere.combustible)}. El motor ${ctx.motor.nombre} es ${combustibles([ctx.motor.combustible])}.`;

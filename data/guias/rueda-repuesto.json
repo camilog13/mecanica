@@ -1,0 +1,139 @@
+{
+  "id": "rueda-repuesto",
+  "titulo": "Cambio de neumático por la rueda de repuesto",
+  "sistema": "neumaticos",
+  "pieza": "Cambio de neumático (rueda de repuesto)",
+  "escena": "repuesto",
+  "dificultad": 1,
+  "tiempoMin": 25,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "resumen": "Saber cambiar una rueda pinchada es lo más básico y útil. El orden importa: los pernos se sueltan con la rueda en el suelo y se aprietan al final, otra vez con la rueda en el suelo. La rueda de repuesto suele ir bajo el piso del maletero.",
+  "cuandoCambiar": [
+    "Neumático pinchado o desinflado.",
+    "Corte o globo en el costado del neumático (no se repara: hay que cambiarlo)."
+  ],
+  "herramientas": [
+    "Gata y llave de ruedas del auto",
+    "Triángulos de seguridad y chaleco reflectante",
+    "Linterna",
+    "Llave de seguridad (si los pernos tienen candado antirrobo)"
+  ],
+  "repuestos": [
+    "Rueda de repuesto inflada a la presión indicada"
+  ],
+  "seguridad": [
+    "Sal de la pista y estaciona en un lugar plano y firme, lejos del tránsito.",
+    "Pon luces de emergencia, chaleco y triángulos detrás del auto.",
+    "Nunca pongas ninguna parte del cuerpo bajo el auto sostenido por la gata.",
+    "Si la rueda de repuesto es temporal (angosta), no superes 80 km/h y cámbiala pronto."
+  ],
+  "torques": [
+    {
+      "componente": "Pernos o tuercas de rueda",
+      "valor": "90 a 120 N·m (sin llave de torque: firme con el peso del cuerpo, y reapretar en un servicentro)",
+      "verificar": true
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Asegura el lugar",
+      "detalle": [
+        "Luces de emergencia, freno de mano y primera o P.",
+        "Chaleco puesto y triángulos a unos 30 a 50 m detrás del auto.",
+        "Pide a los pasajeros que bajen y esperen fuera de la pista."
+      ]
+    },
+    {
+      "titulo": "Saca la rueda de repuesto y las herramientas",
+      "detalle": [
+        "Levanta el piso del maletero y saca la rueda, la gata y la llave.",
+        "Deja la rueda de repuesto junto a la rueda pinchada."
+      ]
+    },
+    {
+      "titulo": "Suelta los pernos con la rueda en el suelo",
+      "detalle": [
+        "Saca la tapa o embellecedor si tiene.",
+        "Suelta cada perno media vuelta en sentido contrario a las agujas del reloj. No los saques todavía."
+      ]
+    },
+    {
+      "titulo": "Pon la gata en el punto de levante y levanta",
+      "detalle": [
+        "Ubica el punto de levante en el zócalo, cerca de la rueda (una muesca o refuerzo marcado).",
+        "Sube hasta que el neumático quede unos 3 cm sobre el suelo. El de repuesto, inflado, necesita más altura que el pinchado."
+      ],
+      "advertencia": "Si la gata se inclina, baja y vuelve a posicionarla."
+    },
+    {
+      "titulo": "Saca los pernos y la rueda pinchada",
+      "detalle": [
+        "Saca los pernos a mano y guárdalos juntos.",
+        "Saca la rueda tirando hacia ti y déjala acostada bajo el zócalo como protección extra."
+      ]
+    },
+    {
+      "titulo": "Monta la rueda de repuesto",
+      "detalle": [
+        "Alinea los agujeros con los espárragos o con el cubo.",
+        "Pon todos los pernos a mano hasta que toquen."
+      ]
+    },
+    {
+      "titulo": "Aprieta en estrella con la rueda en el aire",
+      "detalle": [
+        "Aprieta los pernos en cruz o estrella, solo firmes, sin fuerza final."
+      ]
+    },
+    {
+      "titulo": "Baja el auto y da el apriete final",
+      "detalle": [
+        "Baja la gata y retírala.",
+        "Da el apriete final en estrella, con firmeza.",
+        "Guarda la rueda pinchada, las herramientas y los triángulos.",
+        "Revisa la presión de la rueda de repuesto en el primer servicentro y reaprieta con llave de torque."
+      ],
+      "torque": {
+        "componente": "Pernos o tuercas de rueda",
+        "valor": "90 a 120 N·m",
+        "verificar": true
+      }
+    }
+  ],
+  "fuentes": [],
+  "variantes": [
+    {
+      "si": {
+        "vehiculos": [
+          "toyota-hilux-2016",
+          "mitsubishi-l200-2016"
+        ]
+      },
+      "nota": "En estas camionetas la rueda de repuesto va colgada bajo la pickup. Se baja con la manivela de la gata, metiéndola por el agujero del parachoques trasero (o bajo la patente) y girando para soltar el cable.",
+      "pasos": {
+        "reemplazar": {
+          "1": {
+            "titulo": "Baja la rueda de repuesto que va bajo la pickup",
+            "detalle": [
+              "Arma la manivela de la gata con sus extensiones.",
+              "Métela por el agujero del parachoques trasero o bajo la patente hasta encajar en el mecanismo del cable.",
+              "Gira en sentido contrario a las agujas del reloj para bajar la rueda hasta el suelo.",
+              "Sácala por detrás y suelta el soporte del cable desde el centro de la llanta."
+            ],
+            "consejo": "Revisa la presión de la rueda de repuesto en cada mantención: al ir colgada, se olvida y suele estar desinflada."
+          }
+        }
+      }
+    },
+    {
+      "si": {
+        "vehiculos": [
+          "toyota-hilux-2016",
+          "mitsubishi-l200-2016"
+        ]
+      },
+      "nota": "Camioneta: busca los puntos de levante bajo el eje o el chasis indicados en el manual. La gata de fábrica es de botella o tijera alta."
+    }
+  ]
+}

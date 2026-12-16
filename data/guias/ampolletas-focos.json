@@ -1,0 +1,97 @@
+{
+  "id": "ampolletas-focos",
+  "titulo": "Cambio de ampolleta del foco delantero",
+  "sistema": "electrico",
+  "pieza": "Ampolletas de focos",
+  "escena": "ampolleta",
+  "dificultad": 1,
+  "tiempoMin": 20,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "resumen": "Las ampolletas halógenas de los focos se cambian por detrás del foco, desde el compartimento del motor. Lo más importante es no tocar el vidrio de la ampolleta nueva con los dedos y montar la del tipo correcto (H4, H7 u otro).",
+  "cuandoCambiar": [
+    "Una luz no enciende (revisa primero el fusible).",
+    "Luz amarillenta o débil comparada con el otro lado.",
+    "Se recomienda cambiarlas de a pares para que alumbren igual."
+  ],
+  "herramientas": [
+    "Guantes de nitrilo o un paño limpio",
+    "Linterna",
+    "Destornillador (solo si hay que sacar una tapa o el foco)"
+  ],
+  "repuestos": [
+    "Ampolleta del tipo indicado en el manual o grabado en la ampolleta vieja (por ejemplo H4 o H7, 12 V)"
+  ],
+  "seguridad": [
+    "Apaga las luces y el motor. Una ampolleta recién usada quema.",
+    "No toques el vidrio de la ampolleta halógena: la grasa de los dedos la hace reventar o durar mucho menos.",
+    "Si el auto tiene focos LED o xenón de fábrica, no apliques esta guía: son módulos distintos y el xenón trabaja con alto voltaje."
+  ],
+  "torques": [],
+  "pasos": [
+    {
+      "titulo": "Abre el capó y ubica la parte trasera del foco",
+      "detalle": [
+        "Detrás de cada foco hay una tapa redonda de goma o plástico.",
+        "Si no hay espacio, en algunos autos hay que sacar el depósito del limpiaparabrisas, el filtro de aire o entrar por el tapabarro."
+      ]
+    },
+    {
+      "titulo": "Desconecta el conector",
+      "detalle": [
+        "Tira del conector de la ampolleta hacia atrás, sin tirar de los cables.",
+        "Si tiene traba, presiónala primero."
+      ]
+    },
+    {
+      "titulo": "Saca la tapa de goma",
+      "detalle": [
+        "Retira la tapa de goma tirando de su lengüeta, o gírala si es plástica."
+      ]
+    },
+    {
+      "titulo": "Suelta el clip y saca la ampolleta",
+      "detalle": [
+        "La ampolleta va sujeta por un clip de alambre: empújalo hacia adentro y hacia un costado para soltarlo.",
+        "Saca la ampolleta con cuidado y fíjate en la posición de sus pestañas."
+      ],
+      "consejo": "Algunas ampolletas (como H7 en ciertos autos) van en un portalámparas que se gira un cuarto de vuelta en vez de clip."
+    },
+    {
+      "titulo": "Pon la ampolleta nueva sin tocar el vidrio",
+      "detalle": [
+        "Tómala solo por la base metálica, con guante o paño.",
+        "Ubícala con las pestañas en sus ranuras: solo entra en una posición.",
+        "Cierra el clip de alambre hasta que trabe."
+      ],
+      "advertencia": "Si tocaste el vidrio, límpialo con alcohol isopropílico antes de encenderla."
+    },
+    {
+      "titulo": "Tapa, conector y prueba",
+      "detalle": [
+        "Pon la tapa de goma bien sellada: si queda mal, entra humedad y se empaña el foco.",
+        "Conecta el conector y prueba luz baja, luz alta y destellador.",
+        "Revisa la altura del haz contra una pared: debe quedar igual que el otro lado."
+      ]
+    }
+  ],
+  "fuentes": [],
+  "variantes": [
+    {
+      "si": {
+        "vehiculos": [
+          "peugeot-208-2020"
+        ]
+      },
+      "nota": "Muchas versiones del 208 de segunda generación traen focos full LED de fábrica: si es tu caso, no hay ampolleta que cambiar y una falla se resuelve en servicio técnico."
+    },
+    {
+      "si": {
+        "vehiculos": [
+          "toyota-hilux-2016"
+        ]
+      },
+      "nota": "Según la versión, la Hilux puede traer focos halógenos o LED. Revisa por detrás del foco: si no hay tapa de goma ni ampolleta, es LED."
+    }
+  ]
+}

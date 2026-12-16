@@ -1,0 +1,10 @@
+[
+  { "id": "frenos", "nombre": "Frenos", "icono": "🛑", "piezas": ["Pastillas delanteras", "Pastillas traseras", "Discos delanteros", "Balatas de tambor", "Líquido de frenos", "Cáliper", "Cilindro de rueda", "Flexibles de freno"] },
+  { "id": "motor", "nombre": "Motor y lubricación", "icono": "🛢", "piezas": ["Aceite y filtro de aceite", "Bujías", "Bobinas de encendido", "Correa de accesorios", "Correa de distribución", "Kit de cadena de distribución", "Empaquetadura de tapa de válvulas", "Sensor de oxígeno"] },
+  { "id": "electrico", "nombre": "Sistema eléctrico", "icono": "🔋", "piezas": ["Batería", "Alternador", "Motor de partida", "Ampolletas de focos", "Fusibles y relés", "Sensor ABS"] },
+  { "id": "suspension", "nombre": "Suspensión y dirección", "icono": "🔧", "piezas": ["Amortiguadores delanteros", "Amortiguadores traseros", "Rótulas", "Terminales de dirección", "Bieletas", "Bujes de bandeja", "Rodamiento de rueda"] },
+  { "id": "refrigeracion", "nombre": "Refrigeración", "icono": "🌡", "piezas": ["Refrigerante", "Termostato", "Bomba de agua", "Radiador", "Mangueras de radiador", "Electroventilador"] },
+  { "id": "transmision", "nombre": "Transmisión", "icono": "⚙", "piezas": ["Kit de embrague", "Aceite de caja manual", "Aceite de caja automática", "Homocinética", "Fuelle de homocinética"] },
+  { "id": "filtros", "nombre": "Filtros y consumibles", "icono": "🧰", "piezas": ["Filtro de aire", "Filtro de polen", "Filtro de combustible", "Plumillas", "Líquido limpiaparabrisas"] },
+  { "id": "neumaticos", "nombre": "Neumáticos y ruedas", "icono": "🛞", "piezas": ["Cambio de neumático (rueda de repuesto)", "Rotación de neumáticos", "Presión de neumáticos", "Pernos de rueda"] }
+]

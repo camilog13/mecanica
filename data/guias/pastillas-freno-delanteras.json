@@ -1,0 +1,167 @@
+{
+  "id": "pastillas-freno-delanteras",
+  "titulo": "Cambio de pastillas de freno delanteras",
+  "sistema": "frenos",
+  "pieza": "Pastillas delanteras",
+  "escena": "frenos",
+  "dificultad": 2,
+  "tiempoMin": 75,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "resumen": "Las pastillas son el material que aprieta el disco para frenar. Cuando se gastan, el auto frena peor, chilla o vibra. Cambiarlas es uno de los trabajos más comunes del taller y, con calma, cualquier persona puede hacerlo bien.",
+  "cuandoCambiar": [
+    "Chillido metálico al frenar (es el testigo de desgaste avisando).",
+    "Menos de 3 mm de material de fricción.",
+    "Luz de desgaste de pastillas encendida en el tablero.",
+    "El pedal se siente más largo o el auto tira hacia un lado al frenar."
+  ],
+  "herramientas": [
+    "Gata hidráulica o gata de botella",
+    "Dos caballetes (burros)",
+    "Calzos para las ruedas traseras",
+    "Llave de ruedas o dado de rueda con barra",
+    "Llave de torque",
+    "Dados o llaves para los tornillos guía del cáliper (normalmente 12, 13, 14 o 17 mm)",
+    "Prensa en C o retractor de pistones",
+    "Alambre o gancho para colgar el cáliper",
+    "Escobilla de acero y limpiador de frenos"
+  ],
+  "repuestos": [
+    "Juego de pastillas delanteras para tu modelo exacto",
+    "Grasa para guías de cáliper (alta temperatura)",
+    "Clips o laminillas antirruido si el juego no los trae"
+  ],
+  "seguridad": [
+    "Nunca te metas bajo el auto si solo está sostenido por la gata. Usa siempre caballetes.",
+    "Trabaja en piso plano y firme, con freno de mano puesto y calzos en las ruedas traseras.",
+    "El polvo de frenos es dañino: no lo soples, límpialo con limpiador de frenos y usa mascarilla.",
+    "Cambia siempre las pastillas de ambos lados del eje al mismo tiempo.",
+    "No manejes el auto hasta bombear el pedal y sentirlo firme."
+  ],
+  "torques": [
+    { "componente": "Tornillos guía del cáliper", "valor": "22 a 35 N·m", "verificar": true },
+    { "componente": "Pernos o tuercas de rueda", "valor": "90 a 120 N·m", "verificar": true }
+  ],
+  "pasos": [
+    {
+      "titulo": "Asegura el auto antes de empezar",
+      "detalle": [
+        "Estaciona en piso plano y firme, nunca en pendiente ni sobre tierra blanda.",
+        "Pon el freno de mano y deja el auto en primera (manual) o en P (automático).",
+        "Coloca calzos detrás de las ruedas traseras."
+      ],
+      "consejo": "Si es un auto automático con freno de mano eléctrico, no hace falta desactivarlo para trabajar adelante."
+    },
+    {
+      "titulo": "Suelta los pernos con la rueda en el suelo",
+      "detalle": [
+        "Si tiene tapa o embellecedor, sácalo primero.",
+        "Con la llave de ruedas, gira cada perno media vuelta en sentido contrario a las agujas del reloj.",
+        "Solo suéltalos, no los saques todavía: con la rueda en el suelo no gira mientras haces fuerza."
+      ],
+      "herramientas": ["Llave de ruedas"],
+      "consejo": "Si un perno está muy apretado, apoya el pie en la llave y empuja con el peso del cuerpo, nunca saltes sobre ella."
+    },
+    {
+      "titulo": "Levanta el auto y ponlo sobre caballetes",
+      "detalle": [
+        "Ubica el punto de levante en el zócalo, cerca de la rueda (son refuerzos marcados en la lata; revisa el manual).",
+        "Sube con la gata hasta que la rueda quede unos 5 cm sobre el piso.",
+        "Pon el caballete bajo el punto de apoyo y baja la gata con suavidad hasta que el peso quede en el caballete."
+      ],
+      "herramientas": ["Gata hidráulica", "Caballetes"],
+      "advertencia": "Empuja el auto con firmeza antes de trabajar: si se mueve, bájalo y vuelve a posicionar el caballete."
+    },
+    {
+      "titulo": "Saca los pernos y retira la rueda",
+      "detalle": [
+        "Termina de sacar los pernos a mano y déjalos juntos en un recipiente.",
+        "Saca la rueda tirando hacia ti con ambas manos y déjala acostada bajo el auto como protección extra."
+      ],
+      "consejo": "Gira el volante hacia el lado contrario: el cáliper queda más expuesto y cómodo para trabajar."
+    },
+    {
+      "titulo": "Saca los tornillos guía del cáliper",
+      "detalle": [
+        "El cáliper es la pieza que abraza el disco. Por detrás tiene dos tornillos guía, uno arriba y otro abajo.",
+        "Sujeta la tuerca de la guía con una llave fija y suelta el tornillo con el dado.",
+        "En muchos modelos basta con sacar solo el tornillo inferior para girar el cáliper hacia arriba."
+      ],
+      "herramientas": ["Dado del tornillo guía", "Llave fija"],
+      "advertencia": "No desconectes la manguera de freno. Si la abres, entra aire al sistema y tendrás que purgar."
+    },
+    {
+      "titulo": "Levanta el cáliper y cuélgalo",
+      "detalle": [
+        "Gira o levanta el cáliper separándolo del disco.",
+        "Cuélgalo del resorte o de la suspensión con un alambre.",
+        "Nunca lo dejes colgando de la manguera de freno: se daña por dentro y puede fallar más adelante."
+      ],
+      "herramientas": ["Alambre o gancho"]
+    },
+    {
+      "titulo": "Saca las pastillas gastadas y revisa el disco",
+      "detalle": [
+        "Saca las dos pastillas del soporte. Fíjate cómo estaban puestas los clips y la pastilla con testigo de desgaste.",
+        "Compara el grosor con una pastilla nueva.",
+        "Pasa el dedo por el disco: si tiene un escalón marcado en el borde, rayas profundas o está azulado, hay que rectificarlo o cambiarlo."
+      ],
+      "consejo": "Saca una foto con el celular antes de desarmar. Te sirve de guía para montar todo igual."
+    },
+    {
+      "titulo": "Retrae el pistón del cáliper",
+      "detalle": [
+        "Abre la tapa del depósito de líquido de frenos para que el líquido pueda subir.",
+        "Pon una pastilla vieja sobre el pistón y empújalo con la prensa en C de forma lenta y pareja hasta el fondo.",
+        "Vigila el depósito: si sube sobre el máximo, saca un poco con una jeringa."
+      ],
+      "herramientas": ["Prensa en C", "Jeringa"],
+      "advertencia": "El líquido de frenos daña la pintura. Si cae, lava de inmediato con abundante agua."
+    },
+    {
+      "titulo": "Limpia y monta las pastillas nuevas",
+      "detalle": [
+        "Limpia el soporte con escobilla y limpiador de frenos, sobre todo donde apoyan los clips.",
+        "Pon los clips nuevos y una capa delgada de grasa solo en los puntos de contacto metal con metal.",
+        "Coloca las pastillas nuevas con el material de fricción mirando hacia el disco."
+      ],
+      "advertencia": "Nunca pongas grasa ni dejes aceite en la cara de fricción de las pastillas ni en el disco."
+    },
+    {
+      "titulo": "Baja el cáliper y aprieta los tornillos guía",
+      "detalle": [
+        "Baja el cáliper sobre las pastillas nuevas. Si no entra, el pistón no está del todo retraído.",
+        "Pon los tornillos guía a mano y luego apriétalos con la llave de torque.",
+        "Revisa que la manguera de freno no quede torcida ni tocando la rueda."
+      ],
+      "herramientas": ["Llave de torque"],
+      "torque": { "componente": "Tornillos guía del cáliper", "valor": "22 a 35 N·m", "verificar": true }
+    },
+    {
+      "titulo": "Monta la rueda y aprieta en estrella",
+      "detalle": [
+        "Pon la rueda y coloca todos los pernos a mano.",
+        "Apriétalos en cruz o estrella, nunca en círculo: así la rueda asienta pareja.",
+        "Con la rueda todavía en el aire solo deja los pernos firmes; el apriete final va en el suelo."
+      ]
+    },
+    {
+      "titulo": "Baja el auto, da el torque final y bombea el pedal",
+      "detalle": [
+        "Levanta con la gata, saca el caballete y baja el auto.",
+        "Da el torque final a los pernos en estrella.",
+        "Antes de encender, bombea el pedal de freno varias veces hasta que quede firme.",
+        "Revisa el nivel del líquido de frenos y cierra la tapa.",
+        "Repite todo en la otra rueda delantera."
+      ],
+      "herramientas": ["Llave de torque"],
+      "torque": { "componente": "Pernos o tuercas de rueda", "valor": "90 a 120 N·m", "verificar": true },
+      "advertencia": "Los primeros 200 km frena con suavidad para asentar las pastillas. Evita frenadas fuertes."
+    }
+  ],
+  "notasVehiculo": {
+    "toyota-hilux-2016": "Las pastillas de la Hilux son grandes y el cáliper es de varios pistones en algunas versiones: retrae todos los pistones de forma pareja. Usa caballetes con capacidad para camioneta.",
+    "mitsubishi-l200-2016": "Camioneta pesada: usa gata y caballetes de al menos 3 toneladas. El cáliper delantero tiene dos pistones; empújalos de a poco y alternando.",
+    "peugeot-208-2020": "Algunas versiones traen sensor de desgaste con cable conectado a la pastilla. Desconéctalo antes de sacar el cáliper y cámbialo si la pastilla llegó al testigo."
+  }
+}

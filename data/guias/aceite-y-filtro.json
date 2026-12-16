@@ -1,0 +1,144 @@
+{
+  "id": "aceite-y-filtro",
+  "titulo": "Cambio de aceite y filtro de aceite",
+  "sistema": "motor",
+  "pieza": "Aceite y filtro de aceite",
+  "escena": "aceite",
+  "dificultad": 1,
+  "tiempoMin": 45,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "resumen": "El aceite lubrica y enfría las piezas internas del motor. Con el uso pierde sus propiedades y se ensucia, por eso se cambia junto con el filtro cada cierto kilometraje. Es el mantenimiento más importante para que el motor dure.",
+  "cuandoCambiar": [
+    "Según el kilometraje del plan de mantenimiento (normalmente entre 5.000 y 10.000 km).",
+    "Si pasó un año desde el último cambio, aunque no se haya cumplido el kilometraje.",
+    "Si la varilla muestra aceite negro y espeso o el nivel está bajo el mínimo."
+  ],
+  "herramientas": [
+    "Llave o dado para el tapón del cárter",
+    "Llave de filtro (cinta, cadena o copa)",
+    "Bandeja o balde de al menos 6 litros",
+    "Embudo",
+    "Llave de torque",
+    "Guantes de nitrilo y paños",
+    "Rampas o gata con caballetes"
+  ],
+  "repuestos": [
+    "Aceite de la viscosidad y norma indicadas en el manual (por ejemplo 5W-30 API SP)",
+    "Filtro de aceite para tu motor exacto",
+    "Golilla nueva para el tapón del cárter"
+  ],
+  "seguridad": [
+    "El aceite caliente quema: deja enfriar el motor unos minutos tras calentarlo.",
+    "Usa guantes de nitrilo; el aceite usado irrita la piel.",
+    "Si levantas el auto, usa siempre caballetes o rampas, nunca solo la gata.",
+    "El aceite usado es residuo peligroso: llévalo a un punto limpio o a un servicentro que lo reciba."
+  ],
+  "torques": [
+    { "componente": "Tapón del cárter", "valor": "25 a 45 N·m", "verificar": true },
+    { "componente": "Filtro de aceite", "valor": "A mano hasta tocar la empaquetadura, más 3/4 de vuelta", "verificar": false }
+  ],
+  "pasos": [
+    {
+      "titulo": "Calienta el motor y apágalo",
+      "detalle": [
+        "Haz funcionar el motor unos 5 minutos: el aceite tibio fluye mejor y arrastra más suciedad.",
+        "Apaga el motor y espera unos minutos para que no esté demasiado caliente."
+      ]
+    },
+    {
+      "titulo": "Abre la tapa de llenado",
+      "detalle": [
+        "Abre el capó y saca la tapa de llenado de aceite (tiene el dibujo de una aceitera).",
+        "Así entra aire y el aceite sale más rápido por abajo."
+      ]
+    },
+    {
+      "titulo": "Ubica el auto y la bandeja",
+      "detalle": [
+        "Sube el auto a rampas o levántalo con gata y caballetes.",
+        "Ubica el tapón del cárter: es un perno en la parte más baja del motor.",
+        "Pon la bandeja un poco desplazada hacia adelante: el chorro sale en ángulo."
+      ],
+      "advertencia": "No confundas el tapón del cárter con el de la caja de cambios. Si dudas, revisa el manual."
+    },
+    {
+      "titulo": "Suelta el tapón y deja escurrir",
+      "detalle": [
+        "Suelta el tapón con la llave y termina de sacarlo a mano, empujándolo hacia adentro mientras giras.",
+        "Retira la mano rápido cuando salga el tapón.",
+        "Deja escurrir unos 10 minutos, hasta que solo caigan gotas."
+      ],
+      "consejo": "Si el tapón cae a la bandeja, sácalo después con un imán."
+    },
+    {
+      "titulo": "Pon la golilla nueva y aprieta el tapón",
+      "detalle": [
+        "Limpia el tapón y la zona alrededor del agujero.",
+        "Cambia la golilla por una nueva: la vieja ya está aplastada y puede gotear.",
+        "Atornilla a mano y da el torque con la llave de torque."
+      ],
+      "torque": { "componente": "Tapón del cárter", "valor": "25 a 45 N·m", "verificar": true },
+      "advertencia": "El cárter suele ser de aluminio: si aprietas de más, se barre el hilo y la reparación es cara."
+    },
+    {
+      "titulo": "Saca el filtro viejo",
+      "detalle": [
+        "Mueve la bandeja bajo el filtro.",
+        "Gíralo en sentido contrario a las agujas del reloj con la llave de filtro.",
+        "Termina de sacarlo a mano, manteniéndolo con la boca hacia arriba: viene lleno de aceite."
+      ],
+      "herramientas": ["Llave de filtro"],
+      "consejo": "Revisa que la empaquetadura vieja haya salido con el filtro. Si queda pegada en el motor, el filtro nuevo goteará."
+    },
+    {
+      "titulo": "Monta el filtro nuevo",
+      "detalle": [
+        "Unta la empaquetadura de goma del filtro nuevo con un poco de aceite limpio.",
+        "Atorníllalo a mano hasta que la goma toque el motor.",
+        "Desde ahí, dale 3/4 de vuelta más a mano. No uses la llave para apretarlo."
+      ],
+      "torque": { "componente": "Filtro de aceite", "valor": "A mano hasta tocar la empaquetadura, más 3/4 de vuelta", "verificar": false }
+    },
+    {
+      "titulo": "Baja el auto y llena con aceite nuevo",
+      "detalle": [
+        "Baja el auto para que quede nivelado.",
+        "Con el embudo, echa el aceite nuevo por la tapa de llenado. Pon unos 300 ml menos que la capacidad indicada en el manual.",
+        "Espera un par de minutos para que baje al cárter."
+      ],
+      "herramientas": ["Embudo"]
+    },
+    {
+      "titulo": "Enciende y revisa fugas",
+      "detalle": [
+        "Pon la tapa de llenado y enciende el motor 1 minuto.",
+        "La luz de presión de aceite debe apagarse en pocos segundos.",
+        "Mira bajo el auto: no debe gotear ni por el tapón ni por el filtro."
+      ],
+      "advertencia": "Si la luz de aceite sigue encendida más de 10 segundos, apaga el motor de inmediato y revisa."
+    },
+    {
+      "titulo": "Mide el nivel con la varilla",
+      "detalle": [
+        "Apaga el motor y espera 5 minutos.",
+        "Saca la varilla, límpiala, métela hasta el fondo y vuelve a sacarla.",
+        "El nivel debe quedar cerca del máximo, sin pasarlo. Completa de a poco si falta."
+      ]
+    },
+    {
+      "titulo": "Registra el cambio y recicla",
+      "detalle": [
+        "Anota el kilometraje y la fecha en la libreta o en un adhesivo en el parabrisas.",
+        "Si el auto tiene indicador de mantención, reinícialo según el manual.",
+        "Vacía el aceite usado en un bidón cerrado y llévalo junto al filtro a un punto limpio."
+      ]
+    }
+  ],
+  "notasVehiculo": {
+    "toyota-hilux-2016": "Motores diésel GD usan aceite con norma para diésel (por ejemplo ACEA C2 o el indicado por Toyota) y más capacidad. Confirma litros en el manual.",
+    "mitsubishi-l200-2016": "Motor diésel con mayor capacidad de aceite. Usa la norma para diésel indicada por Mitsubishi.",
+    "peugeot-208-2020": "El motor PureTech es muy sensible a la calidad del aceite. Usa exactamente la norma indicada por el fabricante y no alargues el intervalo de cambio.",
+    "toyota-yaris-2014": "Algunos motores Toyota usan filtro de cartucho en carcasa plástica: se abre con una copa especial y se cambia también la junta tórica de la tapa."
+  }
+}

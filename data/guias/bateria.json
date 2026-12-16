@@ -1,0 +1,145 @@
+{
+  "id": "bateria",
+  "titulo": "Cambio de batería",
+  "sistema": "electrico",
+  "pieza": "Batería",
+  "escena": "bateria",
+  "dificultad": 1,
+  "tiempoMin": 25,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "resumen": "La batería entrega la energía para arrancar y alimenta la electrónica con el motor apagado. Dura en promedio entre 3 y 5 años. El orden en que se desconectan y conectan los bornes es lo más importante de este trabajo.",
+  "cuandoCambiar": [
+    "El motor gira lento al dar contacto o hace clic y no parte.",
+    "Tiene más de 4 años y ya te ha dejado botado.",
+    "Con el motor apagado mide menos de 12,4 V después de una noche.",
+    "La carcasa está hinchada, rota o con fuga de ácido."
+  ],
+  "herramientas": [
+    "Llave o dado de 10 mm (bornes en la mayoría de los autos)",
+    "Llave o dado para la sujeción (10, 12 o 13 mm)",
+    "Escobilla de bornes o cepillo de alambre",
+    "Guantes y lentes de seguridad",
+    "Multímetro (opcional, recomendado)"
+  ],
+  "repuestos": [
+    "Batería nueva con el mismo tamaño, polaridad y amperaje (Ah y CCA) que la original",
+    "Grasa o protector de bornes"
+  ],
+  "seguridad": [
+    "Usa lentes y guantes: el ácido de batería quema la piel y los ojos.",
+    "Nunca toques con la llave el borne positivo y una parte metálica del auto al mismo tiempo: hace chispa y corto.",
+    "Saca relojes, anillos y pulseras metálicas.",
+    "No fumes ni acerques llamas: la batería puede liberar hidrógeno."
+  ],
+  "torques": [
+    { "componente": "Abrazaderas de bornes", "valor": "5 a 8 N·m (firme, sin forzar)", "verificar": true }
+  ],
+  "pasos": [
+    {
+      "titulo": "Apaga todo y prepara el auto",
+      "detalle": [
+        "Apaga el motor, saca la llave y apaga luces y radio.",
+        "Si la radio pide código, búscalo antes en el manual o la tarjeta del auto.",
+        "Abre el capó y ubica la batería."
+      ],
+      "consejo": "Si quieres conservar la memoria de la radio y la configuración, puedes usar un mantenedor de memoria en la toma de 12 V."
+    },
+    {
+      "titulo": "Identifica los bornes",
+      "detalle": [
+        "El borne positivo está marcado con + y suele tener capuchón rojo.",
+        "El negativo está marcado con - y su cable va a la carrocería o al motor.",
+        "Fíjate en la posición de cada uno: la batería nueva debe quedar igual."
+      ]
+    },
+    {
+      "titulo": "Desconecta primero el borne negativo",
+      "detalle": [
+        "Suelta la tuerca de la abrazadera negativa con la llave de 10 mm.",
+        "Gira la abrazadera de lado a lado y tira hacia arriba para sacarla.",
+        "Aleja el cable para que no vuelva a tocar el borne."
+      ],
+      "herramientas": ["Llave de 10 mm"],
+      "advertencia": "Siempre el negativo primero. Si empiezas por el positivo y la llave toca metal, provocas un cortocircuito."
+    },
+    {
+      "titulo": "Desconecta el borne positivo",
+      "detalle": [
+        "Levanta el capuchón rojo.",
+        "Suelta la abrazadera positiva y sácala igual que la anterior."
+      ],
+      "herramientas": ["Llave de 10 mm"]
+    },
+    {
+      "titulo": "Saca la sujeción de la batería",
+      "detalle": [
+        "La batería va sujeta con una barra o con una pestaña en la base.",
+        "Suelta los pernos y guarda la sujeción aparte."
+      ]
+    },
+    {
+      "titulo": "Saca la batería vieja",
+      "detalle": [
+        "Levántala derecho hacia arriba con ambas manos o por su manilla. Pesa entre 10 y 20 kg.",
+        "Mantenla siempre vertical para que no se derrame ácido."
+      ],
+      "advertencia": "Dobla las rodillas al levantarla, no la espalda."
+    },
+    {
+      "titulo": "Limpia la bandeja y las abrazaderas",
+      "detalle": [
+        "Si hay polvo blanco o verde (sulfato), límpialo con escobilla.",
+        "Una mezcla de agua con bicarbonato neutraliza el ácido. Seca bien después.",
+        "Las abrazaderas deben quedar brillantes por dentro para que hagan buen contacto."
+      ],
+      "herramientas": ["Escobilla de bornes"]
+    },
+    {
+      "titulo": "Instala la batería nueva",
+      "detalle": [
+        "Bájala con cuidado en la bandeja, con el positivo hacia el mismo lado que la original.",
+        "Comprueba que asiente plana y no quede montada sobre ningún borde."
+      ]
+    },
+    {
+      "titulo": "Pon la sujeción",
+      "detalle": [
+        "Monta la barra o pestaña y aprieta hasta que la batería no se mueva.",
+        "No aprietes de más: puedes quebrar la carcasa."
+      ]
+    },
+    {
+      "titulo": "Conecta primero el borne positivo",
+      "detalle": [
+        "Pon la abrazadera positiva, empuja hasta el fondo y aprieta.",
+        "Pon una capa delgada de grasa protectora y baja el capuchón rojo."
+      ],
+      "torque": { "componente": "Abrazaderas de bornes", "valor": "5 a 8 N·m (firme, sin forzar)", "verificar": true }
+    },
+    {
+      "titulo": "Conecta el borne negativo al final",
+      "detalle": [
+        "Monta la abrazadera negativa y apriétala.",
+        "Es normal una chispa pequeña al tocar: es la electrónica despertando.",
+        "Intenta girar cada abrazadera con la mano: no deben moverse."
+      ],
+      "advertencia": "Conectar el negativo al último evita cortocircuitos mientras trabajas en el positivo."
+    },
+    {
+      "titulo": "Prueba el sistema",
+      "detalle": [
+        "Con el motor apagado, el multímetro debe marcar entre 12,4 y 12,8 V.",
+        "Arranca el motor: con el motor en marcha debe marcar entre 13,8 y 14,7 V, señal de que el alternador está cargando.",
+        "Configura la hora, la radio y, si el auto lo pide, recalibra los alzavidrios bajando y subiendo cada uno hasta el tope.",
+        "Lleva la batería vieja a un punto de reciclaje o devuélvela en la tienda."
+      ],
+      "herramientas": ["Multímetro"]
+    }
+  ],
+  "notasVehiculo": {
+    "peugeot-208-2020": "Si tiene sistema Stop & Start, necesita batería EFB o AGM. Una batería común se daña rápido y el Stop & Start deja de funcionar.",
+    "toyota-hilux-2016": "Las versiones diésel usan batería de mayor capacidad. Respeta el amperaje y CCA original, sobre todo si trabajas en zonas frías.",
+    "mitsubishi-l200-2016": "Versión diésel: usa batería de alta capacidad, igual a la original en Ah y CCA."
+  }
+}

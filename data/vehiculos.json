@@ -1,0 +1,17 @@
+[
+  { "id": "suzuki-swift-2017", "marca": "Suzuki", "modelo": "Swift", "generacion": "Cuarta generación", "anios": [2017, 2024], "motores": ["1.2 K12M", "1.2 K12C Dualjet"], "traccion": "Delantera" },
+  { "id": "suzuki-baleno-2016", "marca": "Suzuki", "modelo": "Baleno", "generacion": "Segunda generación", "anios": [2016, 2024], "motores": ["1.4 K14B"], "traccion": "Delantera" },
+  { "id": "chevrolet-sail-2016", "marca": "Chevrolet", "modelo": "Sail", "generacion": "Segunda generación", "anios": [2016, 2022], "motores": ["1.5"], "traccion": "Delantera" },
+  { "id": "chevrolet-groove-2021", "marca": "Chevrolet", "modelo": "Groove", "generacion": "Primera generación", "anios": [2021, 2025], "motores": ["1.5"], "traccion": "Delantera" },
+  { "id": "kia-morning-2017", "marca": "Kia", "modelo": "Morning", "generacion": "JA", "anios": [2017, 2024], "motores": ["1.0 Kappa", "1.25 Kappa"], "traccion": "Delantera" },
+  { "id": "kia-soluto-2019", "marca": "Kia", "modelo": "Soluto", "generacion": "Primera generación", "anios": [2019, 2025], "motores": ["1.4 Kappa"], "traccion": "Delantera" },
+  { "id": "hyundai-accent-2018", "marca": "Hyundai", "modelo": "Accent", "generacion": "HC", "anios": [2018, 2023], "motores": ["1.4 Kappa", "1.6 Gamma"], "traccion": "Delantera" },
+  { "id": "hyundai-grand-i10-2020", "marca": "Hyundai", "modelo": "Grand i10", "generacion": "Tercera generación", "anios": [2020, 2025], "motores": ["1.2 Kappa"], "traccion": "Delantera" },
+  { "id": "toyota-yaris-2014", "marca": "Toyota", "modelo": "Yaris", "generacion": "XP150", "anios": [2014, 2023], "motores": ["1.5 2NR-FE"], "traccion": "Delantera" },
+  { "id": "toyota-hilux-2016", "marca": "Toyota", "modelo": "Hilux", "generacion": "AN120 / AN130", "anios": [2016, 2025], "motores": ["2.4 2GD-FTV diésel", "2.8 1GD-FTV diésel", "2.7 2TR-FE"], "traccion": "Trasera / 4x4" },
+  { "id": "peugeot-208-2020", "marca": "Peugeot", "modelo": "208", "generacion": "Segunda generación", "anios": [2020, 2025], "motores": ["1.2 PureTech"], "traccion": "Delantera" },
+  { "id": "mg-zs-2018", "marca": "MG", "modelo": "ZS", "generacion": "Primera generación", "anios": [2018, 2025], "motores": ["1.5"], "traccion": "Delantera" },
+  { "id": "chery-tiggo-2-2018", "marca": "Chery", "modelo": "Tiggo 2", "generacion": "Primera generación", "anios": [2018, 2024], "motores": ["1.5"], "traccion": "Delantera" },
+  { "id": "mitsubishi-l200-2016", "marca": "Mitsubishi", "modelo": "L200", "generacion": "Quinta generación", "anios": [2016, 2024], "motores": ["2.4 4N15 diésel"], "traccion": "Trasera / 4x4" },
+  { "id": "nissan-versa-2020", "marca": "Nissan", "modelo": "Versa", "generacion": "N18", "anios": [2020, 2025], "motores": ["1.6 HR16DE"], "traccion": "Delantera" }
+]

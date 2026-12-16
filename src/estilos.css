@@ -200,3 +200,12 @@ a.tarjeta:hover { border-color: var(--acento); transform: translateY(-2px); }
 .paso-variante { display: inline-block; margin-left: 0.5rem; font-size: 0.72rem; vertical-align: middle; }
 .motor-aviso { background: rgba(255, 122, 26, 0.1); border: 1px solid var(--acento); border-radius: 14px; padding: 0.8rem 1rem; margin-bottom: 1rem; }
 .motor-aviso .chips { margin-top: 0.5rem; }
+
+/* Catálogo grande: buscador y datos del vehículo */
+.encabezado-catalogo { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; margin-bottom: 1rem; }
+.encabezado-catalogo h2 { margin: 0; }
+.encabezado-catalogo h2 small { font-size: 0.85rem; font-weight: 500; color: var(--texto-2); margin-left: 0.5rem; }
+.buscador { flex: 1 1 280px; max-width: 420px; padding: 0.7rem 1rem; border-radius: 12px; border: 1px solid var(--borde); background: var(--superficie); color: inherit; font: inherit; }
+.buscador:focus { outline: 2px solid var(--acento); outline-offset: 1px; }
+.ficha-vehiculo__datos { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.ficha-vehiculo__datos span { font-size: 0.82rem; padding: 0.2rem 0.6rem; border-radius: 999px; border: 1px solid var(--borde); }

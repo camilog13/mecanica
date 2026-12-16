@@ -1,29 +1,1076 @@
 [
-  { "id": "suzuki-k12m", "nombre": "1.2 K12M", "fabricante": "Suzuki", "combustible": "bencina", "cilindros": 4, "cilindradaCc": 1197, "distribucion": "cadena" },
-  { "id": "suzuki-k12c", "nombre": "1.2 K12C Dualjet", "fabricante": "Suzuki", "combustible": "bencina", "cilindros": 4, "cilindradaCc": 1197, "distribucion": "cadena",
-    "ficha": { "aceite": { "viscosidad": "0W-20, 5W-30 u otras según manual (10W-30 preferido en climas cálidos)", "norma": "API SL, SM o SN / ILSAC GF-3 a GF-5 / ACEA A1/B1 a A5/B5" } },
-    "fuentes": [{ "titulo": "Manual del propietario Suzuki (motores K10C y K12C), sección aceite de motor", "url": "https://www.manualslib.com/manual/1883352/Suzuki-Baleno.html?page=381" }] },
-  { "id": "suzuki-k14b", "nombre": "1.4 K14B", "fabricante": "Suzuki", "combustible": "bencina", "cilindros": 4, "cilindradaCc": 1373, "distribucion": "cadena" },
-  { "id": "chevrolet-sail-15", "nombre": "1.5", "fabricante": "Chevrolet (SGMW)", "combustible": "bencina", "cilindros": 4 },
-  { "id": "chevrolet-groove-15", "nombre": "1.5", "fabricante": "Chevrolet (SGMW)", "combustible": "bencina", "cilindros": 4 },
-  { "id": "kia-kappa-10", "nombre": "1.0 Kappa MPI", "fabricante": "Hyundai-Kia", "combustible": "bencina", "cilindros": 3, "cilindradaCc": 998, "distribucion": "cadena",
-    "ficha": { "aceite": { "litrosConFiltro": "2,9 L", "viscosidad": "0W-20 (Centro y Sudamérica)", "norma": "API / ILSAC vigente" }, "refrigerante": { "litros": "5,0 L", "tipo": "Etilenglicol a base de fosfatos (Kia)" }, "frenos": { "liquido": "DOT 4 / DOT 4 LV" } },
-    "fuentes": [{ "titulo": "Manual del propietario Kia Picanto/Morning JA: lubricantes y capacidades", "url": "https://ownersmanual.kia.com/full_webhelp/JA/2025/en_GB/topics/chapter9_7.html" }] },
-  { "id": "kia-kappa-125", "nombre": "1.25 Kappa MPI", "fabricante": "Hyundai-Kia", "combustible": "bencina", "cilindros": 4, "cilindradaCc": 1248, "distribucion": "cadena",
-    "ficha": { "aceite": { "litrosConFiltro": "3,5 L", "viscosidad": "5W-20 (Centro y Sudamérica)", "norma": "ACEA A5/B5" }, "refrigerante": { "litros": "5,5 L", "tipo": "Etilenglicol a base de fosfatos (Kia)" }, "frenos": { "liquido": "DOT 4 / DOT 4 LV" } },
-    "fuentes": [{ "titulo": "Manual del propietario Kia Picanto/Morning JA (motor 1.2 MPI): lubricantes y capacidades", "url": "https://ownersmanual.kia.com/full_webhelp/JA/2025/en_GB/topics/chapter9_7.html" }] },
-  { "id": "kia-kappa-14", "nombre": "1.4 Kappa MPI", "fabricante": "Hyundai-Kia", "combustible": "bencina", "cilindros": 4, "cilindradaCc": 1368, "distribucion": "cadena" },
-  { "id": "hyundai-kappa-12", "nombre": "1.2 Kappa MPI", "fabricante": "Hyundai-Kia", "combustible": "bencina", "cilindros": 4, "cilindradaCc": 1197, "distribucion": "cadena" },
-  { "id": "hyundai-gamma-16", "nombre": "1.6 Gamma MPI", "fabricante": "Hyundai-Kia", "combustible": "bencina", "cilindros": 4, "cilindradaCc": 1591, "distribucion": "cadena" },
-  { "id": "toyota-2nr-fe", "nombre": "1.5 2NR-FE", "fabricante": "Toyota", "combustible": "bencina", "cilindros": 4, "cilindradaCc": 1496, "distribucion": "cadena" },
-  { "id": "toyota-2tr-fe", "nombre": "2.7 2TR-FE", "fabricante": "Toyota", "combustible": "bencina", "cilindros": 4, "cilindradaCc": 2694, "distribucion": "cadena" },
-  { "id": "toyota-2gd-ftv", "nombre": "2.4 2GD-FTV", "fabricante": "Toyota", "combustible": "diesel", "cilindros": 4, "cilindradaCc": 2393, "distribucion": "cadena" },
-  { "id": "toyota-1gd-ftv", "nombre": "2.8 1GD-FTV", "fabricante": "Toyota", "combustible": "diesel", "cilindros": 4, "cilindradaCc": 2755, "distribucion": "cadena" },
-  { "id": "psa-eb2-puretech", "nombre": "1.2 PureTech", "fabricante": "Stellantis (PSA)", "combustible": "bencina", "cilindros": 3, "cilindradaCc": 1199, "distribucion": "correa bañada en aceite",
-    "ficha": { "aceite": { "litrosConFiltro": "3,5 L", "viscosidad": "0W-30", "norma": "La indicada por Peugeot para PureTech (por ejemplo PSA B71 2312 o la más reciente)" } },
-    "fuentes": [{ "titulo": "Auto-ABC: mantenimiento Peugeot 208 1.2 (2019)", "url": "https://www.auto-abc.eu/Peugeot-208/v20445-2019/service" }] },
-  { "id": "mg-15", "nombre": "1.5", "fabricante": "SAIC MG", "combustible": "bencina", "cilindros": 4, "cilindradaCc": 1498 },
-  { "id": "chery-15", "nombre": "1.5", "fabricante": "Chery", "combustible": "bencina", "cilindros": 4, "cilindradaCc": 1497 },
-  { "id": "mitsubishi-4n15", "nombre": "2.4 4N15", "fabricante": "Mitsubishi", "combustible": "diesel", "cilindros": 4, "cilindradaCc": 2442, "distribucion": "cadena" },
-  { "id": "nissan-hr16de", "nombre": "1.6 HR16DE", "fabricante": "Nissan", "combustible": "bencina", "cilindros": 4, "cilindradaCc": 1598, "distribucion": "cadena" }
+  {
+    "id": "suzuki-k12m",
+    "nombre": "1.2 K12M",
+    "fabricante": "Suzuki",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1197,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "suzuki-k12c",
+    "nombre": "1.2 K12C Dualjet",
+    "fabricante": "Suzuki",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1197,
+    "distribucion": "cadena",
+    "ficha": {
+      "aceite": {
+        "viscosidad": "0W-20, 5W-30 u otras según manual (10W-30 preferido en climas cálidos)",
+        "norma": "API SL, SM o SN / ILSAC GF-3 a GF-5 / ACEA A1/B1 a A5/B5"
+      }
+    },
+    "fuentes": [
+      {
+        "titulo": "Manual del propietario Suzuki (motores K10C y K12C), sección aceite de motor",
+        "url": "https://www.manualslib.com/manual/1883352/Suzuki-Baleno.html?page=381"
+      }
+    ]
+  },
+  {
+    "id": "suzuki-k14b",
+    "nombre": "1.4 K14B",
+    "fabricante": "Suzuki",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1373,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "chevrolet-sail-15",
+    "nombre": "1.5",
+    "fabricante": "Chevrolet (SGMW)",
+    "combustible": "bencina",
+    "cilindros": 4
+  },
+  {
+    "id": "chevrolet-groove-15",
+    "nombre": "1.5",
+    "fabricante": "Chevrolet (SGMW)",
+    "combustible": "bencina",
+    "cilindros": 4
+  },
+  {
+    "id": "kia-kappa-10",
+    "nombre": "1.0 Kappa MPI",
+    "fabricante": "Hyundai-Kia",
+    "combustible": "bencina",
+    "cilindros": 3,
+    "cilindradaCc": 998,
+    "distribucion": "cadena",
+    "ficha": {
+      "aceite": {
+        "litrosConFiltro": "2,9 L",
+        "viscosidad": "0W-20 (Centro y Sudamérica)",
+        "norma": "API / ILSAC vigente"
+      },
+      "refrigerante": {
+        "litros": "5,0 L",
+        "tipo": "Etilenglicol a base de fosfatos (Kia)"
+      },
+      "frenos": {
+        "liquido": "DOT 4 / DOT 4 LV"
+      }
+    },
+    "fuentes": [
+      {
+        "titulo": "Manual del propietario Kia Picanto/Morning JA: lubricantes y capacidades",
+        "url": "https://ownersmanual.kia.com/full_webhelp/JA/2025/en_GB/topics/chapter9_7.html"
+      }
+    ]
+  },
+  {
+    "id": "kia-kappa-125",
+    "nombre": "1.25 Kappa MPI",
+    "fabricante": "Hyundai-Kia",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1248,
+    "distribucion": "cadena",
+    "ficha": {
+      "aceite": {
+        "litrosConFiltro": "3,5 L",
+        "viscosidad": "5W-20 (Centro y Sudamérica)",
+        "norma": "ACEA A5/B5"
+      },
+      "refrigerante": {
+        "litros": "5,5 L",
+        "tipo": "Etilenglicol a base de fosfatos (Kia)"
+      },
+      "frenos": {
+        "liquido": "DOT 4 / DOT 4 LV"
+      }
+    },
+    "fuentes": [
+      {
+        "titulo": "Manual del propietario Kia Picanto/Morning JA (motor 1.2 MPI): lubricantes y capacidades",
+        "url": "https://ownersmanual.kia.com/full_webhelp/JA/2025/en_GB/topics/chapter9_7.html"
+      }
+    ]
+  },
+  {
+    "id": "kia-kappa-14",
+    "nombre": "1.4 Kappa MPI",
+    "fabricante": "Hyundai-Kia",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1368,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "hyundai-kappa-12",
+    "nombre": "1.2 Kappa MPI",
+    "fabricante": "Hyundai-Kia",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1197,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "hyundai-gamma-16",
+    "nombre": "1.6 Gamma MPI",
+    "fabricante": "Hyundai-Kia",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1591,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "toyota-2nr-fe",
+    "nombre": "1.5 2NR-FE",
+    "fabricante": "Toyota",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1496,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "toyota-2tr-fe",
+    "nombre": "2.7 2TR-FE",
+    "fabricante": "Toyota",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 2694,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "toyota-2gd-ftv",
+    "nombre": "2.4 2GD-FTV",
+    "fabricante": "Toyota",
+    "combustible": "diesel",
+    "cilindros": 4,
+    "cilindradaCc": 2393,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "toyota-1gd-ftv",
+    "nombre": "2.8 1GD-FTV",
+    "fabricante": "Toyota",
+    "combustible": "diesel",
+    "cilindros": 4,
+    "cilindradaCc": 2755,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "psa-eb2-puretech",
+    "nombre": "1.2 PureTech",
+    "fabricante": "Stellantis (PSA)",
+    "combustible": "bencina",
+    "cilindros": 3,
+    "cilindradaCc": 1199,
+    "distribucion": "correa bañada en aceite",
+    "ficha": {
+      "aceite": {
+        "litrosConFiltro": "3,5 L",
+        "viscosidad": "0W-30",
+        "norma": "La indicada por Peugeot para PureTech (por ejemplo PSA B71 2312 o la más reciente)"
+      }
+    },
+    "fuentes": [
+      {
+        "titulo": "Auto-ABC: mantenimiento Peugeot 208 1.2 (2019)",
+        "url": "https://www.auto-abc.eu/Peugeot-208/v20445-2019/service"
+      }
+    ]
+  },
+  {
+    "id": "mg-15",
+    "nombre": "1.5",
+    "fabricante": "SAIC MG",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1498
+  },
+  {
+    "id": "chery-15",
+    "nombre": "1.5",
+    "fabricante": "Chery",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1497
+  },
+  {
+    "id": "mitsubishi-4n15",
+    "nombre": "2.4 4N15",
+    "fabricante": "Mitsubishi",
+    "combustible": "diesel",
+    "cilindros": 4,
+    "cilindradaCc": 2442,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "nissan-hr16de",
+    "nombre": "1.6 HR16DE",
+    "fabricante": "Nissan",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1598,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "toyota-2zr-fe",
+    "nombre": "1.8 2ZR-FE",
+    "fabricante": "Toyota",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1798,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "toyota-2zr-fxe",
+    "nombre": "1.8 Hybrid 2ZR-FXE",
+    "fabricante": "Toyota",
+    "combustible": "hibrido",
+    "cilindros": 4,
+    "cilindradaCc": 1798,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "toyota-m20a-fks",
+    "nombre": "2.0 M20A-FKS",
+    "fabricante": "Toyota",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1987,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "toyota-a25a-fks",
+    "nombre": "2.5 A25A-FKS",
+    "fabricante": "Toyota",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 2487,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "toyota-a25a-fxs",
+    "nombre": "2.5 Hybrid A25A-FXS",
+    "fabricante": "Toyota",
+    "combustible": "hibrido",
+    "cilindros": 4,
+    "cilindradaCc": 2487,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "toyota-2nr-ve",
+    "nombre": "1.5 2NR-VE",
+    "fabricante": "Toyota",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1496,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "toyota-2gr-fks",
+    "nombre": "3.5 V6 2GR-FKS",
+    "fabricante": "Toyota",
+    "combustible": "bencina",
+    "cilindros": 6,
+    "cilindradaCc": 3456,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "suzuki-m16a",
+    "nombre": "1.6 M16A",
+    "fabricante": "Suzuki",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1586,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "suzuki-k14c",
+    "nombre": "1.4 Boosterjet K14C",
+    "fabricante": "Suzuki",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1373,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "suzuki-k15b",
+    "nombre": "1.5 K15B",
+    "fabricante": "Suzuki",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1462,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "suzuki-k10b",
+    "nombre": "1.0 K10B",
+    "fabricante": "Suzuki",
+    "combustible": "bencina",
+    "cilindros": 3,
+    "cilindradaCc": 998,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "suzuki-k10c",
+    "nombre": "1.0 K10C Dualjet",
+    "fabricante": "Suzuki",
+    "combustible": "bencina",
+    "cilindros": 3,
+    "cilindradaCc": 998,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "chevrolet-10t",
+    "nombre": "1.0 Turbo",
+    "fabricante": "GM",
+    "combustible": "bencina",
+    "cilindros": 3,
+    "cilindradaCc": 999
+  },
+  {
+    "id": "chevrolet-12",
+    "nombre": "1.2",
+    "fabricante": "GM",
+    "combustible": "bencina",
+    "cilindros": 3,
+    "cilindradaCc": 1199
+  },
+  {
+    "id": "chevrolet-12t",
+    "nombre": "1.2 Turbo",
+    "fabricante": "GM",
+    "combustible": "bencina",
+    "cilindros": 3,
+    "cilindradaCc": 1199
+  },
+  {
+    "id": "chevrolet-b12d",
+    "nombre": "1.2 B12D",
+    "fabricante": "GM",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1206
+  },
+  {
+    "id": "chevrolet-28-duramax",
+    "nombre": "2.8 Duramax",
+    "fabricante": "GM",
+    "combustible": "diesel",
+    "cilindros": 4,
+    "cilindradaCc": 2776
+  },
+  {
+    "id": "chevrolet-53-v8",
+    "nombre": "5.3 V8",
+    "fabricante": "GM",
+    "combustible": "bencina",
+    "cilindros": 8,
+    "cilindradaCc": 5328
+  },
+  {
+    "id": "chevrolet-15t",
+    "nombre": "1.5 Turbo",
+    "fabricante": "GM",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1490
+  },
+  {
+    "id": "hyundai-20-mpi",
+    "nombre": "2.0 MPi",
+    "fabricante": "Hyundai",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1999,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "hyundai-16-tgdi",
+    "nombre": "1.6 T-GDi",
+    "fabricante": "Hyundai",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1598,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "hyundai-15-mpi",
+    "nombre": "1.5 MPi Smartstream",
+    "fabricante": "Hyundai",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1497,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "hyundai-24-theta",
+    "nombre": "2.4 Theta II",
+    "fabricante": "Hyundai",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 2359,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "hyundai-22-crdi",
+    "nombre": "2.2 CRDi",
+    "fabricante": "Hyundai",
+    "combustible": "diesel",
+    "cilindros": 4,
+    "cilindradaCc": 2199,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "hyundai-25-crdi",
+    "nombre": "2.5 CRDi",
+    "fabricante": "Hyundai",
+    "combustible": "diesel",
+    "cilindros": 4,
+    "cilindradaCc": 2497
+  },
+  {
+    "id": "hyundai-kona-ev",
+    "nombre": "Eléctrico Kona",
+    "fabricante": "Hyundai",
+    "combustible": "electrico",
+    "cilindros": 0
+  },
+  {
+    "id": "nissan-yd25",
+    "nombre": "2.5 YD25 dCi",
+    "fabricante": "Nissan",
+    "combustible": "diesel",
+    "cilindros": 4,
+    "cilindradaCc": 2488,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "nissan-qr25de",
+    "nombre": "2.5 QR25DE",
+    "fabricante": "Nissan",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 2488,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "nissan-mr20dd",
+    "nombre": "2.0 MR20DD",
+    "fabricante": "Nissan",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1997,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "nissan-mr20de",
+    "nombre": "2.0 MR20DE",
+    "fabricante": "Nissan",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1997,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "nissan-leaf-ev",
+    "nombre": "Eléctrico Leaf",
+    "fabricante": "Nissan",
+    "combustible": "electrico",
+    "cilindros": 0
+  },
+  {
+    "id": "mitsubishi-4b11",
+    "nombre": "2.0 4B11",
+    "fabricante": "Mitsubishi",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1998,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "mitsubishi-4b12",
+    "nombre": "2.4 4B12",
+    "fabricante": "Mitsubishi",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 2360,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "mitsubishi-3a92",
+    "nombre": "1.2 3A92",
+    "fabricante": "Mitsubishi",
+    "combustible": "bencina",
+    "cilindros": 3,
+    "cilindradaCc": 1193,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "mazda-skyg-15",
+    "nombre": "1.5 Skyactiv-G",
+    "fabricante": "Mazda",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1496,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "mazda-skyg-20",
+    "nombre": "2.0 Skyactiv-G",
+    "fabricante": "Mazda",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1998,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "mazda-skyg-25",
+    "nombre": "2.5 Skyactiv-G",
+    "fabricante": "Mazda",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 2488,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "mazda-skyd-22",
+    "nombre": "2.2 Skyactiv-D",
+    "fabricante": "Mazda",
+    "combustible": "diesel",
+    "cilindros": 4,
+    "cilindradaCc": 2191,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "isuzu-4jj3",
+    "nombre": "3.0 4JJ3",
+    "fabricante": "Isuzu",
+    "combustible": "diesel",
+    "cilindros": 4,
+    "cilindradaCc": 2999
+  },
+  {
+    "id": "ford-22-tdci",
+    "nombre": "2.2 TDCi",
+    "fabricante": "Ford",
+    "combustible": "diesel",
+    "cilindros": 4,
+    "cilindradaCc": 2198
+  },
+  {
+    "id": "ford-32-tdci",
+    "nombre": "3.2 TDCi",
+    "fabricante": "Ford",
+    "combustible": "diesel",
+    "cilindros": 5,
+    "cilindradaCc": 3198
+  },
+  {
+    "id": "ford-35-ecoboost",
+    "nombre": "3.5 V6 EcoBoost",
+    "fabricante": "Ford",
+    "combustible": "bencina",
+    "cilindros": 6,
+    "cilindradaCc": 3496,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "ford-50-v8",
+    "nombre": "5.0 V8 Coyote",
+    "fabricante": "Ford",
+    "combustible": "bencina",
+    "cilindros": 8,
+    "cilindradaCc": 5038,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "ford-15-ecoboost",
+    "nombre": "1.5 EcoBoost",
+    "fabricante": "Ford",
+    "combustible": "bencina",
+    "cilindros": 3,
+    "cilindradaCc": 1497
+  },
+  {
+    "id": "ford-20-ecoboost",
+    "nombre": "2.0 EcoBoost",
+    "fabricante": "Ford",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1999,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "ford-15-dragon",
+    "nombre": "1.5 Dragon",
+    "fabricante": "Ford",
+    "combustible": "bencina",
+    "cilindros": 3,
+    "cilindradaCc": 1497
+  },
+  {
+    "id": "ford-16-sigma",
+    "nombre": "1.6 Sigma",
+    "fabricante": "Ford",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1596,
+    "distribucion": "correa"
+  },
+  {
+    "id": "vw-16-msi",
+    "nombre": "1.6 MSI",
+    "fabricante": "Volkswagen",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1598,
+    "distribucion": "correa"
+  },
+  {
+    "id": "vw-10-tsi",
+    "nombre": "1.0 TSI",
+    "fabricante": "Volkswagen",
+    "combustible": "bencina",
+    "cilindros": 3,
+    "cilindradaCc": 999,
+    "distribucion": "correa"
+  },
+  {
+    "id": "vw-14-tsi",
+    "nombre": "1.4 TSI",
+    "fabricante": "Volkswagen",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1395,
+    "distribucion": "correa"
+  },
+  {
+    "id": "vw-20-tsi",
+    "nombre": "2.0 TSI",
+    "fabricante": "Volkswagen",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1984,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "vw-20-tdi",
+    "nombre": "2.0 TDI",
+    "fabricante": "Volkswagen",
+    "combustible": "diesel",
+    "cilindros": 4,
+    "cilindradaCc": 1968,
+    "distribucion": "correa"
+  },
+  {
+    "id": "vw-30-v6-tdi",
+    "nombre": "3.0 V6 TDI",
+    "fabricante": "Volkswagen",
+    "combustible": "diesel",
+    "cilindros": 6,
+    "cilindradaCc": 2967,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "vw-16-ea111",
+    "nombre": "1.6 8V EA111",
+    "fabricante": "Volkswagen",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1598,
+    "distribucion": "correa"
+  },
+  {
+    "id": "psa-16-thp",
+    "nombre": "1.6 THP",
+    "fabricante": "PSA",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1598,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "psa-15-bluehdi",
+    "nombre": "1.5 BlueHDi",
+    "fabricante": "PSA",
+    "combustible": "diesel",
+    "cilindros": 4,
+    "cilindradaCc": 1499
+  },
+  {
+    "id": "psa-16-vti",
+    "nombre": "1.6 VTi",
+    "fabricante": "PSA",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1587
+  },
+  {
+    "id": "renault-h4m",
+    "nombre": "1.6 SCe H4M",
+    "fabricante": "Renault-Nissan",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1598,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "renault-b4d",
+    "nombre": "1.0 SCe B4D",
+    "fabricante": "Renault",
+    "combustible": "bencina",
+    "cilindros": 3,
+    "cilindradaCc": 999
+  },
+  {
+    "id": "renault-k4m",
+    "nombre": "1.6 16V K4M",
+    "fabricante": "Renault",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1598,
+    "distribucion": "correa"
+  },
+  {
+    "id": "renault-m9t",
+    "nombre": "2.3 dCi M9T",
+    "fabricante": "Renault",
+    "combustible": "diesel",
+    "cilindros": 4,
+    "cilindradaCc": 2298,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "honda-k20c2",
+    "nombre": "2.0 K20C2",
+    "fabricante": "Honda",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1996,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "honda-l15b7",
+    "nombre": "1.5 Turbo L15B7",
+    "fabricante": "Honda",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1498,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "honda-k24w",
+    "nombre": "2.4 K24W",
+    "fabricante": "Honda",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 2356,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "honda-r18",
+    "nombre": "1.8 R18",
+    "fabricante": "Honda",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1799,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "honda-l15",
+    "nombre": "1.5 L15",
+    "fabricante": "Honda",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1497,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "subaru-fb20",
+    "nombre": "2.0 FB20 bóxer",
+    "fabricante": "Subaru",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1995,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "subaru-fb25",
+    "nombre": "2.5 FB25 bóxer",
+    "fabricante": "Subaru",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 2498,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "bmw-b48",
+    "nombre": "2.0 B48",
+    "fabricante": "BMW",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1998,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "bmw-b47",
+    "nombre": "2.0d B47",
+    "fabricante": "BMW",
+    "combustible": "diesel",
+    "cilindros": 4,
+    "cilindradaCc": 1995,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "bmw-b38",
+    "nombre": "1.5 B38",
+    "fabricante": "BMW",
+    "combustible": "bencina",
+    "cilindros": 3,
+    "cilindradaCc": 1499,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "mb-m274",
+    "nombre": "2.0 M274",
+    "fabricante": "Mercedes-Benz",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1991,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "mb-m282",
+    "nombre": "1.3 M282",
+    "fabricante": "Mercedes-Benz",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1332,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "mb-om651",
+    "nombre": "2.1 CDI OM651",
+    "fabricante": "Mercedes-Benz",
+    "combustible": "diesel",
+    "cilindros": 4,
+    "cilindradaCc": 2143,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "volvo-20-vea",
+    "nombre": "2.0 Drive-E (VEA)",
+    "fabricante": "Volvo",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1969,
+    "distribucion": "correa"
+  },
+  {
+    "id": "volvo-15-t3",
+    "nombre": "1.5 T3",
+    "fabricante": "Volvo",
+    "combustible": "bencina",
+    "cilindros": 3,
+    "cilindradaCc": 1477,
+    "distribucion": "correa"
+  },
+  {
+    "id": "volvo-xc40-ev",
+    "nombre": "Eléctrico XC40 Recharge",
+    "fabricante": "Volvo",
+    "combustible": "electrico",
+    "cilindros": 0
+  },
+  {
+    "id": "fca-24-tigershark",
+    "nombre": "2.4 Tigershark",
+    "fabricante": "FCA",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 2360,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "fca-18-etorq",
+    "nombre": "1.8 E.torQ",
+    "fabricante": "FCA",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1747,
+    "distribucion": "correa"
+  },
+  {
+    "id": "fca-36-pentastar",
+    "nombre": "3.6 V6 Pentastar",
+    "fabricante": "FCA",
+    "combustible": "bencina",
+    "cilindros": 6,
+    "cilindradaCc": 3604,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "fca-57-hemi",
+    "nombre": "5.7 V8 HEMI",
+    "fabricante": "FCA",
+    "combustible": "bencina",
+    "cilindros": 8,
+    "cilindradaCc": 5654,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "fiat-10-fire",
+    "nombre": "1.0 Fire",
+    "fabricante": "Fiat",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 999,
+    "distribucion": "correa"
+  },
+  {
+    "id": "fiat-14-fire",
+    "nombre": "1.4 Fire",
+    "fabricante": "Fiat",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1368,
+    "distribucion": "correa"
+  },
+  {
+    "id": "fiat-13-firefly",
+    "nombre": "1.3 Firefly",
+    "fabricante": "Fiat",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1332,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "gwm-20-diesel",
+    "nombre": "2.0 GW4D20 diésel",
+    "fabricante": "Great Wall",
+    "combustible": "diesel",
+    "cilindros": 4,
+    "cilindradaCc": 1996
+  },
+  {
+    "id": "gwm-15t",
+    "nombre": "1.5 Turbo",
+    "fabricante": "Great Wall",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1499
+  },
+  {
+    "id": "changan-15",
+    "nombre": "1.5",
+    "fabricante": "Changan",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1499
+  },
+  {
+    "id": "chery-15t",
+    "nombre": "1.5 Turbo",
+    "fabricante": "Chery",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1498
+  },
+  {
+    "id": "mg-15t",
+    "nombre": "1.5 Turbo",
+    "fabricante": "SAIC",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1490
+  },
+  {
+    "id": "mg-zs-ev",
+    "nombre": "Eléctrico ZS EV",
+    "fabricante": "SAIC",
+    "combustible": "electrico",
+    "cilindros": 0
+  },
+  {
+    "id": "byd-dolphin-ev",
+    "nombre": "Eléctrico Dolphin",
+    "fabricante": "BYD",
+    "combustible": "electrico",
+    "cilindros": 0
+  },
+  {
+    "id": "byd-atto3-ev",
+    "nombre": "Eléctrico Atto 3",
+    "fabricante": "BYD",
+    "combustible": "electrico",
+    "cilindros": 0
+  },
+  {
+    "id": "byd-15-dmi",
+    "nombre": "1.5 DM-i híbrido enchufable",
+    "fabricante": "BYD",
+    "combustible": "hibrido",
+    "cilindros": 4,
+    "cilindradaCc": 1498
+  },
+  {
+    "id": "tesla-model3-ev",
+    "nombre": "Eléctrico Model 3",
+    "fabricante": "Tesla",
+    "combustible": "electrico",
+    "cilindros": 0
+  },
+  {
+    "id": "tesla-modely-ev",
+    "nombre": "Eléctrico Model Y",
+    "fabricante": "Tesla",
+    "combustible": "electrico",
+    "cilindros": 0
+  },
+  {
+    "id": "ssangyong-22-diesel",
+    "nombre": "2.2 e-XDi",
+    "fabricante": "SsangYong",
+    "combustible": "diesel",
+    "cilindros": 4,
+    "cilindradaCc": 2157,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "ssangyong-16",
+    "nombre": "1.6 e-XGi",
+    "fabricante": "SsangYong",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1597,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "skoda-15-tsi",
+    "nombre": "1.5 TSI",
+    "fabricante": "Volkswagen",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1498,
+    "distribucion": "correa"
+  }
 ]

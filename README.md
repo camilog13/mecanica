@@ -47,8 +47,12 @@ Importante: Hostinger reemplaza los archivos en cada despliegue, así que el con
 - `data/motores.json`: cada motor es una ficha (combustible, cilindros, cilindrada, distribución y una `ficha` con capacidades y especificaciones, siempre con su `fuentes`). Un dato sin fuente no se carga: la app muestra "confirma en el manual".
 - `data/vehiculos.json`: cada vehículo lista los `id` de sus motores.
 - En cada guía:
+  - Combustibles posibles en `data/motores.json`: `bencina`, `diesel`, `hibrido`, `electrico` (los eléctricos llevan `cilindros: 0`). En híbridos y eléctricos se agrega sola la advertencia de alto voltaje.
+  - Atributos del vehículo en `data/vehiculos.json`: `carroceria` (hatchback, sedan, suv, pickup, van), `suspensionDelantera` (mcpherson, doble-horquilla, eje-rigido, multibrazo) y `frenoTrasero` (tambor, disco). Si no hay certeza, se deja sin el campo y la guía muestra la nota general.
   - `requiere`: por ejemplo `{ "combustible": ["bencina"] }`. La guía aparece como "No aplica" en motores que no cumplen (bujías en diésel).
-  - `variantes`: cambios para ciertos `vehiculos`, `motores`, `combustible` o `cilindros`. Pueden traer una `nota`, `torques` propios y cambios de pasos (`reemplazar`, `agregar`, `quitar`).
+  - `requiere.motivos`: texto propio por combustible, por ejemplo `{ "electrico": "Los eléctricos no tienen bujías." }`.
+  - `excluyeSi`: lista de `{ si, motivo }`. Si se cumple `si`, la guía aparece como "No aplica" con ese motivo (amortiguadores McPherson en suspensión de doble horquilla, balatas en autos con disco atrás).
+  - `variantes`: cambios para ciertos `vehiculos`, `motores`, `combustible`, `cilindros` o atributos del `vehiculo` (`carroceria`, `suspensionDelantera`, `frenoTrasero`, `traccion`). Pueden traer una `nota`, `torques` propios y cambios de pasos (`reemplazar`, `agregar`, `quitar`).
   - Marcadores en el texto que se completan con la ficha del motor: `{{cilindros}}`, `{{motor}}`, `{{aceite.litrosConFiltro|la cantidad indicada en el manual}}` (lo que va después de `|` se muestra si falta el dato).
 - La lógica está en `server/resolver.js`. La API recibe `?vehiculo=` y `?motor=` y entrega la guía ya adaptada.
 

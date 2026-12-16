@@ -147,6 +147,15 @@
         ]
       },
       "nota": "En camionetas con válvula sensora de carga (LSPV) en el eje trasero, el orden y el procedimiento de purga pueden ser distintos. Revisa el manual de servicio antes de empezar."
+    },
+    {
+      "si": {
+        "combustible": [
+          "hibrido",
+          "electrico"
+        ]
+      },
+      "nota": "Híbrido o eléctrico: muchos tienen un sistema de freno con bomba eléctrica que puede activarse solo al abrir la puerta o pisar el pedal. Antes de tocar los frenos, revisa en el manual cómo dejarlo en modo mantenimiento. El freno regenerativo hace que pastillas y discos se gasten menos, pero se oxidan más."
     }
   ]
 }

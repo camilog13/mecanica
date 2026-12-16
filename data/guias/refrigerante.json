@@ -142,5 +142,29 @@
     "toyota-yaris-2014": "Toyota usa refrigerante rosado de larga vida (Super Long Life Coolant) que viene ya mezclado. No lo diluyas con agua.",
     "toyota-hilux-2016": "Usa refrigerante Toyota Super Long Life o equivalente. La Hilux tiene más capacidad: confirma los litros en el manual.",
     "peugeot-208-2020": "El circuito del PureTech tiene tornillos de purga. Ábrelos durante el llenado para evitar bolsas de aire."
-  }
+  },
+  "requiere": {
+    "combustible": [
+      "bencina",
+      "diesel",
+      "hibrido"
+    ],
+    "motivos": {
+      "electrico": "En los vehículos 100 % eléctricos el refrigerante también enfría la batería de alto voltaje y el procedimiento de llenado y purga es propio de cada fabricante. Hazlo con el manual de servicio."
+    }
+  },
+  "variantes": [
+    {
+      "si": {
+        "combustible": "hibrido"
+      },
+      "nota": "Híbrido: el motor a bencina puede arrancar solo aunque esté detenido si el auto está en modo READY. Antes de trabajar, apaga el sistema por completo y deja la llave lejos del auto."
+    },
+    {
+      "si": {
+        "combustible": "hibrido"
+      },
+      "nota": "Los híbridos suelen tener un segundo circuito de refrigerante para el inversor, con su propio depósito. Confirma cuál de los dos estás tocando y usa el refrigerante que pide el manual."
+    }
+  ]
 }

@@ -10,8 +10,12 @@
   "aplicaA": "todos",
   "requiere": {
     "combustible": [
-      "bencina"
-    ]
+      "bencina",
+      "hibrido"
+    ],
+    "motivos": {
+      "electrico": "Los vehículos 100 % eléctricos no tienen bujías."
+    }
   },
   "resumen": "La bujía genera la chispa que enciende la mezcla de aire y combustible en cada cilindro. Cuando se desgasta, el motor tironea, cuesta que parta y gasta más bencina. La mayoría de los autos modernos usa una bobina por cilindro montada sobre cada bujía.",
   "cuandoCambiar": [
@@ -188,6 +192,12 @@
         ]
       },
       "nota": "PureTech 1.2: es un motor turbo de inyección directa en algunas versiones. Usa solo la bujía de la referencia indicada por Peugeot; una bujía de otro grado térmico puede provocar detonación."
+    },
+    {
+      "si": {
+        "combustible": "hibrido"
+      },
+      "nota": "Híbrido: el motor a bencina puede arrancar solo aunque esté detenido si el auto está en modo READY. Antes de trabajar, apaga el sistema por completo y deja la llave lejos del auto."
     }
   ]
 }

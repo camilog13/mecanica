@@ -105,10 +105,10 @@
   "variantes": [
     {
       "si": {
-        "vehiculos": [
-          "toyota-hilux-2016",
-          "mitsubishi-l200-2016"
-        ]
+        "vehiculo": {
+          "carroceria": "pickup",
+          "suspensionDelantera": "doble-horquilla"
+        }
       },
       "nota": "En estas camionetas la rueda de repuesto va colgada bajo la pickup. Se baja con la manivela de la gata, metiéndola por el agujero del parachoques trasero (o bajo la patente) y girando para soltar el cable.",
       "pasos": {
@@ -128,12 +128,18 @@
     },
     {
       "si": {
-        "vehiculos": [
-          "toyota-hilux-2016",
-          "mitsubishi-l200-2016"
-        ]
+        "vehiculo": {
+          "carroceria": "pickup",
+          "suspensionDelantera": "doble-horquilla"
+        }
       },
       "nota": "Camioneta: busca los puntos de levante bajo el eje o el chasis indicados en el manual. La gata de fábrica es de botella o tijera alta."
+    },
+    {
+      "si": {
+        "combustible": "electrico"
+      },
+      "nota": "Muchos eléctricos no traen rueda de repuesto sino un kit de sellante y compresor. Revisa bajo el piso del maletero antes de partir con esta guía."
     }
   ]
 }

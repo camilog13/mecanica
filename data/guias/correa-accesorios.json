@@ -116,6 +116,28 @@
         "combustible": "diesel"
       },
       "nota": "Motor diésel: la correa suele mover también una bomba de vacío o un alternador de mayor capacidad. Respeta la referencia exacta de la correa."
+    },
+    {
+      "si": {
+        "combustible": "hibrido"
+      },
+      "nota": "Híbrido: el motor a bencina puede arrancar solo aunque esté detenido si el auto está en modo READY. Antes de trabajar, apaga el sistema por completo y deja la llave lejos del auto."
+    },
+    {
+      "si": {
+        "combustible": "hibrido"
+      },
+      "nota": "Muchos híbridos, como los Toyota con sistema híbrido, no tienen correa de accesorios porque la bomba de agua y el compresor del aire son eléctricos. Si no ves correa al frente del motor, no hay nada que cambiar."
     }
-  ]
+  ],
+  "requiere": {
+    "combustible": [
+      "bencina",
+      "diesel",
+      "hibrido"
+    ],
+    "motivos": {
+      "electrico": "Los vehículos 100 % eléctricos no tienen correa de accesorios: la bomba de agua y el compresor del aire acondicionado son eléctricos."
+    }
+  }
 }

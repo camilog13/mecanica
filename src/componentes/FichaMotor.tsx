@@ -15,7 +15,7 @@ export default function FichaMotor({ motor, compacta = false }: { motor: Motor; 
       <dl className="ficha-motor__base">
         <div><dt>Motor</dt><dd>{motor.nombre}</dd></div>
         <div><dt>Combustible</dt><dd>{COMBUSTIBLE[motor.combustible]}</dd></div>
-        <div><dt>Cilindros</dt><dd>{motor.cilindros}</dd></div>
+        {motor.cilindros > 0 && <div><dt>Cilindros</dt><dd>{motor.cilindros}</dd></div>}
         {motor.cilindradaCc && <div><dt>Cilindrada</dt><dd>{motor.cilindradaCc} cc</dd></div>}
         {motor.distribucion && <div><dt>Distribución</dt><dd>{motor.distribucion}</dd></div>}
       </dl>

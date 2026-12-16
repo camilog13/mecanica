@@ -143,9 +143,30 @@
   ],
   "fuentes": [],
   "variantes": [],
-  "excluye": [
-    "toyota-hilux-2016",
-    "mitsubishi-l200-2016"
-  ],
-  "excluyeMotivo": "Esta camioneta usa suspensión delantera de doble horquilla, no McPherson. El procedimiento es distinto y se recomienda en taller con el manual de servicio."
+  "excluyeSi": [
+    {
+      "si": {
+        "vehiculo": {
+          "suspensionDelantera": "doble-horquilla"
+        }
+      },
+      "motivo": "Este vehículo usa suspensión delantera de doble horquilla (dos brazos, arriba y abajo), no McPherson. El amortiguador se cambia con otro procedimiento y se recomienda hacerlo en taller con el manual de servicio."
+    },
+    {
+      "si": {
+        "vehiculo": {
+          "suspensionDelantera": "eje-rigido"
+        }
+      },
+      "motivo": "Este vehículo tiene eje rígido delantero: el amortiguador va separado del espiral y se cambia de otra forma. Esta guía es para torres McPherson."
+    },
+    {
+      "si": {
+        "vehiculo": {
+          "suspensionDelantera": "multibrazo"
+        }
+      },
+      "motivo": "Este vehículo usa suspensión delantera multibrazo, no McPherson. El procedimiento es distinto y se recomienda hacerlo con el manual de servicio."
+    }
+  ]
 }

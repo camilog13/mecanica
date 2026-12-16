@@ -162,6 +162,15 @@
         "combustible": "diesel"
       },
       "nota": "Motor diésel: necesita una batería de mayor capacidad (más Ah y CCA) que un bencinero, porque las bujías de precalentamiento y la compresión alta exigen más al arrancar. Respeta los valores de la batería original."
+    },
+    {
+      "si": {
+        "combustible": [
+          "hibrido",
+          "electrico"
+        ]
+      },
+      "nota": "Esta guía es para la batería de 12 V (auxiliar). En muchos híbridos y eléctricos va en el maletero, bajo un asiento o bajo una tapa en el frente. La batería de alto voltaje nunca se toca en este trabajo."
     }
   ]
 }

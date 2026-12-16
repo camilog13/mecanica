@@ -4,19 +4,26 @@
 //  - requiere: { combustible: ['bencina'] }  -> la guía no aplica a otros motores
 //  - excluye: ['vehiculo-id']                 -> no aplica a esos vehículos
 //  - variantes: [{ si, nota, pasos }]          -> cambios para ciertos vehículos o motores
-//      si:    { vehiculos?, motores?, combustible?, cilindros? } (todas las condiciones deben cumplirse)
+//      si:    { vehiculos?, motores?, combustible?, cilindros?, vehiculo? } (todas deben cumplirse)
+//             vehiculo: { carroceria?, suspensionDelantera?, frenoTrasero?, traccion? } compara atributos del vehículo
+//  - excluyeSi: [{ si, motivo }]                -> no aplica cuando se cumple la condición
 //      pasos: { reemplazar?: { [indice]: Paso }, agregar?: [{ despuesDe, paso }], quitar?: [indice] }
 //  - textos con marcadores {{ruta|texto alternativo}} que se completan con la ficha del motor,
 //    por ejemplo {{cilindros}} o {{aceite.litrosConFiltro|la cantidad indicada en el manual}}.
 
 const CAMPOS_MOTOR = ['combustible', 'cilindros'];
-const NOMBRE_COMBUSTIBLE = { bencina: 'bencina', diesel: 'diésel' };
+const NOMBRE_COMBUSTIBLE = { bencina: 'bencina', diesel: 'diésel', hibrido: 'híbrido', electrico: 'eléctrico' };
 const combustibles = (lista) => lista.map((c) => NOMBRE_COMBUSTIBLE[c] || c).join(' o ');
 
 function cumple(si, ctx) {
   if (!si) return true;
   if (si.vehiculos && !si.vehiculos.includes(ctx.vehiculo?.id)) return false;
   if (si.motores && !si.motores.includes(ctx.motor?.id)) return false;
+  for (const [campo, esperado] of Object.entries(si.vehiculo || {})) {
+    const valor = ctx.vehiculo?.[campo];
+    if (valor === undefined) return false;
+    if (!(Array.isArray(esperado) ? esperado : [esperado]).includes(valor)) return false;
+  }
   for (const campo of CAMPOS_MOTOR) {
     if (si[campo] === undefined) continue;
     const valor = ctx.motor?.[campo];
@@ -31,8 +38,12 @@ function cumple(si, ctx) {
 function motivoNoAplica(g, ctx) {
   const vid = ctx.vehiculo?.id;
   if (vid && (g.excluye || []).includes(vid)) return g.excluyeMotivo || 'Esta guía no aplica a este vehículo.';
+  for (const regla of g.excluyeSi || []) {
+    if (cumple(regla.si, ctx)) return regla.motivo;
+  }
   if (vid && Array.isArray(g.aplicaA) && !g.aplicaA.includes(vid)) return 'Esta guía no aplica a este vehículo.';
   if (g.requiere?.combustible && ctx.motor && !g.requiere.combustible.includes(ctx.motor.combustible)) {
+    if (g.requiere.motivos?.[ctx.motor.combustible]) return g.requiere.motivos[ctx.motor.combustible];
     return `Esta guía es para motores a ${combustibles(g.requiere.combustible)}. El motor ${ctx.motor.nombre} es ${combustibles([ctx.motor.combustible])}.`;
   }
   if (g.requiere?.combustible && !ctx.motor && ctx.motoresVehiculo?.length) {
@@ -64,6 +75,13 @@ function completarProfundo(valor, datos) {
     return r;
   }
   return valor;
+}
+
+/** Advertencia que acompaña a cualquier guía en vehículos con sistema de alto voltaje. */
+function notasAltaTension(ctx) {
+  const lista = ctx.motor ? [ctx.motor] : ctx.motoresVehiculo || [];
+  if (!lista.length || !lista.every((m) => m.combustible === 'electrico' || m.combustible === 'hibrido')) return [];
+  return ['Vehículo con sistema de alto voltaje: no toques cables ni conectores naranjos. Ante cualquier duda, el trabajo eléctrico de alto voltaje se hace solo con capacitación y equipo de protección para vehículos eléctricos.'];
 }
 
 function resolverGuia(g, ctx) {
@@ -99,7 +117,7 @@ function resolverGuia(g, ctx) {
       ...resto,
       pasos: pasos.map(({ origen: _o, ...p }) => p),
       torques,
-      notas: aplicadas.filter((v) => v.nota).map((v) => v.nota),
+      notas: [...notasAltaTension(ctx), ...aplicadas.filter((v) => v.nota).map((v) => v.nota)],
       noAplica: motivoNoAplica(g, ctx),
       necesitaMotor: !ctx.motor && (ctx.motoresVehiculo?.length ?? 0) > 1,
       motor: ctx.motor ? { ...ctx.motor } : null,

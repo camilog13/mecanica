@@ -92,5 +92,23 @@
   "notasVehiculo": {
     "toyota-hilux-2016": "Las Hilux diésel tienen un filtro grande y algunas un indicador de restricción en la caja: si está en rojo, cambia el filtro y presiona el botón para reiniciarlo.",
     "mitsubishi-l200-2016": "Si trabajas en faena o caminos de tierra, revisa el filtro cada 5.000 km y sopléalo de adentro hacia afuera solo como medida temporal."
-  }
+  },
+  "requiere": {
+    "combustible": [
+      "bencina",
+      "diesel",
+      "hibrido"
+    ],
+    "motivos": {
+      "electrico": "Los vehículos 100 % eléctricos no tienen filtro de aire de motor. Sí tienen filtro de polen para la cabina."
+    }
+  },
+  "variantes": [
+    {
+      "si": {
+        "combustible": "hibrido"
+      },
+      "nota": "Híbrido: el motor a bencina puede arrancar solo aunque esté detenido si el auto está en modo READY. Antes de trabajar, apaga el sistema por completo y deja la llave lejos del auto."
+    }
+  ]
 }

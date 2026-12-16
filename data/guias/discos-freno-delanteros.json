@@ -41,10 +41,26 @@
     "Cambia los dos discos del eje juntos, con pastillas nuevas."
   ],
   "torques": [
-    { "componente": "Tornillos del soporte del cáliper", "valor": "70 a 120 N·m", "verificar": true },
-    { "componente": "Tornillos guía del cáliper", "valor": "22 a 35 N·m", "verificar": true },
-    { "componente": "Tornillo retén del disco", "valor": "5 a 10 N·m (solo posiciona el disco)", "verificar": true },
-    { "componente": "Pernos o tuercas de rueda", "valor": "90 a 120 N·m", "verificar": true }
+    {
+      "componente": "Tornillos del soporte del cáliper",
+      "valor": "70 a 120 N·m",
+      "verificar": true
+    },
+    {
+      "componente": "Tornillos guía del cáliper",
+      "valor": "22 a 35 N·m",
+      "verificar": true
+    },
+    {
+      "componente": "Tornillo retén del disco",
+      "valor": "5 a 10 N·m (solo posiciona el disco)",
+      "verificar": true
+    },
+    {
+      "componente": "Pernos o tuercas de rueda",
+      "valor": "90 a 120 N·m",
+      "verificar": true
+    }
   ],
   "pasos": [
     {
@@ -54,7 +70,11 @@
         "Con la rueda en el suelo, suelta media vuelta cada perno.",
         "Levanta con la gata por el punto de levante y apoya el auto en un caballete."
       ],
-      "herramientas": ["Llave de ruedas", "Gata", "Caballete"]
+      "herramientas": [
+        "Llave de ruedas",
+        "Gata",
+        "Caballete"
+      ]
     },
     {
       "titulo": "Saca la rueda",
@@ -86,7 +106,10 @@
         "Son tornillos muy apretados: usa una barra larga y fuerza pareja.",
         "Guarda los tornillos limpios. Si el manual indica que son de un solo uso, usa nuevos."
       ],
-      "herramientas": ["Dado del soporte", "Barra de fuerza"]
+      "herramientas": [
+        "Dado del soporte",
+        "Barra de fuerza"
+      ]
     },
     {
       "titulo": "Retira el disco viejo",
@@ -94,7 +117,10 @@
         "Si tiene tornillo retén (un tornillo pequeño en la cara del disco), sácalo. Suele estar duro: usa un destornillador de impacto.",
         "Tira el disco hacia afuera. Si está pegado por óxido, golpea la parte central (no la pista) con el mazo de goma, girándolo de a poco."
       ],
-      "herramientas": ["Destornillador de impacto", "Mazo de goma"],
+      "herramientas": [
+        "Destornillador de impacto",
+        "Mazo de goma"
+      ],
       "consejo": "Un poco de desoxidante alrededor de los espárragos ayuda a soltarlo."
     },
     {
@@ -113,7 +139,11 @@
         "Si el disco es direccional (aletas curvas), respeta el sentido de giro indicado.",
         "Móntalo sobre el cubo y pon el tornillo retén, o sujétalo con un perno de rueda para que no se mueva."
       ],
-      "torque": { "componente": "Tornillo retén del disco", "valor": "5 a 10 N·m (solo posiciona el disco)", "verificar": true }
+      "torque": {
+        "componente": "Tornillo retén del disco",
+        "valor": "5 a 10 N·m (solo posiciona el disco)",
+        "verificar": true
+      }
     },
     {
       "titulo": "Monta el soporte del cáliper",
@@ -122,8 +152,14 @@
         "Monta el soporte y aprieta sus tornillos con la llave de torque.",
         "Si el fabricante lo indica, aplica traba hilos de fuerza media en los tornillos."
       ],
-      "herramientas": ["Llave de torque"],
-      "torque": { "componente": "Tornillos del soporte del cáliper", "valor": "70 a 120 N·m", "verificar": true },
+      "herramientas": [
+        "Llave de torque"
+      ],
+      "torque": {
+        "componente": "Tornillos del soporte del cáliper",
+        "valor": "70 a 120 N·m",
+        "verificar": true
+      },
       "advertencia": "Este torque es crítico para la seguridad. Busca el valor exacto de tu modelo en el manual de servicio."
     },
     {
@@ -133,7 +169,11 @@
         "Retrae el pistón con la prensa en C, vigilando el depósito de líquido de frenos.",
         "Baja el cáliper sobre las pastillas y aprieta los tornillos guía."
       ],
-      "torque": { "componente": "Tornillos guía del cáliper", "valor": "22 a 35 N·m", "verificar": true }
+      "torque": {
+        "componente": "Tornillos guía del cáliper",
+        "valor": "22 a 35 N·m",
+        "verificar": true
+      }
     },
     {
       "titulo": "Monta la rueda, baja y da torque",
@@ -142,7 +182,11 @@
         "Baja el auto y da el torque final en estrella.",
         "Repite todo el proceso en el otro lado."
       ],
-      "torque": { "componente": "Pernos o tuercas de rueda", "valor": "90 a 120 N·m", "verificar": true }
+      "torque": {
+        "componente": "Pernos o tuercas de rueda",
+        "valor": "90 a 120 N·m",
+        "verificar": true
+      }
     },
     {
       "titulo": "Bombea el pedal y asienta los frenos",
@@ -156,11 +200,25 @@
     }
   ],
   "fuentes": [
-    { "titulo": "HELLA Tech World: notas de instalación de discos de freno", "url": "https://www.hella.com/techworld/ae/ti/installation-notes-for-brake-discs/" }
+    {
+      "titulo": "HELLA Tech World: notas de instalación de discos de freno",
+      "url": "https://www.hella.com/techworld/ae/ti/installation-notes-for-brake-discs/"
+    }
   ],
   "notasVehiculo": {
     "chevrolet-sail-2016": "Los discos delanteros del Sail son ventilados. Revisa también que el cubo no tenga juego antes de montar el disco nuevo.",
     "toyota-hilux-2016": "En la Hilux 4x4 el disco puede estar fijado de forma distinta según la versión. Revisa el manual: en algunas versiones el disco sale junto con el cubo.",
     "mitsubishi-l200-2016": "En la L200 4x4 revisa en el manual si el disco sale solo o junto con el cubo y el rodamiento."
-  }
+  },
+  "variantes": [
+    {
+      "si": {
+        "combustible": [
+          "hibrido",
+          "electrico"
+        ]
+      },
+      "nota": "Híbrido o eléctrico: muchos tienen un sistema de freno con bomba eléctrica que puede activarse solo al abrir la puerta o pisar el pedal. Antes de tocar los frenos, revisa en el manual cómo dejarlo en modo mantenimiento. El freno regenerativo hace que pastillas y discos se gasten menos, pero se oxidan más."
+    }
+  ]
 }

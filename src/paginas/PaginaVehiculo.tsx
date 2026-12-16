@@ -1,5 +1,5 @@
 import { Link, useParams, useSearchParams } from 'react-router';
-import { COMBUSTIBLE, conMotor, rangoAnios, useApi } from '../api';
+import { CARROCERIA, COMBUSTIBLE, SUSPENSION, conMotor, rangoAnios, useApi } from '../api';
 import TarjetaGuia from '../componentes/TarjetaGuia';
 import FichaMotor from '../componentes/FichaMotor';
 import type { Sistema, VehiculoConGuias } from '../tipos';
@@ -23,6 +23,11 @@ export default function PaginaVehiculo() {
           <p className="sobretitulo">{v.marca}</p>
           <h1>{v.modelo}</h1>
           <p>{v.generacion} · {rangoAnios(v.anios)}{q.get('anio') && ` · Año ${q.get('anio')}`} · Tracción {v.traccion?.toLowerCase()}</p>
+          <p className="ficha-vehiculo__datos">
+            {v.carroceria && <span>{CARROCERIA[v.carroceria] ?? v.carroceria}</span>}
+            {v.suspensionDelantera && <span>Suspensión delantera {SUSPENSION[v.suspensionDelantera] ?? v.suspensionDelantera}</span>}
+            {v.frenoTrasero && <span>Frenos traseros de {v.frenoTrasero}</span>}
+          </p>
         </div>
         <Link to="/" className="boton boton--sec">Cambiar vehículo</Link>
       </div>
@@ -32,7 +37,7 @@ export default function PaginaVehiculo() {
         <div className="chips">
           {v.motores.map((m) => (
             <button key={m.id} className={`chip chip--motor ${m.id === v.motorElegido ? 'activo' : ''}`} onClick={() => elegir(m.id)}>
-              {m.nombre} <small>{COMBUSTIBLE[m.combustible]} · {m.cilindros} cil.</small>
+              {m.nombre} <small>{COMBUSTIBLE[m.combustible]}{m.cilindros ? ` · ${m.cilindros} cil.` : ''}</small>
             </button>
           ))}
         </div>

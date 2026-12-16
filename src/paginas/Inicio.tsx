@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 import { Link, useNavigate } from 'react-router';
-import { nombreVehiculo, rangoAnios, useApi } from '../api';
+import { COMBUSTIBLE, nombreVehiculo, rangoAnios, useApi } from '../api';
 import type { Vehiculo } from '../tipos';
 
 const CLAVE_RECIENTES = 'mecanica:recientes';
@@ -15,6 +15,7 @@ export default function Inicio() {
   const [vid, setVid] = useState('');
   const [anio, setAnio] = useState('');
   const [motor, setMotor] = useState('');
+  const [busca, setBusca] = useState('');
   const navegar = useNavigate();
 
   const marcas = useMemo(() => [...new Set(vehiculos.map((v) => v.marca))].sort(), [vehiculos]);
@@ -64,7 +65,7 @@ export default function Inicio() {
           <Campo n={4} etiqueta="Motor" activo={!!elegido}>
             <select value={motor} disabled={!elegido} onChange={(e) => setMotor(e.target.value)}>
               <option value="">{elegido && elegido.motores.length > 1 ? 'Elige motor' : 'Único motor'}</option>
-              {elegido?.motores.map((m) => <option key={m.id} value={m.id}>{m.nombre} ({m.combustible === 'diesel' ? 'diésel' : 'bencina'})</option>)}
+              {elegido?.motores.map((m) => <option key={m.id} value={m.id}>{m.nombre} ({COMBUSTIBLE[m.combustible].toLowerCase()})</option>)}
             </select>
           </Campo>
           <button className="boton boton--grande" disabled={!elegido} onClick={ir}>Ver trabajos para este auto</button>
@@ -83,13 +84,16 @@ export default function Inicio() {
       )}
 
       <section className="seccion">
-        <h2>Modelos disponibles</h2>
+        <div className="encabezado-catalogo">
+          <h2>Modelos disponibles <small>{vehiculos.length} modelos de {marcas.length} marcas</small></h2>
+          <input className="buscador" type="search" placeholder="Busca marca, modelo o motor (ej. Hilux, 1.6, diésel)" value={busca} onChange={(e) => setBusca(e.target.value)} aria-label="Buscar modelo" />
+        </div>
         <div className="rejilla-marcas">
-          {marcas.map((m) => (
+          {marcas.filter((m) => filtrar(vehiculos, busca).some((v) => v.marca === m)).map((m) => (
             <div key={m} className="marca-bloque">
               <h3>{m}</h3>
               <ul>
-                {vehiculos.filter((v) => v.marca === m).map((v) => (
+                {filtrar(vehiculos, busca).filter((v) => v.marca === m).map((v) => (
                   <li key={v.id}><Link to={`/v/${v.id}`} onClick={() => recordarVehiculo(v.id)}>{v.modelo}</Link> <small>{rangoAnios(v.anios)}</small></li>
                 ))}
               </ul>
@@ -99,6 +103,17 @@ export default function Inicio() {
       </section>
     </div>
   );
+}
+
+const normal = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+/** Filtra por marca, modelo, generación, motor o combustible. Todas las palabras deben aparecer. */
+function filtrar(lista: Vehiculo[], texto: string) {
+  const palabras = normal(texto).split(/\s+/).filter(Boolean);
+  if (!palabras.length) return lista;
+  return lista.filter((v) => {
+    const pajar = normal([v.marca, v.modelo, v.generacion, ...v.motores.flatMap((m) => [m.nombre, COMBUSTIBLE[m.combustible]])].join(' '));
+    return palabras.every((p) => pajar.includes(p));
+  });
 }
 
 function Campo({ n, etiqueta, activo, children }: { n: number; etiqueta: string; activo: boolean; children: React.ReactNode }) {

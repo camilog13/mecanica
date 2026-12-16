@@ -1,13 +1,14 @@
 export interface Sistema { id: string; nombre: string; icono: string; piezas: string[] }
 export interface Fuente { titulo: string; url?: string }
 export interface Motor {
-  id: string; nombre: string; fabricante?: string; combustible: 'bencina' | 'diesel';
+  id: string; nombre: string; fabricante?: string; combustible: 'bencina' | 'diesel' | 'hibrido' | 'electrico';
   cilindros: number; cilindradaCc?: number; distribucion?: string;
   ficha?: Record<string, Record<string, string>>; fuentes?: Fuente[];
 }
 export interface Vehiculo {
   id: string; marca: string; modelo: string; generacion?: string;
   anios: [number, number?]; motores: Motor[]; traccion?: string;
+  carroceria?: string; suspensionDelantera?: string; frenoTrasero?: 'tambor' | 'disco';
 }
 export interface Torque { componente: string; valor: string; verificar: boolean }
 export interface Paso {

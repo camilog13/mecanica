@@ -209,6 +209,22 @@
         ]
       },
       "nota": "PureTech 1.2: su correa de distribución trabaja bañada en aceite. Un aceite que no cumple la norma de Peugeot desgasta la correa y puede tapar la bomba de aceite. Usa exactamente la norma indicada y no alargues el intervalo."
+    },
+    {
+      "si": {
+        "combustible": "hibrido"
+      },
+      "nota": "Híbrido: el motor a bencina puede arrancar solo aunque esté detenido si el auto está en modo READY. Antes de trabajar, apaga el sistema por completo y deja la llave lejos del auto."
     }
-  ]
+  ],
+  "requiere": {
+    "combustible": [
+      "bencina",
+      "diesel",
+      "hibrido"
+    ],
+    "motivos": {
+      "electrico": "Los vehículos 100 % eléctricos no tienen aceite de motor ni filtro de aceite. Su mantenimiento sigue el plan del fabricante (por ejemplo, aceite del reductor en algunos modelos)."
+    }
+  }
 }

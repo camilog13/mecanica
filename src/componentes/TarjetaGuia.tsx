@@ -1,12 +1,20 @@
 import { Link } from 'react-router';
 import SelloEstado from './SelloEstado';
-import { DIFICULTAD, tiempo } from '../api';
+import { DIFICULTAD, conMotor, tiempo } from '../api';
 import type { ResumenGuia } from '../tipos';
 
-export default function TarjetaGuia({ g, vid }: { g: ResumenGuia; vid?: string }) {
-  const tieneNota = vid && g.vehiculosConNotas.includes(vid);
+export default function TarjetaGuia({ g, vid, motor }: { g: ResumenGuia; vid?: string; motor?: string | null }) {
+  if (g.noAplica) {
+    return (
+      <div className="tarjeta tarjeta--noaplica" title={g.noAplica}>
+        <span className="tarjeta__pieza">{g.pieza}</span>
+        <strong className="tarjeta__titulo">{g.titulo}</strong>
+        <span className="tarjeta__meta">No aplica: {g.noAplica}</span>
+      </div>
+    );
+  }
   return (
-    <Link to={vid ? `/v/${vid}/guia/${g.id}` : `/guia/${g.id}`} className="tarjeta">
+    <Link to={vid ? conMotor(`/v/${vid}/guia/${g.id}`, motor) : `/guia/${g.id}`} className="tarjeta">
       <span className="tarjeta__pieza">{g.pieza}</span>
       <strong className="tarjeta__titulo">{g.titulo}</strong>
       <span className="tarjeta__meta">
@@ -16,7 +24,7 @@ export default function TarjetaGuia({ g, vid }: { g: ResumenGuia; vid?: string }
       </span>
       <span className="tarjeta__etiquetas">
         <SelloEstado estado={g.estado} />
-        {tieneNota && <span className="sello">Nota para tu modelo</span>}
+        {g.adaptada && <span className="sello">Adaptada a este vehículo</span>}
       </span>
     </Link>
   );

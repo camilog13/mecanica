@@ -24,7 +24,7 @@
     "Rampas o gata con caballetes"
   ],
   "repuestos": [
-    "Aceite de la viscosidad y norma indicadas en el manual (por ejemplo 5W-30 API SP)",
+    "Aceite {{aceite.viscosidad|de la viscosidad indicada en el manual (por ejemplo 5W-30)}} con norma {{aceite.norma|indicada en el manual}}",
     "Filtro de aceite para tu motor exacto",
     "Golilla nueva para el tapón del cárter"
   ],
@@ -35,8 +35,16 @@
     "El aceite usado es residuo peligroso: llévalo a un punto limpio o a un servicentro que lo reciba."
   ],
   "torques": [
-    { "componente": "Tapón del cárter", "valor": "25 a 45 N·m", "verificar": true },
-    { "componente": "Filtro de aceite", "valor": "A mano hasta tocar la empaquetadura, más 3/4 de vuelta", "verificar": false }
+    {
+      "componente": "Tapón del cárter",
+      "valor": "25 a 45 N·m",
+      "verificar": true
+    },
+    {
+      "componente": "Filtro de aceite",
+      "valor": "A mano hasta tocar la empaquetadura, más 3/4 de vuelta",
+      "verificar": false
+    }
   ],
   "pasos": [
     {
@@ -78,7 +86,11 @@
         "Cambia la golilla por una nueva: la vieja ya está aplastada y puede gotear.",
         "Atornilla a mano y da el torque con la llave de torque."
       ],
-      "torque": { "componente": "Tapón del cárter", "valor": "25 a 45 N·m", "verificar": true },
+      "torque": {
+        "componente": "Tapón del cárter",
+        "valor": "25 a 45 N·m",
+        "verificar": true
+      },
       "advertencia": "El cárter suele ser de aluminio: si aprietas de más, se barre el hilo y la reparación es cara."
     },
     {
@@ -88,7 +100,9 @@
         "Gíralo en sentido contrario a las agujas del reloj con la llave de filtro.",
         "Termina de sacarlo a mano, manteniéndolo con la boca hacia arriba: viene lleno de aceite."
       ],
-      "herramientas": ["Llave de filtro"],
+      "herramientas": [
+        "Llave de filtro"
+      ],
       "consejo": "Revisa que la empaquetadura vieja haya salido con el filtro. Si queda pegada en el motor, el filtro nuevo goteará."
     },
     {
@@ -98,16 +112,22 @@
         "Atorníllalo a mano hasta que la goma toque el motor.",
         "Desde ahí, dale 3/4 de vuelta más a mano. No uses la llave para apretarlo."
       ],
-      "torque": { "componente": "Filtro de aceite", "valor": "A mano hasta tocar la empaquetadura, más 3/4 de vuelta", "verificar": false }
+      "torque": {
+        "componente": "Filtro de aceite",
+        "valor": "A mano hasta tocar la empaquetadura, más 3/4 de vuelta",
+        "verificar": false
+      }
     },
     {
       "titulo": "Baja el auto y llena con aceite nuevo",
       "detalle": [
         "Baja el auto para que quede nivelado.",
-        "Con el embudo, echa el aceite nuevo por la tapa de llenado. Pon unos 300 ml menos que la capacidad indicada en el manual.",
+        "Con el embudo, echa el aceite nuevo por la tapa de llenado. La capacidad con filtro del motor {{motor|de tu auto}} es {{aceite.litrosConFiltro|la indicada en el manual}}: pon unos 300 ml menos y completa después de medir.",
         "Espera un par de minutos para que baje al cárter."
       ],
-      "herramientas": ["Embudo"]
+      "herramientas": [
+        "Embudo"
+      ]
     },
     {
       "titulo": "Enciende y revisa fugas",
@@ -135,10 +155,60 @@
       ]
     }
   ],
-  "notasVehiculo": {
-    "toyota-hilux-2016": "Motores diésel GD usan aceite con norma para diésel (por ejemplo ACEA C2 o el indicado por Toyota) y más capacidad. Confirma litros en el manual.",
-    "mitsubishi-l200-2016": "Motor diésel con mayor capacidad de aceite. Usa la norma para diésel indicada por Mitsubishi.",
-    "peugeot-208-2020": "El motor PureTech es muy sensible a la calidad del aceite. Usa exactamente la norma indicada por el fabricante y no alargues el intervalo de cambio.",
-    "toyota-yaris-2014": "Algunos motores Toyota usan filtro de cartucho en carcasa plástica: se abre con una copa especial y se cambia también la junta tórica de la tapa."
-  }
+  "notasVehiculo": {},
+  "variantes": [
+    {
+      "si": {
+        "combustible": "diesel"
+      },
+      "nota": "Motor diésel: usa aceite con norma para diésel (API CK-4, CJ-4, ACEA B o C según el manual). Los diésel ensucian el aceite más rápido: es normal que salga negro, por eso no te saltes el intervalo."
+    },
+    {
+      "si": {
+        "motores": [
+          "toyota-2gd-ftv",
+          "toyota-1gd-ftv"
+        ]
+      },
+      "nota": "Motores Toyota GD: el filtro es de cartucho (elemento de papel dentro de una carcasa con tapa), no de rosca. Los pasos 6 y 7 cambian.",
+      "pasos": {
+        "reemplazar": {
+          "5": {
+            "titulo": "Abre la carcasa y saca el cartucho",
+            "detalle": [
+              "Ubica la carcasa del filtro: es una tapa plástica o metálica con un hexágono grande.",
+              "Afloja primero el pequeño tapón de drenaje de la carcasa, si tiene, para vaciar el aceite que contiene.",
+              "Suelta la tapa con la copa del tamaño correcto y saca el elemento de papel.",
+              "Retira las juntas tóricas viejas de la tapa y del tapón de drenaje."
+            ],
+            "herramientas": [
+              "Copa para filtro de cartucho"
+            ],
+            "consejo": "El kit de filtro trae juntas tóricas nuevas: úsalas siempre."
+          },
+          "6": {
+            "titulo": "Pon el cartucho nuevo y cierra la carcasa",
+            "detalle": [
+              "Monta las juntas tóricas nuevas lubricadas con aceite limpio.",
+              "Pon el elemento nuevo en la tapa o en la carcasa, según el diseño.",
+              "Atornilla la tapa a mano y luego da el torque indicado en el manual de servicio. No la aprietes de más: la tapa es de plástico."
+            ],
+            "torque": {
+              "componente": "Tapa de la carcasa del filtro",
+              "valor": "Según manual de servicio Toyota",
+              "verificar": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "si": {
+        "motores": [
+          "psa-eb2-puretech"
+        ]
+      },
+      "nota": "PureTech 1.2: su correa de distribución trabaja bañada en aceite. Un aceite que no cumple la norma de Peugeot desgasta la correa y puede tapar la bomba de aceite. Usa exactamente la norma indicada y no alargues el intervalo."
+    }
+  ]
 }

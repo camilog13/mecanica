@@ -33,7 +33,11 @@
     "No fumes ni acerques llamas: la batería puede liberar hidrógeno."
   ],
   "torques": [
-    { "componente": "Abrazaderas de bornes", "valor": "5 a 8 N·m (firme, sin forzar)", "verificar": true }
+    {
+      "componente": "Abrazaderas de bornes",
+      "valor": "5 a 8 N·m (firme, sin forzar)",
+      "verificar": true
+    }
   ],
   "pasos": [
     {
@@ -60,7 +64,9 @@
         "Gira la abrazadera de lado a lado y tira hacia arriba para sacarla.",
         "Aleja el cable para que no vuelva a tocar el borne."
       ],
-      "herramientas": ["Llave de 10 mm"],
+      "herramientas": [
+        "Llave de 10 mm"
+      ],
       "advertencia": "Siempre el negativo primero. Si empiezas por el positivo y la llave toca metal, provocas un cortocircuito."
     },
     {
@@ -69,7 +75,9 @@
         "Levanta el capuchón rojo.",
         "Suelta la abrazadera positiva y sácala igual que la anterior."
       ],
-      "herramientas": ["Llave de 10 mm"]
+      "herramientas": [
+        "Llave de 10 mm"
+      ]
     },
     {
       "titulo": "Saca la sujeción de la batería",
@@ -93,7 +101,9 @@
         "Una mezcla de agua con bicarbonato neutraliza el ácido. Seca bien después.",
         "Las abrazaderas deben quedar brillantes por dentro para que hagan buen contacto."
       ],
-      "herramientas": ["Escobilla de bornes"]
+      "herramientas": [
+        "Escobilla de bornes"
+      ]
     },
     {
       "titulo": "Instala la batería nueva",
@@ -115,7 +125,11 @@
         "Pon la abrazadera positiva, empuja hasta el fondo y aprieta.",
         "Pon una capa delgada de grasa protectora y baja el capuchón rojo."
       ],
-      "torque": { "componente": "Abrazaderas de bornes", "valor": "5 a 8 N·m (firme, sin forzar)", "verificar": true }
+      "torque": {
+        "componente": "Abrazaderas de bornes",
+        "valor": "5 a 8 N·m (firme, sin forzar)",
+        "verificar": true
+      }
     },
     {
       "titulo": "Conecta el borne negativo al final",
@@ -134,12 +148,20 @@
         "Configura la hora, la radio y, si el auto lo pide, recalibra los alzavidrios bajando y subiendo cada uno hasta el tope.",
         "Lleva la batería vieja a un punto de reciclaje o devuélvela en la tienda."
       ],
-      "herramientas": ["Multímetro"]
+      "herramientas": [
+        "Multímetro"
+      ]
     }
   ],
   "notasVehiculo": {
-    "peugeot-208-2020": "Si tiene sistema Stop & Start, necesita batería EFB o AGM. Una batería común se daña rápido y el Stop & Start deja de funcionar.",
-    "toyota-hilux-2016": "Las versiones diésel usan batería de mayor capacidad. Respeta el amperaje y CCA original, sobre todo si trabajas en zonas frías.",
-    "mitsubishi-l200-2016": "Versión diésel: usa batería de alta capacidad, igual a la original en Ah y CCA."
-  }
+    "peugeot-208-2020": "Si tiene sistema Stop & Start, necesita batería EFB o AGM. Una batería común se daña rápido y el Stop & Start deja de funcionar."
+  },
+  "variantes": [
+    {
+      "si": {
+        "combustible": "diesel"
+      },
+      "nota": "Motor diésel: necesita una batería de mayor capacidad (más Ah y CCA) que un bencinero, porque las bujías de precalentamiento y la compresión alta exigen más al arrancar. Respeta los valores de la batería original."
+    }
+  ]
 }

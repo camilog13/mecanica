@@ -22,7 +22,7 @@
     "Destornillador o llave para el tapón de vaciado"
   ],
   "repuestos": [
-    "Refrigerante del tipo indicado por el fabricante (color y norma), listo para usar o concentrado para mezclar 50/50 con agua desmineralizada",
+    "Refrigerante {{refrigerante.tipo|del tipo indicado por el fabricante}}. Capacidad aproximada del sistema: {{refrigerante.litros|revisa el manual}}. Listo para usar o concentrado para mezclar 50/50 con agua desmineralizada.",
     "Golilla o junta del tapón de vaciado si corresponde"
   ],
   "seguridad": [
@@ -32,7 +32,11 @@
     "No lo botes al desagüe: llévalo a un punto limpio."
   ],
   "torques": [
-    { "componente": "Tapón de vaciado del radiador", "valor": "Firme a mano (plástico)", "verificar": true }
+    {
+      "componente": "Tapón de vaciado del radiador",
+      "valor": "Firme a mano (plástico)",
+      "verificar": true
+    }
   ],
   "pasos": [
     {
@@ -57,7 +61,10 @@
         "Abre el tapón de vaciado (una llave plástica en la parte baja del radiador). Si no tiene, suelta la manguera inferior.",
         "Deja escurrir hasta que no salga más líquido."
       ],
-      "herramientas": ["Bandeja", "Alicate"]
+      "herramientas": [
+        "Bandeja",
+        "Alicate"
+      ]
     },
     {
       "titulo": "Vacía el depósito de expansión",
@@ -72,7 +79,11 @@
         "Limpia el tapón, cambia su junta si está dañada y ciérralo firme a mano.",
         "Si soltaste la manguera inferior, móntala y pon la abrazadera en su lugar."
       ],
-      "torque": { "componente": "Tapón de vaciado del radiador", "valor": "Firme a mano (plástico)", "verificar": true }
+      "torque": {
+        "componente": "Tapón de vaciado del radiador",
+        "valor": "Firme a mano (plástico)",
+        "verificar": true
+      }
     },
     {
       "titulo": "Llena lento con refrigerante nuevo",
@@ -80,7 +91,9 @@
         "Llena por el radiador o el depósito, lento, para que el aire alcance a salir.",
         "Si tu motor tiene tornillos de purga (en mangueras o en la carcasa del termostato), ábrelos hasta que salga líquido sin burbujas y ciérralos."
       ],
-      "herramientas": ["Embudo"]
+      "herramientas": [
+        "Embudo"
+      ]
     },
     {
       "titulo": "Purga el aire con el motor en marcha",
@@ -116,8 +129,14 @@
     }
   ],
   "fuentes": [
-    { "titulo": "Haynes: cómo cambiar el refrigerante", "url": "https://us.haynes.com/blogs/tips-tutorials/how-flush-your-coolant" },
-    { "titulo": "Halfords: cómo reemplazar el refrigerante del motor", "url": "https://www.halfords.com/motoring/car-parts/how-to-guides/how-to-replace-engine-coolant.html" }
+    {
+      "titulo": "Haynes: cómo cambiar el refrigerante",
+      "url": "https://us.haynes.com/blogs/tips-tutorials/how-flush-your-coolant"
+    },
+    {
+      "titulo": "Halfords: cómo reemplazar el refrigerante del motor",
+      "url": "https://www.halfords.com/motoring/car-parts/how-to-guides/how-to-replace-engine-coolant.html"
+    }
   ],
   "notasVehiculo": {
     "toyota-yaris-2014": "Toyota usa refrigerante rosado de larga vida (Super Long Life Coolant) que viene ya mezclado. No lo diluyas con agua.",

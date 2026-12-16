@@ -1,8 +1,9 @@
 import { useCallback, useEffect, useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
-import { Link, useParams } from 'react-router';
+import { Link, useParams, useSearchParams } from 'react-router';
 import SelloEstado from '../componentes/SelloEstado';
-import { DIFICULTAD, nombreVehiculo, tiempo, useApi } from '../api';
+import { COMBUSTIBLE, DIFICULTAD, conMotor, nombreVehiculo, tiempo, useApi } from '../api';
+import FichaMotor from '../componentes/FichaMotor';
 import { ESCENAS } from '../escenas';
 import type { Guia, Torque, Vehiculo } from '../tipos';
 
@@ -10,12 +11,19 @@ const AUTO_MS = 9000;
 
 export default function VisorGuia() {
   const { gid, vid } = useParams();
-  const { datos: g, error } = useApi<Guia>(`/guias/${gid}`);
+  const [q, setQ] = useSearchParams();
+  const motorQ = q.get('motor');
+  const consulta = new URLSearchParams();
+  if (vid) consulta.set('vehiculo', vid);
+  if (motorQ) consulta.set('motor', motorQ);
+  const { datos: g, error } = useApi<Guia>(`/guias/${gid}${consulta.size ? `?${consulta}` : ''}`);
   const { datos: v } = useApi<Vehiculo>(vid ? `/vehiculos/${vid}` : null);
   const [i, setI] = useState(-1); // -1 = antes de empezar
   const [ciclo, setCiclo] = useState(0);
   const [auto, setAuto] = useState(false);
   const [hechos, setHechos] = useState<Set<number>>(new Set());
+
+  useEffect(() => { setI(-1); setHechos(new Set()); }, [gid, motorQ]);
 
   const total = g?.pasos.length ?? 0;
   const ir = useCallback((n: number) => {
@@ -46,7 +54,6 @@ export default function VisorGuia() {
 
   const Escena = ESCENAS[g.escena];
   const paso = i >= 0 ? g.pasos[i] : null;
-  const notaVehiculo = vid ? g.notasVehiculo?.[vid] : undefined;
   const marcarHecho = () => setHechos((h) => { const n = new Set(h); if (n.has(i)) n.delete(i); else n.add(i); return n; });
 
   return (
@@ -54,9 +61,9 @@ export default function VisorGuia() {
       <div className="visor__cabecera">
         <div>
           <p className="migas">
-            {v ? <Link to={`/v/${v.id}`}>{nombreVehiculo(v)}</Link> : <Link to="/guias">Guías</Link>} / {g.pieza}
+            {v ? <Link to={conMotor(`/v/${v.id}`, g.motor?.id)}>{nombreVehiculo(v)}</Link> : <Link to="/guias">Guías</Link>} / {g.pieza}
           </p>
-          <h1>{g.titulo}{v && <span className="visor__auto"> · {nombreVehiculo(v)}</span>}</h1>
+          <h1>{g.titulo}{v && <span className="visor__auto"> · {nombreVehiculo(v)}{g.motor && ` ${g.motor.nombre}`}</span>}</h1>
         </div>
         <div className="visor__meta">
           <span className={`dif dif--${g.dificultad}`}><i /><i /><i /> {DIFICULTAD[g.dificultad]}</span>
@@ -65,10 +72,24 @@ export default function VisorGuia() {
         </div>
       </div>
 
+      {g.noAplica && <p className="alerta">{g.noAplica}</p>}
+      {g.necesitaMotor && v && (
+        <div className="motor-aviso">
+          <b>Elige el motor</b> para ver la versión exacta de esta guía (capacidades, pasos y repuestos pueden cambiar).
+          <div className="chips">
+            {v.motores.map((m) => (
+              <button key={m.id} className="chip chip--motor" onClick={() => setQ((p) => { p.set('motor', m.id); return p; })}>
+                {m.nombre} <small>{COMBUSTIBLE[m.combustible]}</small>
+              </button>
+            ))}
+          </div>
+        </div>
+      )}
+
       <div className="visor__cuerpo">
         <div className="escenario">
           <div className="escenario__lienzo">
-            {Escena ? <Escena key={ciclo} paso={Math.max(0, i)} ciclo={ciclo} /> : <p className="vacio">Esta guía aún no tiene animación.</p>}
+            {Escena ? <Escena key={ciclo} paso={paso?.estadoEscena ?? Math.max(0, i)} ciclo={ciclo} /> : <p className="vacio">Esta guía aún no tiene animación.</p>}
           </div>
           <div className="controles">
             <button className="boton boton--sec" onClick={() => ir(i - 1)} disabled={i < 0} aria-label="Paso anterior">◀ Anterior</button>
@@ -95,7 +116,7 @@ export default function VisorGuia() {
               {paso ? (
                 <>
                   <p className="panel__num">Paso {i + 1} de {total}</p>
-                  <h2>{paso.titulo}</h2>
+                  <h2>{paso.titulo}{paso.variante && <span className="sello paso-variante">Específico de este {g.motor ? 'motor' : 'vehículo'}</span>}</h2>
                   <ol className="detalle">{paso.detalle.map((d, n) => <li key={n}>{d}</li>)}</ol>
                   {paso.herramientas && (
                     <p className="panel__herr"><b>Necesitas:</b> {paso.herramientas.join(', ')}</p>
@@ -108,11 +129,10 @@ export default function VisorGuia() {
                   </label>
                 </>
               ) : (
-                <AntesDeEmpezar g={g} nota={notaVehiculo} vehiculo={v} />
+                <AntesDeEmpezar g={g} />
               )}
             </motion.div>
           </AnimatePresence>
-          {paso && notaVehiculo && i === 0 && <p className="nota nota--vehiculo"><b>{v && nombreVehiculo(v)}:</b> {notaVehiculo}</p>}
         </aside>
       </div>
     </div>
@@ -132,12 +152,18 @@ function CajaTorque({ t }: { t: Torque }) {
   );
 }
 
-function AntesDeEmpezar({ g, nota, vehiculo }: { g: Guia; nota?: string; vehiculo?: Vehiculo }) {
+function AntesDeEmpezar({ g }: { g: Guia }) {
   return (
     <div className="antes">
       <p className="panel__num">Antes de empezar</p>
       <p className="antes__resumen">{g.resumen}</p>
-      {nota && <p className="nota nota--vehiculo"><b>{vehiculo && nombreVehiculo(vehiculo)}:</b> {nota}</p>}
+      {g.notas?.map((n) => <p key={n} className="nota nota--vehiculo"><b>Para este {g.motor ? 'motor' : 'vehículo'}:</b> {n}</p>)}
+      {g.motor && (
+        <details open>
+          <summary>Ficha del motor {g.motor.nombre}</summary>
+          <FichaMotor motor={g.motor} />
+        </details>
+      )}
       <details open>
         <summary>Seguridad</summary>
         <ul className="lista lista--alerta">{g.seguridad.map((s) => <li key={s}>{s}</li>)}</ul>

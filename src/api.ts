@@ -27,3 +27,5 @@ export const DIFICULTAD = { 1: 'Fácil', 2: 'Media', 3: 'Avanzada' } as const;
 export const tiempo = (m: number) => (m < 60 ? `${m} min` : `${Math.floor(m / 60)} h${m % 60 ? ` ${m % 60} min` : ''}`);
 export const nombreVehiculo = (v: { marca: string; modelo: string }) => `${v.marca} ${v.modelo}`;
 export const rangoAnios = (a: [number, number?]) => `${a[0]} a ${a[1] ?? 'hoy'}`;
+export const COMBUSTIBLE = { bencina: 'Bencina', diesel: 'Diésel' } as const;
+export const conMotor = (ruta: string, motor?: string | null) => (motor ? `${ruta}?motor=${encodeURIComponent(motor)}` : ruta);

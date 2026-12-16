@@ -4,6 +4,7 @@
 const express = require('express');
 const fs = require('node:fs');
 const path = require('node:path');
+const { resolverGuia, motivoNoAplica, cumple } = require('./resolver');
 
 const raiz = path.resolve(__dirname, '..');
 const dirDatos = path.join(raiz, 'data');
@@ -15,43 +16,61 @@ const leerJson = (archivo) => JSON.parse(fs.readFileSync(archivo, 'utf8'));
 function cargarDatos() {
   const sistemas = leerJson(path.join(dirDatos, 'sistemas.json'));
   const vehiculos = leerJson(path.join(dirDatos, 'vehiculos.json'));
+  const motores = leerJson(path.join(dirDatos, 'motores.json'));
   const dirGuias = path.join(dirDatos, 'guias');
   const guias = fs
     .readdirSync(dirGuias)
     .filter((f) => f.endsWith('.json'))
     .map((f) => leerJson(path.join(dirGuias, f)));
-  return { sistemas, vehiculos, guias };
+    for (const v of vehiculos) {
+    for (const mid of v.motores) if (!motores.some((m) => m.id === mid)) throw new Error(`Motor ${mid} de ${v.id} no existe en motores.json`);
+  }
+  return { sistemas, vehiculos, motores, guias };
 }
 
 const datos = cargarDatos();
-const resumenGuia = ({ id, titulo, sistema, pieza, dificultad, tiempoMin, estado, aplicaA, pasos, notasVehiculo }) => ({
-  id, titulo, sistema, pieza, dificultad, tiempoMin, estado, aplicaA,
-  nPasos: pasos.length,
-  vehiculosConNotas: Object.keys(notasVehiculo || {}),
+const motorPorId = (id) => datos.motores.find((m) => m.id === id);
+
+/** Contexto de vehículo y motor a partir de la consulta (?vehiculo=&motor=). */
+function contexto(vid, mid) {
+  const vehiculo = vid ? datos.vehiculos.find((v) => v.id === vid) : undefined;
+  const motoresVehiculo = vehiculo ? vehiculo.motores.map(motorPorId) : [];
+  let motor = mid ? motorPorId(mid) : undefined;
+  if (motor && vehiculo && !vehiculo.motores.includes(motor.id)) motor = undefined;
+  if (!motor && motoresVehiculo.length === 1) motor = motoresVehiculo[0];
+  return { vehiculo, motor, motoresVehiculo };
+}
+
+const resumenGuia = (g, ctx) => ({
+  id: g.id, titulo: g.titulo, sistema: g.sistema, pieza: g.pieza, dificultad: g.dificultad,
+  tiempoMin: g.tiempoMin, estado: g.estado, nPasos: g.pasos.length,
+  noAplica: ctx ? motivoNoAplica(g, ctx) : null,
+  adaptada: ctx ? [...(g.variantes || []), ...Object.keys(g.notasVehiculo || {}).map((vid) => ({ si: { vehiculos: [vid] } }))]
+    .some((v) => cumple(v.si, ctx) && (v.si.vehiculos || ctx.motor)) : false,
 });
-const aplica = (g, vid) =>
-  !(g.excluye || []).includes(vid) && (g.aplicaA === 'todos' || (Array.isArray(g.aplicaA) && g.aplicaA.includes(vid)));
 
 const app = express();
 app.disable('x-powered-by');
 
 app.get('/api/salud', (_req, res) => res.json({ ok: true, interfaz: fs.existsSync(path.join(dirDist, 'index.html')) }));
 app.get('/api/sistemas', (_req, res) => res.json(datos.sistemas));
-app.get('/api/vehiculos', (_req, res) => res.json(datos.vehiculos));
+app.get('/api/vehiculos', (_req, res) => res.json(datos.vehiculos.map((v) => ({ ...v, motores: v.motores.map(motorPorId) }))));
+app.get('/api/motores', (_req, res) => res.json(datos.motores));
 app.get('/api/vehiculos/:id', (req, res) => {
-  const v = datos.vehiculos.find((x) => x.id === req.params.id);
-  if (!v) return res.status(404).json({ error: 'Vehículo no encontrado' });
-  res.json({ ...v, guias: datos.guias.filter((g) => aplica(g, v.id)).map(resumenGuia) });
+  const ctx = contexto(req.params.id, req.query.motor);
+  if (!ctx.vehiculo) return res.status(404).json({ error: 'Vehículo no encontrado' });
+  res.json({
+    ...ctx.vehiculo,
+    motores: ctx.motoresVehiculo,
+    motorElegido: ctx.motor?.id ?? null,
+    guias: datos.guias.map((g) => resumenGuia(g, ctx)),
+  });
 });
-app.get('/api/guias', (req, res) => {
-  const { vehiculo } = req.query;
-  const lista = vehiculo ? datos.guias.filter((g) => aplica(g, String(vehiculo))) : datos.guias;
-  res.json(lista.map(resumenGuia));
-});
+app.get('/api/guias', (_req, res) => res.json(datos.guias.map((g) => resumenGuia(g))));
 app.get('/api/guias/:id', (req, res) => {
   const g = datos.guias.find((x) => x.id === req.params.id);
   if (!g) return res.status(404).json({ error: 'Guía no encontrada' });
-  res.json(g);
+  res.json(resolverGuia(g, contexto(req.query.vehiculo, req.query.motor)));
 });
 app.use('/api', (_req, res) => res.status(404).json({ error: 'Ruta no encontrada' }));
 

@@ -1,0 +1,111 @@
+// Adapta una guía general a un vehículo y motor concretos.
+//
+// Una guía puede declarar:
+//  - requiere: { combustible: ['bencina'] }  -> la guía no aplica a otros motores
+//  - excluye: ['vehiculo-id']                 -> no aplica a esos vehículos
+//  - variantes: [{ si, nota, pasos }]          -> cambios para ciertos vehículos o motores
+//      si:    { vehiculos?, motores?, combustible?, cilindros? } (todas las condiciones deben cumplirse)
+//      pasos: { reemplazar?: { [indice]: Paso }, agregar?: [{ despuesDe, paso }], quitar?: [indice] }
+//  - textos con marcadores {{ruta|texto alternativo}} que se completan con la ficha del motor,
+//    por ejemplo {{cilindros}} o {{aceite.litrosConFiltro|la cantidad indicada en el manual}}.
+
+const CAMPOS_MOTOR = ['combustible', 'cilindros'];
+const NOMBRE_COMBUSTIBLE = { bencina: 'bencina', diesel: 'diésel' };
+const combustibles = (lista) => lista.map((c) => NOMBRE_COMBUSTIBLE[c] || c).join(' o ');
+
+function cumple(si, ctx) {
+  if (!si) return true;
+  if (si.vehiculos && !si.vehiculos.includes(ctx.vehiculo?.id)) return false;
+  if (si.motores && !si.motores.includes(ctx.motor?.id)) return false;
+  for (const campo of CAMPOS_MOTOR) {
+    if (si[campo] === undefined) continue;
+    const valor = ctx.motor?.[campo];
+    if (valor === undefined) return false;
+    const esperado = Array.isArray(si[campo]) ? si[campo] : [si[campo]];
+    if (!esperado.includes(valor)) return false;
+  }
+  return true;
+}
+
+/** Por qué la guía no aplica (o null si aplica). */
+function motivoNoAplica(g, ctx) {
+  const vid = ctx.vehiculo?.id;
+  if (vid && (g.excluye || []).includes(vid)) return 'Esta guía no aplica a este vehículo.';
+  if (vid && Array.isArray(g.aplicaA) && !g.aplicaA.includes(vid)) return 'Esta guía no aplica a este vehículo.';
+  if (g.requiere?.combustible && ctx.motor && !g.requiere.combustible.includes(ctx.motor.combustible)) {
+    return `Esta guía es para motores a ${combustibles(g.requiere.combustible)}. El motor ${ctx.motor.nombre} es ${combustibles([ctx.motor.combustible])}.`;
+  }
+  if (g.requiere?.combustible && !ctx.motor && ctx.motoresVehiculo?.length) {
+    const algunoSirve = ctx.motoresVehiculo.some((m) => g.requiere.combustible.includes(m.combustible));
+    if (!algunoSirve) return `Ningún motor de este vehículo es a ${combustibles(g.requiere.combustible)}.`;
+  }
+  return null;
+}
+
+function leerRuta(obj, ruta) {
+  return ruta.split('.').reduce((o, k) => (o == null ? undefined : o[k]), obj);
+}
+
+function completar(texto, datos) {
+  if (typeof texto !== 'string') return texto;
+  return texto.replace(/\{\{([^}|]+)(?:\|([^}]*))?\}\}/g, (_, ruta, alternativo) => {
+    const v = leerRuta(datos, ruta.trim());
+    if (v !== undefined && v !== null && v !== '') return String(v);
+    return alternativo !== undefined ? alternativo : 'el valor del manual';
+  });
+}
+
+function completarProfundo(valor, datos) {
+  if (typeof valor === 'string') return completar(valor, datos);
+  if (Array.isArray(valor)) return valor.map((v) => completarProfundo(v, datos));
+  if (valor && typeof valor === 'object') {
+    const r = {};
+    for (const [k, v] of Object.entries(valor)) r[k] = completarProfundo(v, datos);
+    return r;
+  }
+  return valor;
+}
+
+function resolverGuia(g, ctx) {
+  const variantes = [...(g.variantes || [])];
+  // Compatibilidad: las notas simples por vehículo se tratan como variantes sin cambios de pasos.
+  for (const [vid, nota] of Object.entries(g.notasVehiculo || {})) variantes.push({ si: { vehiculos: [vid] }, nota });
+
+  const aplicadas = variantes.filter((v) => cumple(v.si, ctx) && (ctx.vehiculo || ctx.motor));
+
+  // Cada paso recuerda qué estado de la animación le corresponde.
+  let pasos = g.pasos.map((p, i) => ({ ...p, estadoEscena: p.estadoEscena ?? i, origen: i }));
+  for (const v of aplicadas) {
+    const cambios = v.pasos;
+    if (!cambios) continue;
+    if (cambios.reemplazar) {
+      pasos = pasos.map((p) => (cambios.reemplazar[p.origen] ? { ...p, ...cambios.reemplazar[p.origen], variante: true } : p));
+    }
+    if (cambios.quitar) pasos = pasos.filter((p) => !cambios.quitar.includes(p.origen));
+    for (const { despuesDe, paso } of cambios.agregar || []) {
+      const idx = pasos.findIndex((p) => p.origen === despuesDe);
+      const base = idx >= 0 ? pasos[idx] : pasos[pasos.length - 1];
+      pasos.splice(idx >= 0 ? idx + 1 : pasos.length, 0, { ...paso, estadoEscena: paso.estadoEscena ?? base.estadoEscena, origen: -1, variante: true });
+    }
+  }
+  const torques = aplicadas.reduce((t, v) => (v.torques ? v.torques : t), g.torques);
+
+  const ficha = ctx.motor?.ficha || {};
+  const datos = { ...ficha, motor: ctx.motor?.nombre, cilindros: ctx.motor?.cilindros, combustible: ctx.motor?.combustible };
+
+  const { variantes: _v, notasVehiculo: _n, ...resto } = g;
+  return completarProfundo(
+    {
+      ...resto,
+      pasos: pasos.map(({ origen: _o, ...p }) => p),
+      torques,
+      notas: aplicadas.filter((v) => v.nota).map((v) => v.nota),
+      noAplica: motivoNoAplica(g, ctx),
+      necesitaMotor: !ctx.motor && (ctx.motoresVehiculo?.length ?? 0) > 1,
+      motor: ctx.motor ? { ...ctx.motor } : null,
+    },
+    datos,
+  );
+}
+
+module.exports = { resolverGuia, motivoNoAplica, cumple };

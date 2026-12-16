@@ -63,8 +63,8 @@ export default function Inicio() {
           </Campo>
           <Campo n={4} etiqueta="Motor" activo={!!elegido}>
             <select value={motor} disabled={!elegido} onChange={(e) => setMotor(e.target.value)}>
-              <option value="">Cualquiera</option>
-              {elegido?.motores.map((m) => <option key={m}>{m}</option>)}
+              <option value="">{elegido && elegido.motores.length > 1 ? 'Elige motor' : 'Único motor'}</option>
+              {elegido?.motores.map((m) => <option key={m.id} value={m.id}>{m.nombre} ({m.combustible === 'diesel' ? 'diésel' : 'bencina'})</option>)}
             </select>
           </Campo>
           <button className="boton boton--grande" disabled={!elegido} onClick={ir}>Ver trabajos para este auto</button>

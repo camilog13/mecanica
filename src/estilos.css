@@ -182,3 +182,21 @@ a.tarjeta:hover { border-color: var(--acento); transform: translateY(-2px); }
   .marca { font-size: 0.95rem; }
   .barra__nav { gap: 0.8rem; font-size: 0.9rem; }
 }
+.motor-sel { margin-top: 1rem; background: var(--superficie); border: 1px solid var(--borde); border-radius: 18px; padding: 1rem 1.2rem; }
+.motor-sel--pendiente { border-color: var(--acento); box-shadow: 0 0 0 3px rgba(255, 122, 26, 0.15); }
+.motor-sel__titulo { margin: 0 0 0.6rem; font-weight: 800; }
+.chip--motor { cursor: pointer; font: inherit; }
+.chip--motor.activo { background: var(--acento); color: #1a0d03; border-color: var(--acento); }
+.chip--motor.activo small { color: #3a1d05; }
+.ficha-motor { margin-top: 0.9rem; display: grid; gap: 0.8rem; }
+.ficha-motor dl { margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 0.4rem 1rem; }
+.ficha-motor dt { color: var(--texto-2); font-size: 0.78rem; }
+.ficha-motor dd { margin: 0; font-weight: 700; }
+.ficha-motor__grupo { margin: 0.2rem 0 0.3rem; color: var(--acento-2); font-weight: 800; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.08em; }
+.ficha-motor__datos { display: grid; gap: 0.6rem; }
+.ficha-motor__vacia, .ficha-motor__fuentes { margin: 0; color: var(--texto-2); font-size: 0.85rem; }
+.ficha-motor__fuentes span + span::before { content: '; '; }
+.tarjeta--noaplica { opacity: 0.45; border-style: dashed; }
+.paso-variante { display: inline-block; margin-left: 0.5rem; font-size: 0.72rem; vertical-align: middle; }
+.motor-aviso { background: rgba(255, 122, 26, 0.1); border: 1px solid var(--acento); border-radius: 14px; padding: 0.8rem 1rem; margin-bottom: 1rem; }
+.motor-aviso .chips { margin-top: 0.5rem; }

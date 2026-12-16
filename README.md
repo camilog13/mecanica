@@ -42,6 +42,16 @@ No requiere variables de entorno por ahora. Hostinger asigna el puerto en `PORT`
 
 Importante: Hostinger reemplaza los archivos en cada despliegue, así que el contenido se edita en el repositorio, no desde el administrador de archivos.
 
+## Cómo se adapta una guía a cada marca, modelo y motor
+
+- `data/motores.json`: cada motor es una ficha (combustible, cilindros, cilindrada, distribución y una `ficha` con capacidades y especificaciones, siempre con su `fuentes`). Un dato sin fuente no se carga: la app muestra "confirma en el manual".
+- `data/vehiculos.json`: cada vehículo lista los `id` de sus motores.
+- En cada guía:
+  - `requiere`: por ejemplo `{ "combustible": ["bencina"] }`. La guía aparece como "No aplica" en motores que no cumplen (bujías en diésel).
+  - `variantes`: cambios para ciertos `vehiculos`, `motores`, `combustible` o `cilindros`. Pueden traer una `nota`, `torques` propios y cambios de pasos (`reemplazar`, `agregar`, `quitar`).
+  - Marcadores en el texto que se completan con la ficha del motor: `{{cilindros}}`, `{{motor}}`, `{{aceite.litrosConFiltro|la cantidad indicada en el manual}}` (lo que va después de `|` se muestra si falta el dato).
+- La lógica está en `server/resolver.js`. La API recibe `?vehiculo=` y `?motor=` y entrega la guía ya adaptada.
+
 ## Agregar una guía nueva
 
 1. Copia una guía de `data/guias/` y cambia `id`, `titulo`, `sistema`, `pieza` (debe coincidir con un nombre de pieza de `data/sistemas.json`) y los pasos.

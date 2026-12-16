@@ -8,9 +8,11 @@
   "tiempoMin": 50,
   "estado": "revision",
   "aplicaA": "todos",
-  "excluye": [
-    "mitsubishi-l200-2016"
-  ],
+  "requiere": {
+    "combustible": [
+      "bencina"
+    ]
+  },
   "resumen": "La bujía genera la chispa que enciende la mezcla de aire y combustible en cada cilindro. Cuando se desgasta, el motor tironea, cuesta que parta y gasta más bencina. La mayoría de los autos modernos usa una bobina por cilindro montada sobre cada bujía.",
   "cuandoCambiar": [
     "Según el plan de mantenimiento: normalmente entre 20.000 y 40.000 km para bujías de níquel y entre 60.000 y 100.000 km para iridio o platino.",
@@ -27,7 +29,7 @@
     "Destornillador plano pequeño para soltar conectores"
   ],
   "repuestos": [
-    "Juego de bujías del tipo y grado térmico indicados para tu motor",
+    "{{cilindros|Un juego de}} bujías del tipo y grado térmico indicados para el motor {{motor|de tu auto}}",
     "Grasa dieléctrica para la goma de las bobinas (opcional)"
   ],
   "seguridad": [
@@ -113,7 +115,7 @@
       "titulo": "Verifica la separación de la bujía nueva",
       "detalle": [
         "Mide con la galga la distancia entre el electrodo central y el de masa.",
-        "Compárala con la indicada en el manual o en la caja (por ejemplo 0,8 a 1,1 mm).",
+        "Compárala con la indicada para el motor {{motor|de tu auto}}: {{bujias.separacionMm|búscala en el manual o en la caja de la bujía}}.",
         "Las bujías de iridio y platino vienen calibradas de fábrica: no fuerces su electrodo."
       ],
       "herramientas": [
@@ -157,7 +159,7 @@
     {
       "titulo": "Repite en cada cilindro y prueba",
       "detalle": [
-        "Haz lo mismo con cada bujía, una por una.",
+        "Haz lo mismo con cada bujía, una por una. El motor {{motor|de tu auto}} tiene {{cilindros|varios}} cilindros, así que son {{cilindros|varias}} bujías en total.",
         "Monta la tapa del motor y arranca. El ralentí debe ser parejo y sin tirones.",
         "Si se enciende la luz de check engine, revisa que todos los conectores estén bien enchufados."
       ]
@@ -170,10 +172,22 @@
     }
   ],
   "notasVehiculo": {
-    "toyota-hilux-2016": "Las versiones diésel (2GD y 1GD) no tienen bujías: usan bujías de precalentamiento (calentadores), que es otro trabajo. Esta guía aplica solo a la versión bencinera 2.7 2TR-FE.",
-    "mitsubishi-l200-2016": "El motor 4N15 es diésel y no tiene bujías de encendido. Esta guía no aplica a este modelo.",
-    "peugeot-208-2020": "El motor 1.2 PureTech tiene 3 cilindros, así que lleva 3 bujías y 3 bobinas.",
-    "hyundai-grand-i10-2020": "El motor 1.2 Kappa tiene 4 cilindros con bobina individual sobre cada bujía.",
-    "kia-morning-2017": "El motor 1.0 Kappa tiene 3 cilindros (3 bujías) y el 1.25 Kappa tiene 4 cilindros (4 bujías)."
-  }
+    "toyota-hilux-2016": "En la Hilux solo la versión bencinera 2.7 2TR-FE usa bujías. Las versiones diésel no aparecen con esta guía."
+  },
+  "variantes": [
+    {
+      "si": {
+        "cilindros": 3
+      },
+      "nota": "Motor de 3 cilindros: lleva 3 bujías y 3 bobinas. Los motores de 3 cilindros vibran un poco más en ralentí por diseño; no lo confundas con una falla."
+    },
+    {
+      "si": {
+        "motores": [
+          "psa-eb2-puretech"
+        ]
+      },
+      "nota": "PureTech 1.2: es un motor turbo de inyección directa en algunas versiones. Usa solo la bujía de la referencia indicada por Peugeot; una bujía de otro grado térmico puede provocar detonación."
+    }
+  ]
 }

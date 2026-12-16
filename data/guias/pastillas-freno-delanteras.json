@@ -178,7 +178,7 @@
         "Levanta con la gata, saca el caballete y baja el auto.",
         "Da el torque final a los pernos en estrella.",
         "Antes de encender, bombea el pedal de freno varias veces hasta que quede firme.",
-        "Revisa el nivel del líquido de frenos y cierra la tapa.",
+        "Revisa el nivel del líquido de frenos ({{frenos.liquido|usa el tipo indicado en la tapa del depósito}}) y cierra la tapa.",
         "Repite todo en la otra rueda delantera."
       ],
       "herramientas": [

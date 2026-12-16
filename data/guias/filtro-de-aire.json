@@ -1,0 +1,96 @@
+{
+  "id": "filtro-de-aire",
+  "titulo": "Cambio de filtro de aire del motor",
+  "sistema": "filtros",
+  "pieza": "Filtro de aire",
+  "escena": "filtro-aire",
+  "dificultad": 1,
+  "tiempoMin": 10,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "resumen": "El filtro de aire retiene el polvo antes de que entre al motor. En Chile, con caminos de tierra y mucho polvo en verano, se tapa más rápido de lo que dice el manual. Un filtro sucio quita potencia y aumenta el consumo.",
+  "cuandoCambiar": [
+    "Según el plan de mantenimiento, normalmente cada 10.000 a 20.000 km.",
+    "Antes si manejas seguido por caminos de tierra o zonas con mucho polvo.",
+    "Si al mirarlo a contraluz casi no pasa luz o tiene tierra acumulada en los pliegues."
+  ],
+  "herramientas": [
+    "Destornillador o dado (si la tapa va con tornillos)",
+    "Paño húmedo o aspiradora",
+    "Linterna"
+  ],
+  "repuestos": [
+    "Filtro de aire para tu motor exacto"
+  ],
+  "seguridad": [
+    "Hazlo con el motor apagado.",
+    "No dejes que entre tierra ni objetos al ducto que va al motor mientras la caja está abierta.",
+    "Nunca hagas funcionar el motor sin filtro de aire."
+  ],
+  "torques": [],
+  "pasos": [
+    {
+      "titulo": "Ubica la caja del filtro",
+      "detalle": [
+        "Abre el capó. La caja del filtro es una caja plástica grande conectada a un ducto ancho que va al motor.",
+        "Suele estar a un costado del motor, cerca de la batería o del foco delantero."
+      ]
+    },
+    {
+      "titulo": "Suelta los seguros de la tapa",
+      "detalle": [
+        "La tapa va sujeta con broches metálicos (grampas) o con tornillos.",
+        "Para los broches, tira de su extremo hacia afuera. Para los tornillos, suéltalos sin sacarlos del todo si son prisioneros."
+      ]
+    },
+    {
+      "titulo": "Levanta la tapa",
+      "detalle": [
+        "Levanta la tapa lo justo para sacar el filtro. No hace falta desconectar el ducto.",
+        "Si hay un sensor de flujo de aire conectado a la tapa, no tires de sus cables."
+      ]
+    },
+    {
+      "titulo": "Saca el filtro viejo",
+      "detalle": [
+        "Retíralo con cuidado para que la tierra no caiga hacia adentro.",
+        "Fíjate en qué posición estaba: los pliegues y el borde de goma van en un sentido."
+      ]
+    },
+    {
+      "titulo": "Limpia el interior de la caja",
+      "detalle": [
+        "Pasa un paño húmedo o la aspiradora por el fondo de la caja.",
+        "Saca hojas, insectos o tierra acumulada."
+      ],
+      "advertencia": "Limpia solo la parte de abajo (lado sucio). No metas el paño en el ducto que va al motor."
+    },
+    {
+      "titulo": "Pon el filtro nuevo",
+      "detalle": [
+        "Colócalo en la misma posición que el viejo, con el borde de goma bien asentado en todo el contorno.",
+        "Si queda un borde doblado, el aire sin filtrar entra por ahí."
+      ]
+    },
+    {
+      "titulo": "Cierra la tapa y los seguros",
+      "detalle": [
+        "Baja la tapa y revisa que calce pareja en todo el borde.",
+        "Cierra todos los broches o aprieta los tornillos sin forzar el plástico."
+      ]
+    },
+    {
+      "titulo": "Revisa y registra",
+      "detalle": [
+        "Comprueba que el ducto de goma quedó firme en sus abrazaderas.",
+        "Arranca el motor: no debe escucharse ningún silbido de aire.",
+        "Anota el kilometraje del cambio."
+      ]
+    }
+  ],
+  "fuentes": [],
+  "notasVehiculo": {
+    "toyota-hilux-2016": "Las Hilux diésel tienen un filtro grande y algunas un indicador de restricción en la caja: si está en rojo, cambia el filtro y presiona el botón para reiniciarlo.",
+    "mitsubishi-l200-2016": "Si trabajas en faena o caminos de tierra, revisa el filtro cada 5.000 km y sopléalo de adentro hacia afuera solo como medida temporal."
+  }
+}

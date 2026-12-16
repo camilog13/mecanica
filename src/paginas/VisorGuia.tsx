@@ -154,6 +154,12 @@ function AntesDeEmpezar({ g, nota, vehiculo }: { g: Guia; nota?: string; vehicul
         <summary>Repuestos ({g.repuestos.length})</summary>
         <ul className="lista lista--check">{g.repuestos.map((s) => <li key={s}>{s}</li>)}</ul>
       </details>
+      {g.fuentes && g.fuentes.length > 0 && (
+        <details>
+          <summary>Fuentes consultadas</summary>
+          <ul className="lista">{g.fuentes.map((f) => <li key={f.titulo}>{f.url ? <a href={f.url} target="_blank" rel="noopener noreferrer">{f.titulo}</a> : f.titulo}</li>)}</ul>
+        </details>
+      )}
       {g.torques.length > 0 && (
         <details>
           <summary>Torques</summary>

@@ -1,0 +1,179 @@
+{
+  "id": "bujias",
+  "titulo": "Cambio de bujías",
+  "sistema": "motor",
+  "pieza": "Bujías",
+  "escena": "bujias",
+  "dificultad": 2,
+  "tiempoMin": 50,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "excluye": [
+    "mitsubishi-l200-2016"
+  ],
+  "resumen": "La bujía genera la chispa que enciende la mezcla de aire y combustible en cada cilindro. Cuando se desgasta, el motor tironea, cuesta que parta y gasta más bencina. La mayoría de los autos modernos usa una bobina por cilindro montada sobre cada bujía.",
+  "cuandoCambiar": [
+    "Según el plan de mantenimiento: normalmente entre 20.000 y 40.000 km para bujías de níquel y entre 60.000 y 100.000 km para iridio o platino.",
+    "El motor tironea, vibra en ralentí o falla al acelerar.",
+    "Luz de check engine con códigos de falla de encendido (P0300 a P0304).",
+    "Aumento notorio del consumo de combustible."
+  ],
+  "herramientas": [
+    "Dado de bujía con goma interior (normalmente 14 o 16 mm) y extensión",
+    "Llave de torque de rango bajo",
+    "Llave o dado de 10 mm para las bobinas",
+    "Aire comprimido o soplador",
+    "Galga de bujías (calibrador de separación)",
+    "Destornillador plano pequeño para soltar conectores"
+  ],
+  "repuestos": [
+    "Juego de bujías del tipo y grado térmico indicados para tu motor",
+    "Grasa dieléctrica para la goma de las bobinas (opcional)"
+  ],
+  "seguridad": [
+    "Trabaja con el motor frío: la culata de aluminio caliente se daña fácil al sacar bujías.",
+    "Desconecta la batería si vas a manipular conectores eléctricos cerca de otros cables.",
+    "Nunca dejes caer suciedad dentro del agujero de la bujía: puede rayar el cilindro.",
+    "Cambia una bujía a la vez para no mezclar conectores ni bobinas."
+  ],
+  "torques": [
+    {
+      "componente": "Bujía de asiento plano, rosca 14 mm, culata de aluminio",
+      "valor": "24 a 29 N·m",
+      "verificar": true
+    },
+    {
+      "componente": "Bujía de asiento plano, rosca 12 mm, culata de aluminio",
+      "valor": "15 a 20 N·m",
+      "verificar": true
+    },
+    {
+      "componente": "Perno de bobina",
+      "valor": "8 a 10 N·m",
+      "verificar": true
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Deja enfriar el motor y saca la tapa",
+      "detalle": [
+        "Espera que el motor esté frío al tacto.",
+        "Si el motor tiene una tapa plástica decorativa encima, sácala tirando hacia arriba o soltando sus pernos."
+      ]
+    },
+    {
+      "titulo": "Sopla la suciedad alrededor de las bobinas",
+      "detalle": [
+        "Con aire comprimido limpia la zona alrededor de cada bobina.",
+        "Así evitas que arena u hojas caigan dentro del cilindro al sacar la bujía."
+      ],
+      "advertencia": "Usa lentes de seguridad al soplar."
+    },
+    {
+      "titulo": "Desconecta el conector de la primera bobina",
+      "detalle": [
+        "Presiona la traba del conector y tira del conector, no de los cables.",
+        "Si está duro, ayúdate con un destornillador pequeño en la traba."
+      ]
+    },
+    {
+      "titulo": "Saca el perno y la bobina",
+      "detalle": [
+        "Suelta el perno que sujeta la bobina (normalmente de 10 mm).",
+        "Tira de la bobina hacia arriba girándola un poco de lado a lado. Sale con su goma larga."
+      ],
+      "herramientas": [
+        "Dado de 10 mm"
+      ]
+    },
+    {
+      "titulo": "Suelta y saca la bujía vieja",
+      "detalle": [
+        "Mete el dado de bujía con la extensión hasta el fondo del agujero.",
+        "Gira en sentido contrario a las agujas del reloj. El primer giro cuesta, luego sale suave.",
+        "La goma del dado sostiene la bujía para sacarla."
+      ],
+      "herramientas": [
+        "Dado de bujía",
+        "Extensión"
+      ],
+      "advertencia": "Si la bujía se pone muy dura a mitad de camino, detente. Échale un poco de aceite penetrante y muévela de a poco para no barrer el hilo de la culata."
+    },
+    {
+      "titulo": "Revisa la bujía vieja",
+      "detalle": [
+        "Color café claro o gris: el motor funciona bien.",
+        "Negra y seca (hollín): mezcla rica o filtro de aire tapado.",
+        "Negra y aceitosa: el motor puede estar pasando aceite.",
+        "Blanca o con el electrodo derretido: mezcla pobre o sobrecalentamiento. Revisa con un mecánico."
+      ],
+      "consejo": "Compara las bujías de todos los cilindros: si una es distinta, ese cilindro tiene un problema particular."
+    },
+    {
+      "titulo": "Verifica la separación de la bujía nueva",
+      "detalle": [
+        "Mide con la galga la distancia entre el electrodo central y el de masa.",
+        "Compárala con la indicada en el manual o en la caja (por ejemplo 0,8 a 1,1 mm).",
+        "Las bujías de iridio y platino vienen calibradas de fábrica: no fuerces su electrodo."
+      ],
+      "herramientas": [
+        "Galga de bujías"
+      ]
+    },
+    {
+      "titulo": "Enrosca la bujía nueva a mano",
+      "detalle": [
+        "Pon la bujía en el dado y bájala con cuidado al agujero.",
+        "Enróscala solo con los dedos, usando la extensión, hasta que haga tope.",
+        "Si al empezar se pone dura, sácala y vuelve a empezar: está entrando chueca."
+      ],
+      "advertencia": "Nunca empieces a enroscar una bujía con la llave. Una rosca cruzada en culata de aluminio es una reparación cara."
+    },
+    {
+      "titulo": "Aprieta con la llave de torque",
+      "detalle": [
+        "Da el torque indicado para tu bujía con la llave de torque.",
+        "Si no tienes llave de torque: en bujías con golilla nueva, desde que hacen tope a mano gira entre 1/2 y 2/3 de vuelta. Es un valor de referencia, no reemplaza el torque."
+      ],
+      "torque": {
+        "componente": "Bujía de asiento plano, rosca 14 mm, culata de aluminio",
+        "valor": "24 a 29 N·m",
+        "verificar": true
+      }
+    },
+    {
+      "titulo": "Monta la bobina y su conector",
+      "detalle": [
+        "Pon una pizca de grasa dieléctrica dentro de la goma de la bobina (opcional).",
+        "Empuja la bobina hasta que asiente sobre la bujía y pon su perno.",
+        "Conecta el conector hasta escuchar el clic de la traba."
+      ],
+      "torque": {
+        "componente": "Perno de bobina",
+        "valor": "8 a 10 N·m",
+        "verificar": true
+      }
+    },
+    {
+      "titulo": "Repite en cada cilindro y prueba",
+      "detalle": [
+        "Haz lo mismo con cada bujía, una por una.",
+        "Monta la tapa del motor y arranca. El ralentí debe ser parejo y sin tirones.",
+        "Si se enciende la luz de check engine, revisa que todos los conectores estén bien enchufados."
+      ]
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "NGK Spark Plugs: instalación de bujías y tabla de torques",
+      "url": "https://ngksparkplugs.com/en/resources/spark-plug-installation"
+    }
+  ],
+  "notasVehiculo": {
+    "toyota-hilux-2016": "Las versiones diésel (2GD y 1GD) no tienen bujías: usan bujías de precalentamiento (calentadores), que es otro trabajo. Esta guía aplica solo a la versión bencinera 2.7 2TR-FE.",
+    "mitsubishi-l200-2016": "El motor 4N15 es diésel y no tiene bujías de encendido. Esta guía no aplica a este modelo.",
+    "peugeot-208-2020": "El motor 1.2 PureTech tiene 3 cilindros, así que lleva 3 bujías y 3 bobinas.",
+    "hyundai-grand-i10-2020": "El motor 1.2 Kappa tiene 4 cilindros con bobina individual sobre cada bujía.",
+    "kia-morning-2017": "El motor 1.0 Kappa tiene 3 cilindros (3 bujías) y el 1.25 Kappa tiene 4 cilindros (4 bujías)."
+  }
+}

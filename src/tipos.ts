@@ -11,7 +11,7 @@ export interface Paso {
 export interface Guia {
   id: string; titulo: string; sistema: string; pieza: string; escena: string;
   dificultad: 1 | 2 | 3; tiempoMin: number; estado: 'verificada' | 'revision' | 'generada';
-  aplicaA: 'todos' | string[]; resumen: string; cuandoCambiar: string[];
+  aplicaA: 'todos' | string[]; excluye?: string[]; fuentes?: { titulo: string; url?: string }[]; resumen: string; cuandoCambiar: string[];
   herramientas: string[]; repuestos: string[]; seguridad: string[]; torques: Torque[];
   pasos: Paso[]; notasVehiculo?: Record<string, string>;
 }

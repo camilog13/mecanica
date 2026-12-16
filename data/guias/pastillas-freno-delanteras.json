@@ -39,8 +39,16 @@
     "No manejes el auto hasta bombear el pedal y sentirlo firme."
   ],
   "torques": [
-    { "componente": "Tornillos guía del cáliper", "valor": "22 a 35 N·m", "verificar": true },
-    { "componente": "Pernos o tuercas de rueda", "valor": "90 a 120 N·m", "verificar": true }
+    {
+      "componente": "Tornillos guía del cáliper",
+      "valor": "22 a 35 N·m",
+      "verificar": true
+    },
+    {
+      "componente": "Pernos o tuercas de rueda",
+      "valor": "90 a 120 N·m",
+      "verificar": true
+    }
   ],
   "pasos": [
     {
@@ -59,7 +67,9 @@
         "Con la llave de ruedas, gira cada perno media vuelta en sentido contrario a las agujas del reloj.",
         "Solo suéltalos, no los saques todavía: con la rueda en el suelo no gira mientras haces fuerza."
       ],
-      "herramientas": ["Llave de ruedas"],
+      "herramientas": [
+        "Llave de ruedas"
+      ],
       "consejo": "Si un perno está muy apretado, apoya el pie en la llave y empuja con el peso del cuerpo, nunca saltes sobre ella."
     },
     {
@@ -69,7 +79,10 @@
         "Sube con la gata hasta que la rueda quede unos 5 cm sobre el piso.",
         "Pon el caballete bajo el punto de apoyo y baja la gata con suavidad hasta que el peso quede en el caballete."
       ],
-      "herramientas": ["Gata hidráulica", "Caballetes"],
+      "herramientas": [
+        "Gata hidráulica",
+        "Caballetes"
+      ],
       "advertencia": "Empuja el auto con firmeza antes de trabajar: si se mueve, bájalo y vuelve a posicionar el caballete."
     },
     {
@@ -87,7 +100,10 @@
         "Sujeta la tuerca de la guía con una llave fija y suelta el tornillo con el dado.",
         "En muchos modelos basta con sacar solo el tornillo inferior para girar el cáliper hacia arriba."
       ],
-      "herramientas": ["Dado del tornillo guía", "Llave fija"],
+      "herramientas": [
+        "Dado del tornillo guía",
+        "Llave fija"
+      ],
       "advertencia": "No desconectes la manguera de freno. Si la abres, entra aire al sistema y tendrás que purgar."
     },
     {
@@ -97,7 +113,9 @@
         "Cuélgalo del resorte o de la suspensión con un alambre.",
         "Nunca lo dejes colgando de la manguera de freno: se daña por dentro y puede fallar más adelante."
       ],
-      "herramientas": ["Alambre o gancho"]
+      "herramientas": [
+        "Alambre o gancho"
+      ]
     },
     {
       "titulo": "Saca las pastillas gastadas y revisa el disco",
@@ -115,7 +133,10 @@
         "Pon una pastilla vieja sobre el pistón y empújalo con la prensa en C de forma lenta y pareja hasta el fondo.",
         "Vigila el depósito: si sube sobre el máximo, saca un poco con una jeringa."
       ],
-      "herramientas": ["Prensa en C", "Jeringa"],
+      "herramientas": [
+        "Prensa en C",
+        "Jeringa"
+      ],
       "advertencia": "El líquido de frenos daña la pintura. Si cae, lava de inmediato con abundante agua."
     },
     {
@@ -134,8 +155,14 @@
         "Pon los tornillos guía a mano y luego apriétalos con la llave de torque.",
         "Revisa que la manguera de freno no quede torcida ni tocando la rueda."
       ],
-      "herramientas": ["Llave de torque"],
-      "torque": { "componente": "Tornillos guía del cáliper", "valor": "22 a 35 N·m", "verificar": true }
+      "herramientas": [
+        "Llave de torque"
+      ],
+      "torque": {
+        "componente": "Tornillos guía del cáliper",
+        "valor": "22 a 35 N·m",
+        "verificar": true
+      }
     },
     {
       "titulo": "Monta la rueda y aprieta en estrella",
@@ -154,8 +181,14 @@
         "Revisa el nivel del líquido de frenos y cierra la tapa.",
         "Repite todo en la otra rueda delantera."
       ],
-      "herramientas": ["Llave de torque"],
-      "torque": { "componente": "Pernos o tuercas de rueda", "valor": "90 a 120 N·m", "verificar": true },
+      "herramientas": [
+        "Llave de torque"
+      ],
+      "torque": {
+        "componente": "Pernos o tuercas de rueda",
+        "valor": "90 a 120 N·m",
+        "verificar": true
+      },
       "advertencia": "Los primeros 200 km frena con suavidad para asentar las pastillas. Evita frenadas fuertes."
     }
   ],
@@ -163,5 +196,11 @@
     "toyota-hilux-2016": "Las pastillas de la Hilux son grandes y el cáliper es de varios pistones en algunas versiones: retrae todos los pistones de forma pareja. Usa caballetes con capacidad para camioneta.",
     "mitsubishi-l200-2016": "Camioneta pesada: usa gata y caballetes de al menos 3 toneladas. El cáliper delantero tiene dos pistones; empújalos de a poco y alternando.",
     "peugeot-208-2020": "Algunas versiones traen sensor de desgaste con cable conectado a la pastilla. Desconéctalo antes de sacar el cáliper y cámbialo si la pastilla llegó al testigo."
-  }
+  },
+  "fuentes": [
+    {
+      "titulo": "HELLA Tech World: notas de instalación de discos y pastillas de freno",
+      "url": "https://www.hella.com/techworld/ae/ti/installation-notes-for-brake-discs/"
+    }
+  ]
 }

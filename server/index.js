@@ -29,7 +29,8 @@ const resumenGuia = ({ id, titulo, sistema, pieza, dificultad, tiempoMin, estado
   nPasos: pasos.length,
   vehiculosConNotas: Object.keys(notasVehiculo || {}),
 });
-const aplica = (g, vid) => g.aplicaA === 'todos' || (Array.isArray(g.aplicaA) && g.aplicaA.includes(vid));
+const aplica = (g, vid) =>
+  !(g.excluye || []).includes(vid) && (g.aplicaA === 'todos' || (Array.isArray(g.aplicaA) && g.aplicaA.includes(vid)));
 
 const app = express();
 app.disable('x-powered-by');

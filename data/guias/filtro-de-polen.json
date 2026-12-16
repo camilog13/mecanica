@@ -1,0 +1,97 @@
+{
+  "id": "filtro-de-polen",
+  "titulo": "Cambio de filtro de polen (filtro de cabina)",
+  "sistema": "filtros",
+  "pieza": "Filtro de polen",
+  "escena": "filtro-polen",
+  "dificultad": 1,
+  "tiempoMin": 15,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "resumen": "El filtro de polen limpia el aire que entra a la cabina por la ventilación y el aire acondicionado. Cuando está sucio, el aire sale débil, los vidrios se empañan más y aparece mal olor. En la mayoría de los autos está detrás de la guantera.",
+  "cuandoCambiar": [
+    "Una vez al año o cada 15.000 km.",
+    "El aire sale con poca fuerza aunque el ventilador esté al máximo.",
+    "Mal olor a humedad al encender el aire acondicionado.",
+    "Los vidrios se empañan y cuesta desempañarlos."
+  ],
+  "herramientas": [
+    "Linterna",
+    "Destornillador (solo en algunos modelos)",
+    "Aspiradora (opcional)"
+  ],
+  "repuestos": [
+    "Filtro de polen para tu modelo. El de carbón activado además retiene olores."
+  ],
+  "seguridad": [
+    "Hazlo con el auto apagado y el ventilador detenido.",
+    "No fuerces los topes plásticos de la guantera: se quiebran fácil."
+  ],
+  "torques": [],
+  "pasos": [
+    {
+      "titulo": "Vacía y abre la guantera",
+      "detalle": [
+        "Saca todo lo que tengas guardado en la guantera.",
+        "Ábrela completamente."
+      ]
+    },
+    {
+      "titulo": "Suelta los topes y baja la guantera",
+      "detalle": [
+        "A cada lado de la guantera hay un tope que no deja que baje más.",
+        "Aprieta los costados de la guantera hacia adentro hasta que los topes pasen, y déjala bajar con suavidad.",
+        "Si tiene un brazo amortiguador en un costado, desengánchalo con la mano."
+      ]
+    },
+    {
+      "titulo": "Abre la tapa del filtro",
+      "detalle": [
+        "Detrás de la guantera verás una tapa rectangular angosta.",
+        "Aprieta sus pestañas laterales y sácala."
+      ]
+    },
+    {
+      "titulo": "Saca el filtro viejo",
+      "detalle": [
+        "Tira del filtro hacia ti de forma recta.",
+        "Fíjate en la flecha que tiene impresa en el borde: indica el sentido del aire."
+      ],
+      "consejo": "Ten una bolsa a mano: el filtro viejo suele traer hojas y tierra."
+    },
+    {
+      "titulo": "Limpia el alojamiento",
+      "detalle": [
+        "Con la aspiradora saca hojas y polvo del hueco donde va el filtro."
+      ]
+    },
+    {
+      "titulo": "Mete el filtro nuevo con la flecha en el sentido correcto",
+      "detalle": [
+        "La flecha AIR FLOW debe apuntar en el sentido en que circula el aire, que casi siempre es hacia abajo.",
+        "Empújalo recto hasta el fondo, sin doblarlo."
+      ],
+      "advertencia": "Si queda al revés, filtra peor y se tapa antes."
+    },
+    {
+      "titulo": "Cierra la tapa y sube la guantera",
+      "detalle": [
+        "Pon la tapa hasta que haga clic.",
+        "Sube la guantera apretando los costados para que los topes vuelvan a su lugar y engancha el amortiguador si tiene."
+      ]
+    },
+    {
+      "titulo": "Prueba la ventilación",
+      "detalle": [
+        "Enciende el auto y pon el ventilador al máximo.",
+        "El aire debe salir con más fuerza y sin olor."
+      ]
+    }
+  ],
+  "fuentes": [],
+  "notasVehiculo": {
+    "peugeot-208-2020": "En algunos Peugeot el filtro de polen está bajo el parabrisas, en el lado del motor (bajo la rejilla del torpedo) y no detrás de la guantera. Revisa el manual.",
+    "toyota-hilux-2016": "En la Hilux el filtro está detrás de la guantera, como en esta guía.",
+    "suzuki-swift-2017": "Detrás de la guantera. Algunas versiones base no traen filtro de fábrica pero tienen el espacio para instalarlo."
+  }
+}

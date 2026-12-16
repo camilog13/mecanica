@@ -1,0 +1,166 @@
+{
+  "id": "discos-freno-delanteros",
+  "titulo": "Cambio de discos de freno delanteros",
+  "sistema": "frenos",
+  "pieza": "Discos delanteros",
+  "escena": "discos",
+  "dificultad": 2,
+  "tiempoMin": 120,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "resumen": "El disco es la pieza que gira con la rueda y que las pastillas aprietan para frenar. Con el uso pierde espesor, se raya o se deforma. Siempre se cambia de a pares (los dos del eje) y junto con pastillas nuevas.",
+  "cuandoCambiar": [
+    "El espesor llegó al mínimo grabado en el disco (marcado como MIN TH).",
+    "Vibración en el volante o el pedal al frenar (disco alabeado).",
+    "Rayas profundas, grietas o un escalón marcado en el borde exterior.",
+    "Coloración azul por recalentamiento o mucha corrosión en la pista de frenado."
+  ],
+  "herramientas": [
+    "Gata, dos caballetes y calzos",
+    "Llave de ruedas y llave de torque",
+    "Dados para tornillos guía y para el soporte del cáliper (normalmente 14 a 19 mm)",
+    "Destornillador de impacto o puntas Torx/Phillips para el tornillo retén del disco",
+    "Mazo de goma",
+    "Escobilla de acero y lija",
+    "Limpiador de frenos",
+    "Alambre para colgar el cáliper",
+    "Prensa en C o retractor de pistones",
+    "Pie de metro o micrómetro para medir espesor"
+  ],
+  "repuestos": [
+    "Par de discos delanteros para tu modelo exacto",
+    "Juego de pastillas delanteras nuevas",
+    "Tornillos del soporte del cáliper nuevos si el fabricante lo exige (algunos son de un solo uso)",
+    "Grasa de alta temperatura para guías y una capa fina para el cubo"
+  ],
+  "seguridad": [
+    "Usa siempre caballetes: nunca trabajes con el auto sostenido solo por la gata.",
+    "No sopletees el polvo de frenos. Límpialo con limpiador de frenos y usa mascarilla.",
+    "Nunca dejes el cáliper colgando de la manguera.",
+    "Mantén grasa y aceite lejos de la pista del disco y de las pastillas.",
+    "Cambia los dos discos del eje juntos, con pastillas nuevas."
+  ],
+  "torques": [
+    { "componente": "Tornillos del soporte del cáliper", "valor": "70 a 120 N·m", "verificar": true },
+    { "componente": "Tornillos guía del cáliper", "valor": "22 a 35 N·m", "verificar": true },
+    { "componente": "Tornillo retén del disco", "valor": "5 a 10 N·m (solo posiciona el disco)", "verificar": true },
+    { "componente": "Pernos o tuercas de rueda", "valor": "90 a 120 N·m", "verificar": true }
+  ],
+  "pasos": [
+    {
+      "titulo": "Asegura el auto, suelta pernos y levanta",
+      "detalle": [
+        "Piso plano, freno de mano y calzos en las ruedas traseras.",
+        "Con la rueda en el suelo, suelta media vuelta cada perno.",
+        "Levanta con la gata por el punto de levante y apoya el auto en un caballete."
+      ],
+      "herramientas": ["Llave de ruedas", "Gata", "Caballete"]
+    },
+    {
+      "titulo": "Saca la rueda",
+      "detalle": [
+        "Termina de sacar los pernos a mano y retira la rueda.",
+        "Gira el volante hacia el lado contrario para tener más espacio."
+      ]
+    },
+    {
+      "titulo": "Saca el cáliper y cuélgalo",
+      "detalle": [
+        "Suelta los dos tornillos guía del cáliper.",
+        "Saca el cáliper completo y cuélgalo con alambre de la suspensión.",
+        "La manguera debe quedar sin tensión ni torceduras."
+      ],
+      "advertencia": "No abras la manguera de freno: si entra aire tendrás que purgar el sistema."
+    },
+    {
+      "titulo": "Saca las pastillas",
+      "detalle": [
+        "Retira las pastillas y los clips del soporte.",
+        "Fíjate cómo iban puestos los clips. Una foto con el celular ayuda."
+      ]
+    },
+    {
+      "titulo": "Saca el soporte del cáliper",
+      "detalle": [
+        "El soporte va fijado a la mangueta con dos tornillos grandes por detrás.",
+        "Son tornillos muy apretados: usa una barra larga y fuerza pareja.",
+        "Guarda los tornillos limpios. Si el manual indica que son de un solo uso, usa nuevos."
+      ],
+      "herramientas": ["Dado del soporte", "Barra de fuerza"]
+    },
+    {
+      "titulo": "Retira el disco viejo",
+      "detalle": [
+        "Si tiene tornillo retén (un tornillo pequeño en la cara del disco), sácalo. Suele estar duro: usa un destornillador de impacto.",
+        "Tira el disco hacia afuera. Si está pegado por óxido, golpea la parte central (no la pista) con el mazo de goma, girándolo de a poco."
+      ],
+      "herramientas": ["Destornillador de impacto", "Mazo de goma"],
+      "consejo": "Un poco de desoxidante alrededor de los espárragos ayuda a soltarlo."
+    },
+    {
+      "titulo": "Limpia la cara del cubo",
+      "detalle": [
+        "Con escobilla y lija deja la cara del cubo limpia, sin óxido ni restos.",
+        "Cualquier suciedad entre el cubo y el disco hace que el disco quede torcido y vibre al frenar.",
+        "Aplica una capa muy fina de grasa en la cara del cubo para evitar que se pegue."
+      ],
+      "advertencia": "Este paso es el que más se salta y es la causa número uno de vibraciones después del cambio."
+    },
+    {
+      "titulo": "Limpia y monta el disco nuevo",
+      "detalle": [
+        "Los discos nuevos vienen con aceite protector: límpialo con limpiador de frenos por ambas caras.",
+        "Si el disco es direccional (aletas curvas), respeta el sentido de giro indicado.",
+        "Móntalo sobre el cubo y pon el tornillo retén, o sujétalo con un perno de rueda para que no se mueva."
+      ],
+      "torque": { "componente": "Tornillo retén del disco", "valor": "5 a 10 N·m (solo posiciona el disco)", "verificar": true }
+    },
+    {
+      "titulo": "Monta el soporte del cáliper",
+      "detalle": [
+        "Limpia los puntos de apoyo de las pastillas en el soporte.",
+        "Monta el soporte y aprieta sus tornillos con la llave de torque.",
+        "Si el fabricante lo indica, aplica traba hilos de fuerza media en los tornillos."
+      ],
+      "herramientas": ["Llave de torque"],
+      "torque": { "componente": "Tornillos del soporte del cáliper", "valor": "70 a 120 N·m", "verificar": true },
+      "advertencia": "Este torque es crítico para la seguridad. Busca el valor exacto de tu modelo en el manual de servicio."
+    },
+    {
+      "titulo": "Pastillas nuevas y cáliper",
+      "detalle": [
+        "Pon clips nuevos y las pastillas con la fricción hacia el disco.",
+        "Retrae el pistón con la prensa en C, vigilando el depósito de líquido de frenos.",
+        "Baja el cáliper sobre las pastillas y aprieta los tornillos guía."
+      ],
+      "torque": { "componente": "Tornillos guía del cáliper", "valor": "22 a 35 N·m", "verificar": true }
+    },
+    {
+      "titulo": "Monta la rueda, baja y da torque",
+      "detalle": [
+        "Pon la rueda y los pernos a mano. Apriétalos en estrella.",
+        "Baja el auto y da el torque final en estrella.",
+        "Repite todo el proceso en el otro lado."
+      ],
+      "torque": { "componente": "Pernos o tuercas de rueda", "valor": "90 a 120 N·m", "verificar": true }
+    },
+    {
+      "titulo": "Bombea el pedal y asienta los frenos",
+      "detalle": [
+        "Antes de mover el auto, bombea el pedal hasta que quede firme.",
+        "Revisa el nivel del líquido de frenos.",
+        "Haz una prueba a baja velocidad en un lugar seguro.",
+        "Durante los primeros 200 a 300 km evita frenadas fuertes o largas para asentar discos y pastillas."
+      ],
+      "advertencia": "Si el pedal se siente esponjoso o se va al fondo, no manejes y revisa el sistema."
+    }
+  ],
+  "fuentes": [
+    { "titulo": "HELLA Tech World: notas de instalación de discos de freno", "url": "https://www.hella.com/techworld/ae/ti/installation-notes-for-brake-discs/" }
+  ],
+  "notasVehiculo": {
+    "chevrolet-sail-2016": "Los discos delanteros del Sail son ventilados. Revisa también que el cubo no tenga juego antes de montar el disco nuevo.",
+    "toyota-hilux-2016": "En la Hilux 4x4 el disco puede estar fijado de forma distinta según la versión. Revisa el manual: en algunas versiones el disco sale junto con el cubo.",
+    "mitsubishi-l200-2016": "En la L200 4x4 revisa en el manual si el disco sale solo o junto con el cubo y el rodamiento."
+  }
+}

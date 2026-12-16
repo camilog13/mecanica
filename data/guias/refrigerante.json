@@ -1,0 +1,127 @@
+{
+  "id": "refrigerante",
+  "titulo": "Cambio de refrigerante del motor",
+  "sistema": "refrigeracion",
+  "pieza": "Refrigerante",
+  "escena": "refrigerante",
+  "dificultad": 2,
+  "tiempoMin": 90,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "resumen": "El refrigerante circula entre el motor y el radiador para sacar el calor. Además protege contra la corrosión y el congelamiento. Con los años pierde sus aditivos, por eso se cambia completo. Lo más importante es sacar todo el aire del circuito al llenarlo.",
+  "cuandoCambiar": [
+    "Según el plan de mantenimiento, normalmente cada 2 a 5 años o entre 40.000 y 160.000 km según el tipo.",
+    "Si se ve café, turbio o con partículas.",
+    "Después de cambiar radiador, bomba de agua, termostato o mangueras."
+  ],
+  "herramientas": [
+    "Bandeja o balde de al menos 8 litros",
+    "Embudo, ideal con adaptador para purgar sin derramar",
+    "Alicate para abrazaderas",
+    "Guantes y lentes",
+    "Destornillador o llave para el tapón de vaciado"
+  ],
+  "repuestos": [
+    "Refrigerante del tipo indicado por el fabricante (color y norma), listo para usar o concentrado para mezclar 50/50 con agua desmineralizada",
+    "Golilla o junta del tapón de vaciado si corresponde"
+  ],
+  "seguridad": [
+    "NUNCA abras la tapa del radiador o del depósito con el motor caliente: el líquido sale hirviendo y a presión.",
+    "El refrigerante es tóxico y de sabor dulce: guárdalo lejos de niños y mascotas y limpia cualquier derrame.",
+    "No mezcles tipos de refrigerante distintos.",
+    "No lo botes al desagüe: llévalo a un punto limpio."
+  ],
+  "torques": [
+    { "componente": "Tapón de vaciado del radiador", "valor": "Firme a mano (plástico)", "verificar": true }
+  ],
+  "pasos": [
+    {
+      "titulo": "Espera que el motor esté frío",
+      "detalle": [
+        "Deja el auto apagado al menos 2 horas, ideal de un día para otro.",
+        "Toca la manguera superior del radiador: debe estar fría."
+      ],
+      "advertencia": "Este es el paso de seguridad más importante del trabajo."
+    },
+    {
+      "titulo": "Abre la tapa del depósito o del radiador",
+      "detalle": [
+        "Con un paño encima, gira la tapa de a poco para liberar cualquier presión que quede.",
+        "Pon la calefacción del auto al máximo de temperatura (con el contacto puesto y luego apagado) para que la válvula de la calefacción quede abierta."
+      ]
+    },
+    {
+      "titulo": "Vacía el radiador",
+      "detalle": [
+        "Pon la bandeja bajo el radiador.",
+        "Abre el tapón de vaciado (una llave plástica en la parte baja del radiador). Si no tiene, suelta la manguera inferior.",
+        "Deja escurrir hasta que no salga más líquido."
+      ],
+      "herramientas": ["Bandeja", "Alicate"]
+    },
+    {
+      "titulo": "Vacía el depósito de expansión",
+      "detalle": [
+        "Saca el líquido viejo del depósito con una jeringa o sácalo y lávalo.",
+        "Revisa el estado de las mangueras mientras está vacío: no deben estar blandas, hinchadas ni agrietadas."
+      ]
+    },
+    {
+      "titulo": "Cierra el tapón de vaciado",
+      "detalle": [
+        "Limpia el tapón, cambia su junta si está dañada y ciérralo firme a mano.",
+        "Si soltaste la manguera inferior, móntala y pon la abrazadera en su lugar."
+      ],
+      "torque": { "componente": "Tapón de vaciado del radiador", "valor": "Firme a mano (plástico)", "verificar": true }
+    },
+    {
+      "titulo": "Llena lento con refrigerante nuevo",
+      "detalle": [
+        "Llena por el radiador o el depósito, lento, para que el aire alcance a salir.",
+        "Si tu motor tiene tornillos de purga (en mangueras o en la carcasa del termostato), ábrelos hasta que salga líquido sin burbujas y ciérralos."
+      ],
+      "herramientas": ["Embudo"]
+    },
+    {
+      "titulo": "Purga el aire con el motor en marcha",
+      "detalle": [
+        "Con el embudo puesto y lleno, arranca el motor y déjalo en ralentí con la calefacción al máximo.",
+        "Verás subir burbujas. Ve rellenando para que el embudo no se vacíe.",
+        "Cuando el termostato abre (la manguera superior se calienta y el ventilador parte), salen las últimas burbujas grandes."
+      ],
+      "consejo": "Acelerar suave a 2.000 rpm por momentos ayuda a mover el aire atrapado."
+    },
+    {
+      "titulo": "Comprueba la calefacción y la temperatura",
+      "detalle": [
+        "La calefacción debe salir caliente. Si sale fría, todavía hay aire en el circuito.",
+        "La aguja de temperatura debe quedar en la mitad, sin subir."
+      ],
+      "advertencia": "Si la temperatura sube a rojo, apaga el motor de inmediato y espera que se enfríe antes de seguir."
+    },
+    {
+      "titulo": "Cierra y ajusta el nivel en frío",
+      "detalle": [
+        "Apaga el motor, pon la tapa y deja enfriar.",
+        "Con el motor frío, completa el depósito hasta la marca MAX (o FULL).",
+        "Revisa el nivel de nuevo después de los primeros días de uso."
+      ]
+    },
+    {
+      "titulo": "Revisa fugas y recicla",
+      "detalle": [
+        "Mira bajo el auto y alrededor del tapón y mangueras: no debe haber goteo.",
+        "Junta el refrigerante usado en un bidón cerrado y llévalo a un punto limpio."
+      ]
+    }
+  ],
+  "fuentes": [
+    { "titulo": "Haynes: cómo cambiar el refrigerante", "url": "https://us.haynes.com/blogs/tips-tutorials/how-flush-your-coolant" },
+    { "titulo": "Halfords: cómo reemplazar el refrigerante del motor", "url": "https://www.halfords.com/motoring/car-parts/how-to-guides/how-to-replace-engine-coolant.html" }
+  ],
+  "notasVehiculo": {
+    "toyota-yaris-2014": "Toyota usa refrigerante rosado de larga vida (Super Long Life Coolant) que viene ya mezclado. No lo diluyas con agua.",
+    "toyota-hilux-2016": "Usa refrigerante Toyota Super Long Life o equivalente. La Hilux tiene más capacidad: confirma los litros en el manual.",
+    "peugeot-208-2020": "El circuito del PureTech tiene tornillos de purga. Ábrelos durante el llenado para evitar bolsas de aire."
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "id": "plumillas",
+  "titulo": "Cambio de plumillas limpiaparabrisas",
+  "sistema": "filtros",
+  "pieza": "Plumillas",
+  "escena": "plumillas",
+  "dificultad": 1,
+  "tiempoMin": 10,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "resumen": "Las plumillas limpian el parabrisas con una goma que se endurece con el sol y el frío. Una plumilla gastada deja franjas, chilla o salta, y con lluvia reduce mucho la visibilidad. Se cambian en minutos y sin herramientas.",
+  "cuandoCambiar": [
+    "Una vez al año, idealmente antes del invierno.",
+    "Dejan franjas o zonas sin limpiar.",
+    "Chillan, saltan o la goma se ve agrietada o despegada."
+  ],
+  "herramientas": [
+    "Huincha de medir (para comprobar el largo)",
+    "Una toalla gruesa"
+  ],
+  "repuestos": [
+    "Par de plumillas del largo correcto para cada lado (el conductor suele llevar la más larga)"
+  ],
+  "seguridad": [
+    "Pon una toalla sobre el parabrisas: si el brazo se suelta sin plumilla, golpea el vidrio y puede trizarlo.",
+    "Hazlo con el auto apagado para que los brazos no se muevan."
+  ],
+  "torques": [],
+  "pasos": [
+    {
+      "titulo": "Mide la plumilla y protege el vidrio",
+      "detalle": [
+        "Mide el largo de cada plumilla o búscalo en el manual (por ejemplo 22 y 16 pulgadas).",
+        "Pon una toalla doblada sobre el parabrisas, bajo el brazo."
+      ]
+    },
+    {
+      "titulo": "Levanta el brazo",
+      "detalle": [
+        "Tira del brazo hacia arriba hasta que quede parado y se sostenga solo.",
+        "Algunos autos necesitan dejar los brazos en posición de servicio: apaga el motor y, antes de 15 segundos, mueve la palanca de limpiadores hacia abajo."
+      ]
+    },
+    {
+      "titulo": "Presiona la traba",
+      "detalle": [
+        "En la unión de la plumilla con el gancho del brazo hay una pestaña plástica.",
+        "Presiónala con el pulgar."
+      ]
+    },
+    {
+      "titulo": "Desliza la plumilla fuera del gancho",
+      "detalle": [
+        "Con la traba presionada, empuja la plumilla hacia abajo (hacia el pivote del brazo) para sacarla del gancho en forma de J.",
+        "Luego sácala girándola hacia afuera."
+      ]
+    },
+    {
+      "titulo": "Pon la plumilla nueva en el gancho",
+      "detalle": [
+        "Pasa el gancho por la abertura del adaptador de la plumilla nueva.",
+        "Tira de la plumilla hacia arriba hasta que escuches el clic de la traba."
+      ],
+      "consejo": "Las plumillas universales traen varios adaptadores: usa el que corresponde al gancho tipo J, que es el más común."
+    },
+    {
+      "titulo": "Baja el brazo con cuidado",
+      "detalle": [
+        "Acompaña el brazo con la mano hasta que apoye en el vidrio. No lo sueltes de golpe.",
+        "Saca la toalla y repite del otro lado."
+      ]
+    },
+    {
+      "titulo": "Prueba con agua",
+      "detalle": [
+        "Echa líquido limpiaparabrisas y acciona los limpiadores.",
+        "Deben barrer parejo, sin franjas ni saltos."
+      ]
+    }
+  ],
+  "fuentes": [],
+  "notasVehiculo": {
+    "suzuki-swift-2017": "También tiene plumilla trasera: se cambia igual, levantando el brazo trasero.",
+    "kia-morning-2017": "Tiene plumilla trasera además de las dos delanteras."
+  }
+}

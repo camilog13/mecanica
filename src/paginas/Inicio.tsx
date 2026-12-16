@@ -54,22 +54,22 @@ export default function Inicio() {
     <div className="inicio">
       <section className="portada" aria-labelledby="portada-titulo">
         <div className="portada__marco">
-          <p id="portada-titulo" className="portada__intro">Guías paso a paso para el taller, adaptadas a cada marca, modelo y motor.</p>
+          <h1 id="portada-titulo" className="portada__titulo">¿En qué auto vas a trabajar?</h1>
+          <p className="portada__intro">Elige el vehículo y te mostramos las guías paso a paso que corresponden a su motor.</p>
           {error && <p className="alerta">No se pudo cargar el catálogo. Revisa la conexión y vuelve a intentar.</p>}
-          <form className="frase" aria-busy={cargando} onSubmit={(e) => { e.preventDefault(); ir(); }}>
-            <span className="frase__texto">Hoy trabajo en un</span>
-            <Hueco etiqueta="Marca" valor={marca} vacio="marca" onCambio={(m) => { setMarca(m); setVid(''); setAnio(''); setMotor(''); }}
+          <form className="selector" aria-busy={cargando} onSubmit={(e) => { e.preventDefault(); ir(); }}>
+            <Campo n={1} etiqueta="Marca" valor={marca} vacio="Elige la marca"
+              onCambio={(m) => { setMarca(m); setVid(''); setAnio(''); setMotor(''); }}
               opciones={marcas.map((m) => ({ valor: m, texto: m }))} />
-            <Hueco etiqueta="Modelo" valor={vid} vacio="modelo" deshabilitado={!marca}
+            <Campo n={2} etiqueta="Modelo" valor={vid} vacio="Elige el modelo" bloqueado={!marca ? 'Primero la marca' : ''}
               onCambio={(id) => { setVid(id); setAnio(''); const v = vehiculos.find((x) => x.id === id); setMotor(v && v.motores.length === 1 ? v.motores[0].id : ''); }}
-              opciones={modelos.map((v) => ({ valor: v.id, texto: v.modelo, detalle: `${v.generacion}, ${rangoAnios(v.anios)}` }))} />
-            <span className="frase__texto">del año</span>
-            <Hueco etiqueta="Año" valor={anio} vacio="año" deshabilitado={!elegido} onCambio={setAnio}
+              opciones={modelos.map((v) => ({ valor: v.id, texto: `${v.modelo} (${v.generacion}, ${rangoAnios(v.anios)})` }))} />
+            <Campo n={3} etiqueta="Año" valor={anio} vacio="Elige el año" bloqueado={!elegido ? 'Primero el modelo' : ''} onCambio={setAnio}
               opciones={anios.map((a) => ({ valor: String(a), texto: String(a) }))} />
-            <span className="frase__texto">con motor</span>
-            <Hueco etiqueta="Motor" valor={motor} vacio="motor" deshabilitado={!elegido} onCambio={setMotor}
-              opciones={(elegido?.motores ?? []).map((m) => ({ valor: m.id, texto: m.nombre, detalle: COMBUSTIBLE[m.combustible].toLowerCase() }))} />
-            <button className="boton boton--grande frase__ir" disabled={!elegido}>Ver trabajos para este auto</button>
+            <Campo n={4} etiqueta="Motor" valor={motor} vacio="Elige el motor" bloqueado={!elegido ? 'Primero el modelo' : ''} onCambio={setMotor}
+              opciones={(elegido?.motores ?? []).map((m) => ({ valor: m.id, texto: `${m.nombre}, ${COMBUSTIBLE[m.combustible].toLowerCase()}` }))} />
+            <button className="boton boton--grande selector__ir" disabled={!elegido}>Ver guías de este auto</button>
+            {!elegido && <p className="selector__ayuda">Con marca y modelo basta para empezar. El año y el motor afinan los datos.</p>}
           </form>
         </div>
       </section>
@@ -121,21 +121,20 @@ export default function Inicio() {
   );
 }
 
-/** Un hueco de la frase: un select nativo con el valor elegido escrito en grande. */
-function Hueco({ etiqueta, valor, vacio, opciones, onCambio, deshabilitado = false }: {
-  etiqueta: string; valor: string; vacio: string; deshabilitado?: boolean;
-  opciones: { valor: string; texto: string; detalle?: string }[]; onCambio: (v: string) => void;
+/** Un campo del selector: etiqueta visible arriba y un select nativo, conocido en cualquier teléfono. */
+function Campo({ n, etiqueta, valor, vacio, opciones, onCambio, bloqueado = '' }: {
+  n: number; etiqueta: string; valor: string; vacio: string; bloqueado?: string;
+  opciones: { valor: string; texto: string }[]; onCambio: (v: string) => void;
 }) {
-  const actual = opciones.find((o) => o.valor === valor);
+  const id = `campo-${etiqueta.toLowerCase()}`;
   return (
-    <label className={`hueco ${actual ? 'hueco--lleno' : ''} ${deshabilitado ? 'hueco--off' : ''}`}>
-      <span className="sr">{etiqueta}</span>
-      <span className="hueco__valor" aria-hidden="true">{actual?.texto ?? vacio}</span>
-      <select value={valor} disabled={deshabilitado} onChange={(e) => onCambio(e.target.value)}>
-        <option value="">{etiqueta === 'Año' ? 'Cualquier año' : `Elige ${etiqueta.toLowerCase()}`}</option>
-        {opciones.map((o) => <option key={o.valor} value={o.valor}>{o.texto}{o.detalle ? ` (${o.detalle})` : ''}</option>)}
+    <div className={`campo${valor ? ' campo--listo' : ''}${bloqueado ? ' campo--off' : ''}`}>
+      <label htmlFor={id}><span className="campo__n" aria-hidden="true">{n}</span>{etiqueta}</label>
+      <select id={id} value={valor} disabled={!!bloqueado} onChange={(e) => onCambio(e.target.value)}>
+        <option value="">{bloqueado || vacio}</option>
+        {opciones.map((o) => <option key={o.valor} value={o.valor}>{o.texto}</option>)}
       </select>
-    </label>
+    </div>
   );
 }
 

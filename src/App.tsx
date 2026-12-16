@@ -1,20 +1,26 @@
-import { Link, Route, Routes } from 'react-router';
+import { Link, NavLink, Route, Routes, useLocation } from 'react-router';
+import { useEffect } from 'react';
 import Inicio from './paginas/Inicio';
 import PaginaVehiculo from './paginas/PaginaVehiculo';
 import VisorGuia from './paginas/VisorGuia';
 import Catalogo from './paginas/Catalogo';
+import Marca from './componentes/Marca';
+import { BotonInstalar } from './componentes/Instalar';
 
 export default function App() {
+  const { pathname } = useLocation();
+  useEffect(() => { window.scrollTo(0, 0); }, [pathname]);
   return (
     <div className="app">
       <header className="barra">
-        <Link to="/" className="marca">
-          <span className="marca__logo" aria-hidden="true" />
-          <span>Mecánica <b>Paso a Paso</b></span>
+        <Link to="/" className="logo" aria-label="Paso a Paso, inicio">
+          <Marca />
+          <span className="logo__texto">Paso a Paso</span>
         </Link>
-        <nav className="barra__nav">
-          <Link to="/">Vehículo</Link>
-          <Link to="/guias">Guías</Link>
+        <nav className="barra__nav" aria-label="Principal">
+          <NavLink to="/" end>Vehículos</NavLink>
+          <NavLink to="/guias">Guías</NavLink>
+          <BotonInstalar className="instalar--barra" />
         </nav>
       </header>
       <main className="contenido">
@@ -24,7 +30,7 @@ export default function App() {
           <Route path="/v/:vid" element={<PaginaVehiculo />} />
           <Route path="/v/:vid/guia/:gid" element={<VisorGuia />} />
           <Route path="/guia/:gid" element={<VisorGuia />} />
-          <Route path="*" element={<p className="vacio">Página no encontrada. <Link to="/">Volver al inicio</Link></p>} />
+          <Route path="*" element={<div className="vacio"><p>Esta página no existe.</p><Link className="boton" to="/">Elegir vehículo</Link></div>} />
         </Routes>
       </main>
     </div>

@@ -29,6 +29,15 @@ export default function VisorGuia() {
   const ir = useCallback((n: number) => {
     setI(Math.max(-1, Math.min(total - 1, n)));
     setCiclo((c) => c + 1);
+    // En celular la escena no queda fija: si quedó fuera de vista, se vuelve a ella al cambiar de paso.
+    const esc = document.querySelector('.escenario');
+    if (esc && window.matchMedia('(max-width: 960px)').matches) {
+      const r = esc.getBoundingClientRect();
+      if (r.top < 0 || r.top > window.innerHeight * 0.5) {
+        const reducir = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        window.scrollBy({ top: r.top - 64, behavior: reducir ? 'auto' : 'smooth' });
+      }
+    }
   }, [total]);
 
   useEffect(() => {
@@ -58,33 +67,33 @@ export default function VisorGuia() {
 
   return (
     <div className="visor">
-      <div className="visor__cabecera">
-        <div>
-          <p className="migas">
-            {v ? <Link to={conMotor(`/v/${v.id}`, g.motor?.id)}>{nombreVehiculo(v)}</Link> : <Link to="/guias">Guías</Link>} / {g.pieza}
-          </p>
-          <h1>{g.titulo}{v && <span className="visor__auto"> · {nombreVehiculo(v)}{g.motor && ` ${g.motor.nombre}`}</span>}</h1>
-        </div>
-        <div className="visor__meta">
-          <span className={`dif dif--${g.dificultad}`}><i /><i /><i /> {DIFICULTAD[g.dificultad]}</span>
-          <span>⏱ {tiempo(g.tiempoMin)}</span>
-          <SelloEstado estado={g.estado} />
-        </div>
-      </div>
+      <header className="visor__cabeza">
+        <p className="migas">
+          {v ? <Link to={conMotor(`/v/${v.id}`, g.motor?.id)}>{nombreVehiculo(v)}{g.motor ? ` ${g.motor.nombre}` : ''}</Link> : <Link to="/guias">Todas las guías</Link>}
+        </p>
+        <h1 className="visor__titulo">{g.titulo}</h1>
+        <dl className="visor__datos">
+          <div><dt>Dificultad</dt><dd><span className={`dif dif--${g.dificultad}`} aria-hidden="true"><i /><i /><i /></span>{DIFICULTAD[g.dificultad]}</dd></div>
+          <div><dt>Tiempo</dt><dd>{tiempo(g.tiempoMin)}</dd></div>
+          <div><dt>Pasos</dt><dd>{total}</dd></div>
+          <div><dt>Estado</dt><dd><SelloEstado estado={g.estado} /></dd></div>
+        </dl>
+      </header>
 
       {g.noAplica && (
-        <p className="alerta">
-          {g.noAplica}
-          {g.alternativa && vid && <> <Link to={conMotor(`/v/${vid}/guia/${g.alternativa.id}`, motorQ)}>Abrir: {g.alternativa.titulo} →</Link></>}
-        </p>
+        <div className="aviso aviso--bloqueo">
+          <p>{g.noAplica}</p>
+          {g.alternativa && vid && <Link className="boton" to={conMotor(`/v/${vid}/guia/${g.alternativa.id}`, motorQ)}>Abrir {g.alternativa.titulo.toLowerCase()}</Link>}
+        </div>
       )}
       {g.necesitaMotor && v && (
-        <div className="motor-aviso">
-          <b>Elige el motor</b> para ver la versión exacta de esta guía (capacidades, pasos y repuestos pueden cambiar).
-          <div className="chips">
+        <div className="aviso">
+          <p><b>Elige el motor</b> para ver la versión exacta: pasos, capacidades y repuestos pueden cambiar.</p>
+          <div className="segmentos">
             {v.motores.map((m) => (
-              <button key={m.id} className="chip chip--motor" onClick={() => setQ((p) => { p.set('motor', m.id); return p; })}>
-                {m.nombre} <small>{COMBUSTIBLE[m.combustible]}</small>
+              <button key={m.id} className="segmento" onClick={() => setQ((p) => { p.set('motor', m.id); return p; }, { replace: true })}>
+                <span className="segmento__nombre">{m.nombre}</span>
+                <span className="segmento__detalle">{COMBUSTIBLE[m.combustible]}</span>
               </button>
             ))}
           </div>
@@ -95,42 +104,38 @@ export default function VisorGuia() {
         <div className="escenario">
           <div className="escenario__lienzo">
             {Escena ? <Escena key={ciclo} paso={paso?.estadoEscena ?? Math.max(0, i)} ciclo={ciclo} /> : <p className="vacio">Esta guía aún no tiene animación.</p>}
-          </div>
-          <div className="controles">
-            <button className="boton boton--sec" onClick={() => ir(i - 1)} disabled={i < 0} aria-label="Paso anterior">◀ Anterior</button>
-            <button className="boton boton--icono" onClick={() => setCiclo((c) => c + 1)} title="Repetir animación (barra espaciadora)">↻ Repetir</button>
-            <button className={`boton boton--icono ${auto ? 'activo' : ''}`} onClick={() => { setAuto(!auto); if (!auto && i < 0) ir(0); }} title="Avanza solo cada 9 segundos">
-              {auto ? '⏸ Pausar' : '▶ Automático'}
+            <button className="escenario__repetir" onClick={() => setCiclo((c) => c + 1)} aria-label="Repetir animación" title="Repetir animación (barra espaciadora)">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.7M4 4v4h4" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" /></svg>
             </button>
-            <button className="boton" onClick={() => ir(i + 1)} disabled={i >= total - 1}>{i < 0 ? 'Empezar ▶' : 'Siguiente ▶'}</button>
+            {auto && <div className="progreso-auto" key={`${i}-${ciclo}`} style={{ animationDuration: `${AUTO_MS}ms` }} />}
           </div>
-          <ol className="linea-pasos" aria-label="Pasos">
-            <li><button className={i === -1 ? 'actual' : ''} onClick={() => ir(-1)} title="Antes de empezar">i</button></li>
+          <ol className="pasos-linea" aria-label="Pasos">
+            <li><button className={i === -1 ? 'actual' : ''} onClick={() => ir(-1)} aria-label="Antes de empezar" title="Antes de empezar">
+              <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 7v1M12 11v6" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" /></svg>
+            </button></li>
             {g.pasos.map((p, n) => (
               <li key={n}>
-                <button className={`${n === i ? 'actual' : ''} ${hechos.has(n) ? 'hecho' : ''}`} onClick={() => ir(n)} title={p.titulo}>{n + 1}</button>
+                <button className={`${n === i ? 'actual' : ''} ${hechos.has(n) ? 'hecho' : ''}`} onClick={() => ir(n)} title={p.titulo} aria-label={`Paso ${n + 1}: ${p.titulo}`}>{n + 1}</button>
               </li>
             ))}
           </ol>
-          {auto && <div className="progreso-auto" key={`${i}-${ciclo}`} style={{ animationDuration: `${AUTO_MS}ms` }} />}
         </div>
 
-        <aside className="panel">
-          <AnimatePresence mode="wait">
-            <motion.div key={i} initial={{ opacity: 0, x: 24 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: -24 }} transition={{ duration: 0.25 }}>
+        <article className="panel" aria-live="polite">
+          <AnimatePresence mode="wait" initial={false}>
+            <motion.div key={i} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} transition={{ duration: 0.18 }}>
               {paso ? (
                 <>
-                  <p className="panel__num">Paso {i + 1} de {total}</p>
-                  <h2>{paso.titulo}{paso.variante && <span className="sello paso-variante">Específico de este {g.motor ? 'motor' : 'vehículo'}</span>}</h2>
+                  <p className="panel__num"><span>{i + 1}</span> de {total}</p>
+                  <h2 className="panel__titulo">{paso.titulo}</h2>
+                  {paso.variante && <p className="sello sello--adaptada">Paso específico de este {g.motor ? 'motor' : 'vehículo'}</p>}
                   <ol className="detalle">{paso.detalle.map((d, n) => <li key={n}>{d}</li>)}</ol>
-                  {paso.herramientas && (
-                    <p className="panel__herr"><b>Necesitas:</b> {paso.herramientas.join(', ')}</p>
-                  )}
+                  {paso.herramientas && <p className="panel__herr"><b>Necesitas</b> {paso.herramientas.join(', ')}</p>}
                   {paso.torque && <CajaTorque t={paso.torque} />}
-                  {paso.advertencia && <p className="nota nota--alerta"><b>Cuidado:</b> {paso.advertencia}</p>}
-                  {paso.consejo && <p className="nota nota--consejo"><b>Consejo:</b> {paso.consejo}</p>}
+                  {paso.advertencia && <p className="nota nota--alerta"><b>Cuidado</b> {paso.advertencia}</p>}
+                  {paso.consejo && <p className="nota nota--consejo"><b>Consejo</b> {paso.consejo}</p>}
                   <label className="hecho-check">
-                    <input type="checkbox" checked={hechos.has(i)} onChange={marcarHecho} /> Paso terminado
+                    <input type="checkbox" checked={hechos.has(i)} onChange={marcarHecho} /> Marcar este paso como terminado
                   </label>
                 </>
               ) : (
@@ -138,7 +143,20 @@ export default function VisorGuia() {
               )}
             </motion.div>
           </AnimatePresence>
-        </aside>
+        </article>
+      </div>
+
+      <div className="mando" role="toolbar" aria-label="Avanzar en la guía">
+        <button className="mando__atras" onClick={() => ir(i - 1)} disabled={i < 0} aria-label="Paso anterior">
+          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" /></svg>
+        </button>
+        <button className={`mando__auto ${auto ? 'activo' : ''}`} onClick={() => { setAuto(!auto); if (!auto && i < 0) ir(0); }} aria-pressed={auto} title="Avanza solo cada 9 segundos">
+          {auto ? 'Pausar' : 'Automático'}
+        </button>
+        <button className="mando__sigue" onClick={() => ir(i + 1)} disabled={i >= total - 1}>
+          {i < 0 ? 'Empezar' : i >= total - 1 ? 'Último paso' : 'Siguiente paso'}
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round" /></svg>
+        </button>
       </div>
     </div>
   );
@@ -147,7 +165,6 @@ export default function VisorGuia() {
 function CajaTorque({ t }: { t: Torque }) {
   return (
     <div className="torque">
-      <span className="torque__icono" aria-hidden="true">⟳</span>
       <div>
         <span className="torque__comp">{t.componente}</span>
         <strong className="torque__valor">{t.valor}</strong>

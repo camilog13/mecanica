@@ -11,16 +11,22 @@ export default function Catalogo() {
   const [q, setQ] = useState('');
   const filtradas = guias.filter((g) => norm(`${g.titulo} ${g.pieza}`).includes(norm(q)));
   return (
-    <div>
-      <h1>Todas las guías</h1>
-      <input className="buscar" type="search" placeholder="Buscar pieza o trabajo, ej: pastillas, batería" value={q} onChange={(e) => setQ(e.target.value)} />
+    <div className="catalogo">
+      <header className="catalogo__cabeza">
+        <h1 className="titulo-pagina">Todas las guías</h1>
+        <p className="catalogo__nota">Versión general de cada trabajo. Para ver los pasos adaptados a un auto, elígelo primero en Vehículos.</p>
+        <label className="buscador">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" strokeWidth="2.2" /><path d="m15.5 15.5 5 5" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" /></svg>
+          <input type="search" placeholder="Pastillas, batería, termostato…" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Buscar guía" />
+        </label>
+      </header>
       {sistemas.filter((s) => filtradas.some((g) => g.sistema === s.id)).map((s) => (
         <section key={s.id} className="sistema">
-          <h2><span aria-hidden="true">{s.icono}</span> {s.nombre}</h2>
-          <div className="rejilla">{filtradas.filter((g) => g.sistema === s.id).map((g) => <TarjetaGuia key={g.id} g={g} />)}</div>
+          <h2 className="sistema__titulo">{s.nombre}</h2>
+          <ul className="filas">{filtradas.filter((g) => g.sistema === s.id).map((g) => <TarjetaGuia key={g.id} g={g} />)}</ul>
         </section>
       ))}
-      {filtradas.length === 0 && <p className="vacio">No hay guías que coincidan con “{q}”.</p>}
+      {filtradas.length === 0 && <p className="vacio">Ninguna guía coincide con “{q}”. Prueba con el nombre de la pieza.</p>}
     </div>
   );
 }

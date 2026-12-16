@@ -86,7 +86,14 @@ app.get('/api/guias/:id', (req, res) => {
 });
 app.use('/api', (_req, res) => res.status(404).json({ error: 'Ruta no encontrada' }));
 
-app.use(express.static(dirDist, { maxAge: '1h', index: false }));
+app.use(express.static(dirDist, {
+  maxAge: '1h',
+  index: false,
+  setHeaders(res, ruta) {
+    if (/[\\/](sw\.js|manifest\.webmanifest)$/.test(ruta)) res.setHeader('Cache-Control', 'no-cache');
+    else if (/[\\/]assets[\\/]/.test(ruta)) res.setHeader('Cache-Control', 'public, max-age=31536000, immutable');
+  },
+}));
 app.get(/.*/, (_req, res) => {
   const indice = path.join(dirDist, 'index.html');
   if (!fs.existsSync(indice)) {

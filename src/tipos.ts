@@ -4,7 +4,10 @@ export interface Motor {
   id: string; nombre: string; fabricante?: string; combustible: 'bencina' | 'diesel' | 'hibrido' | 'electrico';
   cilindros: number; cilindradaCc?: number; distribucion?: string;
   ficha?: Record<string, Record<string, string>>; fuentes?: Fuente[];
+  culata?: Culata;
 }
+export type Etapa = { tipo: 'torque'; nm: string } | { tipo: 'angulo'; grados: string } | { tipo: 'soltar' };
+export interface Culata { etapas: Etapa[]; pernos: string; orden: string; fuente: Fuente }
 export type TipoCaja = 'mecanica' | 'automatica' | 'cvt' | 'doble-embrague' | 'amt' | 'hibrida' | 'reductor';
 export interface Caja { id: string; tipo: TipoCaja; nombre: string; motores?: string[] }
 export interface Vehiculo {
@@ -17,7 +20,7 @@ export interface Torque { componente: string; valor: string; verificar: boolean 
 export interface Paso {
   titulo: string; detalle: string[]; herramientas?: string[];
   torque?: Torque; advertencia?: string; consejo?: string;
-  estadoEscena?: number; variante?: boolean;
+  estadoEscena?: number; variante?: boolean; apriete?: 'culata' | 'pernos';
 }
 export interface Guia {
   id: string; titulo: string; sistema: string; pieza: string; escena: string;

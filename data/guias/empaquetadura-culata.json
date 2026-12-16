@@ -1,0 +1,174 @@
+{
+  "id": "empaquetadura-culata",
+  "titulo": "Cambio de empaquetadura de culata",
+  "sistema": "motor",
+  "pieza": "Empaquetadura de culata",
+  "escena": "culata",
+  "dificultad": 3,
+  "tiempoMin": 600,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "requiere": {
+    "combustible": ["bencina", "diesel", "hibrido"],
+    "motivos": { "electrico": "Los vehículos 100 % eléctricos no tienen motor a combustión ni culata." }
+  },
+  "resumen": "La empaquetadura de culata sella la combustión, el aceite y el refrigerante entre la culata y el block. Es un trabajo largo y el punto crítico es el apriete final: casi todos los motores modernos usan pernos que se aprietan por etapas, primero a un torque y después girando un ángulo exacto en grados. Un perno mal apretado vuelve a soplar la empaquetadura o tuerce la culata.",
+  "cuandoCambiar": [
+    "Pérdida de refrigerante sin fuga visible y humo blanco con olor dulce por el escape.",
+    "Burbujas en el depósito de refrigerante con el motor en marcha.",
+    "Aceite con aspecto de mayonesa en la varilla o en la tapa de llenado.",
+    "Recalentamiento seguido o baja compresión entre dos cilindros vecinos."
+  ],
+  "herramientas": [
+    "Llave de torque en N·m, calibrada",
+    "Goniómetro (medidor de ángulo) para la llave",
+    "Dado del tipo que pida el motor (hexagonal, bihexagonal o Torx)",
+    "Regla de precisión y galgas (lainas)",
+    "Pie de metro para medir los pernos",
+    "Raspador plástico, limpiador y aire comprimido",
+    "Herramientas de calado de la distribución del motor"
+  ],
+  "repuestos": [
+    "Empaquetadura de culata original o de marca reconocida",
+    "Pernos de culata nuevos cuando el fabricante lo indica",
+    "Juego de empaquetaduras de múltiples, tapa de válvulas y retenes",
+    "Kit de distribución si el motor es de correa",
+    "Aceite, filtro y refrigerante nuevos"
+  ],
+  "seguridad": [
+    "Desarma solo con el motor frío: una culata de aluminio caliente se tuerce al soltarla.",
+    "Desconecta la batería y alivia la presión de combustible antes de abrir cañerías.",
+    "Nunca adivines el apriete: si la ficha del motor no trae el procedimiento, consíguelo en el manual de servicio antes de armar."
+  ],
+  "torques": [
+    { "componente": "Pernos de culata", "valor": "Por etapas: torque inicial y luego ángulo en grados. Mira el paso de apriete.", "verificar": true }
+  ],
+  "fuentes": [
+    { "titulo": "Mazda, manual de servicio: reemplazo de empaquetadura de culata SKYACTIV-G", "url": "https://mazda3.neocities.org/esicont/srvc/html/id0110h6800700" },
+    { "titulo": "Toyota Corolla 2009 (2ZR-FE): armado de culata, manual de reparación", "url": "https://manuals.autorepairshq.com/Toyota/2009/Corolla%20L4-1.8L%20%282ZR-FE%29/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Cylinder%20Head%20Assembly/Specifications" },
+    { "titulo": "Nissan Altima 2012 (QR25DE): especificaciones de culata, manual de reparación", "url": "https://manuals.autorepairshq.com/Nissan-Datsun/2012/Altima%20L4-2.5L%20%28QR25DE%29/Repair%20and%20Diagnosis/Specifications/Mechanical%20Specifications/Engine/Cylinder%20Head%20Assembly/" },
+    { "titulo": "ElringKlinger: instrucciones de montaje de juntas de culata", "url": "https://www.elring.de/CELUM/10008/10019/Elring_Poster_ZKD_de.pdf" }
+  ],
+  "pasos": [
+    {
+      "titulo": "Motor frío y preparación",
+      "detalle": [
+        "Trabaja con el motor completamente frío.",
+        "Desconecta la batería, alivia la presión de combustible y drena el refrigerante. Conviene drenar también el aceite: lo vas a cambiar al final."
+      ],
+      "estadoEscena": 0
+    },
+    {
+      "titulo": "Desarma hasta dejar la culata libre",
+      "detalle": [
+        "Saca admisión, escape, tapa de válvulas y la distribución. Antes de soltar la correa o cadena, pon el motor en el punto muerto superior del cilindro 1 y calza las herramientas de calado.",
+        "Desconecta mangueras, sensores y el arnés de la culata. Marca todo lo que pueda confundirse."
+      ],
+      "consejo": "Usa la guía de correa o cadena de distribución de este motor para el calado: el procedimiento es el mismo.",
+      "estadoEscena": 1
+    },
+    {
+      "titulo": "Suelta los pernos de afuera hacia el centro",
+      "detalle": [
+        "Suelta los pernos en el orden inverso al de apriete: desde los extremos hacia el centro.",
+        "Hazlo en dos o tres pasadas, soltando cada perno un poco por vez. Así la culata se relaja pareja y no se tuerce."
+      ],
+      "estadoEscena": 2
+    },
+    {
+      "titulo": "Levanta la culata",
+      "detalle": [
+        "Levántala derecho hacia arriba, con ayuda: pesa más de lo que parece.",
+        "Si está pegada, haz palanca solo en los puntos que el manual indica. Nunca metas un destornillador entre la culata y el block."
+      ],
+      "advertencia": "Apoya la culata sobre madera o cartón, nunca sobre las válvulas abiertas.",
+      "estadoEscena": 3
+    },
+    {
+      "titulo": "Limpia las caras y los hilos",
+      "detalle": [
+        "Saca los restos de empaquetadura con raspador plástico y limpiador. No uses discos abrasivos: dejan marcas y el polvo entra al motor.",
+        "Sopla con aire cada agujero de perno del block. Si queda aceite o agua al fondo, el perno toca líquido antes de apretar, el torque marca mal y el block se puede fisurar."
+      ],
+      "estadoEscena": 4
+    },
+    {
+      "titulo": "Revisa la planitud de culata y block",
+      "detalle": [
+        "Pon la regla de canto sobre la cara de la culata, en largo, en ancho y en cruz, y mete galgas debajo.",
+        "Si la luz supera el máximo del manual, la culata va a rectificar. Revisa también la cara del block."
+      ],
+      "estadoEscena": 5
+    },
+    {
+      "titulo": "Revisa los pernos de culata",
+      "apriete": "pernos",
+      "detalle": [
+        "La mayoría de los pernos con apriete angular se estiran a propósito al apretarlos. Por eso muchos fabricantes exigen pernos nuevos y otros permiten reutilizarlos solo si pasan una medida.",
+        "Revisa también que los hilos estén limpios y sin daño."
+      ],
+      "estadoEscena": 6
+    },
+    {
+      "titulo": "Pon la empaquetadura nueva",
+      "detalle": [
+        "Instálala en seco salvo que el fabricante diga otra cosa, con la marca de arriba (UP, TOP o el número de parte) hacia la culata.",
+        "Verifica que calce en los centradores y que todos los pasos de aceite y agua coincidan. Baja la culata derecha, sin arrastrarla sobre la empaquetadura."
+      ],
+      "estadoEscena": 7
+    },
+    {
+      "titulo": "Apriete por etapas: torque",
+      "apriete": "culata",
+      "detalle": [
+        "Pon los pernos a mano y aprieta en el orden del fabricante, que casi siempre parte del centro y avanza en espiral hacia los extremos.",
+        "Haz cada etapa completa, en todos los pernos y en orden, antes de pasar a la siguiente."
+      ],
+      "estadoEscena": 8
+    },
+    {
+      "titulo": "Apriete por etapas: ángulo",
+      "apriete": "culata",
+      "detalle": [
+        "Marca con pintura el frente de cada cabeza de perno. Monta el goniómetro en la llave y apóyalo en un punto fijo.",
+        "Gira cada perno los grados indicados en un solo movimiento continuo, sin detenerte a mitad de camino, y en el mismo orden.",
+        "Al final, todas las marcas de pintura deben quedar mirando hacia el mismo lado."
+      ],
+      "advertencia": "El ángulo no se mide con la llave de torque ni a ojo. Si te pasas o te quedas corto, no repases: suelta ese perno y repite el procedimiento.",
+      "estadoEscena": 9
+    },
+    {
+      "titulo": "Arma, llena y prueba",
+      "detalle": [
+        "Arma la distribución con el motor calado y gira el cigüeñal a mano dos vueltas completas para confirmar que no hay topes.",
+        "Arma el resto, pon aceite y filtro nuevos y llena y purga el refrigerante.",
+        "Arranca, deja que llegue a temperatura y revisa fugas, nivel de refrigerante y que no haya burbujas en el depósito."
+      ],
+      "estadoEscena": 10
+    }
+  ],
+  "variantes": [
+    {
+      "si": { "combustible": "diesel" },
+      "nota": "Motor diésel: la empaquetadura viene en varios espesores. Mide cuánto sobresalen los pistones sobre el block con reloj comparador y elige el espesor (muescas o agujeros en el borde) según la tabla del fabricante.",
+      "pasos": {
+        "agregar": [
+          {
+            "despuesDe": 5,
+            "paso": {
+              "titulo": "Mide la altura de los pistones",
+              "detalle": [
+                "Con reloj comparador, mide cuánto sobresale cada pistón sobre el block en su punto muerto superior.",
+                "Usa el valor más alto para elegir el espesor de la empaquetadura, según la tabla del fabricante. Las muescas o agujeros del borde indican el espesor."
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "si": { "distribucion": "cadena" },
+      "nota": "Motor con cadena de distribución: amarra la cadena para que no caiga al cárter y revisa guías y tensor mientras está abierto."
+    }
+  ]
+}

@@ -373,3 +373,17 @@ button, select, input { font: inherit; color: inherit; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
 }
+
+/* Apriete de culata por etapas */
+.apriete { margin: 0.9rem 0; padding: 1rem; background: var(--tinta); color: var(--lamina); border-radius: 10px; display: grid; gap: 0.6rem; }
+.apriete__titulo { margin: 0; font-size: 0.85rem; color: #b9c6cf; }
+.apriete__etapas { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 0.5rem; }
+.apriete__etapa { display: grid; gap: 0.15rem; align-content: start; padding: 0.6rem 0.7rem; border: 1px solid #34505f; border-radius: 8px; position: relative; }
+.apriete__etapa strong { font-stretch: 118%; font-weight: 850; font-size: 1.35rem; color: var(--amarillo); line-height: 1.1; }
+.apriete__etapa span:not(.apriete__n) { font-size: 0.75rem; color: #b9c6cf; }
+.apriete__etapa--soltar strong { color: #ff9b85; }
+.apriete__n { font-size: 0.72rem; font-weight: 700; color: #8fa3af; }
+.apriete__arco { position: absolute; top: 0.5rem; right: 0.5rem; width: 28px; height: 28px; color: var(--amarillo); }
+.apriete__texto { margin: 0; font-size: 0.88rem; line-height: 1.45; }
+.apriete__fuente { margin: 0; font-size: 0.75rem; color: #b9c6cf; }
+.apriete__fuente a { color: inherit; }

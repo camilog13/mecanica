@@ -4,6 +4,7 @@ import { Link, useParams, useSearchParams } from 'react-router';
 import SelloEstado from '../componentes/SelloEstado';
 import { COMBUSTIBLE, DIFICULTAD, TIPO_CAJA, conMotor, nombreVehiculo, tiempo, useApi } from '../api';
 import FichaMotor from '../componentes/FichaMotor';
+import AprieteCulata from '../componentes/AprieteCulata';
 import { ESCENAS } from '../escenas';
 import { cajasDe, type Guia, type Torque, type Vehiculo } from '../tipos';
 
@@ -147,6 +148,7 @@ export default function VisorGuia() {
                   <ol className="detalle">{paso.detalle.map((d, n) => <li key={n}>{d}</li>)}</ol>
                   {paso.herramientas && <p className="panel__herr"><b>Necesitas</b> {paso.herramientas.join(', ')}</p>}
                   {paso.torque && <CajaTorque t={paso.torque} />}
+                  {paso.apriete && <AprieteCulata motor={g.motor ?? null} solo={paso.apriete} />}
                   {paso.advertencia && <p className="nota nota--alerta"><b>Cuidado</b> {paso.advertencia}</p>}
                   {paso.consejo && <p className="nota nota--consejo"><b>Consejo</b> {paso.consejo}</p>}
                   <label className="hecho-check">

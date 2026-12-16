@@ -236,7 +236,29 @@
     "combustible": "bencina",
     "cilindros": 4,
     "cilindradaCc": 1798,
-    "distribucion": "cadena"
+    "distribucion": "cadena",
+    "culata": {
+      "etapas": [
+        {
+          "tipo": "torque",
+          "nm": "49"
+        },
+        {
+          "tipo": "angulo",
+          "grados": "90"
+        },
+        {
+          "tipo": "angulo",
+          "grados": "45"
+        }
+      ],
+      "pernos": "Pernos de deformación plástica: revisa largo y diámetro según el manual antes de reutilizarlos; ante la duda, nuevos.",
+      "orden": "10 pernos con dado bihexagonal de 10 mm, en el orden de la figura del manual (del centro hacia afuera), en varias pasadas. Marca con pintura el frente de cada cabeza antes de los ángulos: al terminar la marca queda a 135°.",
+      "fuente": {
+        "titulo": "Toyota Corolla 2009 1.8L (2ZR-FE), especificaciones de armado de culata (manual de reparación)",
+        "url": "https://manuals.autorepairshq.com/Toyota/2009/Corolla%20L4-1.8L%20%282ZR-FE%29/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Cylinder%20Head%20Assembly/Specifications"
+      }
+    }
   },
   {
     "id": "toyota-2zr-fxe",
@@ -469,7 +491,36 @@
     "combustible": "bencina",
     "cilindros": 4,
     "cilindradaCc": 2488,
-    "distribucion": "cadena"
+    "distribucion": "cadena",
+    "culata": {
+      "etapas": [
+        {
+          "tipo": "torque",
+          "nm": "55"
+        },
+        {
+          "tipo": "soltar"
+        },
+        {
+          "tipo": "torque",
+          "nm": "39,2"
+        },
+        {
+          "tipo": "angulo",
+          "grados": "75"
+        },
+        {
+          "tipo": "angulo",
+          "grados": "75"
+        }
+      ],
+      "pernos": "Mide el diámetro exterior del perno (d1 y d2). Si la diferencia es 0,23 mm o más, el perno está estirado y se cambia.",
+      "orden": "En el orden de la figura del manual. La etapa de soltar se hace en orden inverso al de apriete, hasta 0 N·m. Mide los ángulos con goniómetro, nunca a ojo.",
+      "fuente": {
+        "titulo": "Nissan Altima 2012 2.5L (QR25DE), especificaciones de culata (manual de reparación)",
+        "url": "https://manuals.autorepairshq.com/Nissan-Datsun/2012/Altima%20L4-2.5L%20%28QR25DE%29/Repair%20and%20Diagnosis/Specifications/Mechanical%20Specifications/Engine/Cylinder%20Head%20Assembly/"
+      }
+    }
   },
   {
     "id": "nissan-mr20dd",
@@ -503,7 +554,29 @@
     "combustible": "bencina",
     "cilindros": 4,
     "cilindradaCc": 1998,
-    "distribucion": "cadena"
+    "distribucion": "cadena",
+    "culata": {
+      "etapas": [
+        {
+          "tipo": "torque",
+          "nm": "35 ± 2"
+        },
+        {
+          "tipo": "angulo",
+          "grados": "90"
+        },
+        {
+          "tipo": "angulo",
+          "grados": "90"
+        }
+      ],
+      "pernos": "Pernos y golillas nuevos: Mitsubishi indica que no se reutilizan.",
+      "orden": "Primero al torque en varias pasadas siguiendo el orden de armado; luego cada ángulo completo en ese mismo orden.",
+      "fuente": {
+        "titulo": "Mitsubishi Lancer Sportback 2011 2.0L (4B11), especificaciones de culata (manual de reparación)",
+        "url": "https://manuals.autorepairshq.com/Mitsubishi/2011/Lancer%20Sportback%20L4-2.0L%20%284B11%29/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Cylinder%20Head%20Assembly/Specifications"
+      }
+    }
   },
   {
     "id": "mitsubishi-4b12",
@@ -512,7 +585,29 @@
     "combustible": "bencina",
     "cilindros": 4,
     "cilindradaCc": 2360,
-    "distribucion": "cadena"
+    "distribucion": "cadena",
+    "culata": {
+      "etapas": [
+        {
+          "tipo": "torque",
+          "nm": "35 ± 2"
+        },
+        {
+          "tipo": "angulo",
+          "grados": "90"
+        },
+        {
+          "tipo": "angulo",
+          "grados": "90"
+        }
+      ],
+      "pernos": "Pernos y golillas nuevos: Mitsubishi indica que no se reutilizan.",
+      "orden": "Primero al torque en varias pasadas siguiendo el orden de armado; luego cada ángulo completo en ese mismo orden.",
+      "fuente": {
+        "titulo": "Mitsubishi Lancer Sportback 2012 2.4L (4B12), especificaciones de culata (manual de reparación)",
+        "url": "https://manuals.autorepairshq.com/Mitsubishi/2012/Lancer%20Sportback%20L4-2.4L%20%284B12%29/Repair%20and%20Diagnosis/Engine%2C%20Cooling%20and%20Exhaust/Engine/Cylinder%20Head%20Assembly/Specifications"
+      }
+    }
   },
   {
     "id": "mitsubishi-3a92",
@@ -530,7 +625,33 @@
     "combustible": "bencina",
     "cilindros": 4,
     "cilindradaCc": 1496,
-    "distribucion": "cadena"
+    "distribucion": "cadena",
+    "culata": {
+      "etapas": [
+        {
+          "tipo": "torque",
+          "nm": "13 a 17"
+        },
+        {
+          "tipo": "torque",
+          "nm": "28 a 32"
+        },
+        {
+          "tipo": "angulo",
+          "grados": "85 a 95"
+        },
+        {
+          "tipo": "angulo",
+          "grados": "85 a 95"
+        }
+      ],
+      "pernos": "Mide el largo de cada perno: nominal 145,2 a 145,8 mm, máximo 146,5 mm. Si alguno pasa el máximo, cámbialo. Si los reutilizas, aceita el asiento del perno y el de la culata.",
+      "orden": "En el orden de la figura del manual, en 4 pasadas. Se sueltan en 2 o 3 pasadas siguiendo la figura.",
+      "fuente": {
+        "titulo": "Mazda, manual de servicio: reemplazo de empaquetadura de culata SKYACTIV-G 1.5, 2.0 y 2.5",
+        "url": "https://mazda3.neocities.org/esicont/srvc/html/id0110h6800700"
+      }
+    }
   },
   {
     "id": "mazda-skyg-20",
@@ -539,7 +660,33 @@
     "combustible": "bencina",
     "cilindros": 4,
     "cilindradaCc": 1998,
-    "distribucion": "cadena"
+    "distribucion": "cadena",
+    "culata": {
+      "etapas": [
+        {
+          "tipo": "torque",
+          "nm": "13 a 17"
+        },
+        {
+          "tipo": "torque",
+          "nm": "43 a 47"
+        },
+        {
+          "tipo": "angulo",
+          "grados": "85 a 95"
+        },
+        {
+          "tipo": "angulo",
+          "grados": "85 a 95"
+        }
+      ],
+      "pernos": "Mide el largo de cada perno: nominal 145,2 a 145,8 mm, máximo 146,5 mm. Si alguno pasa el máximo, cámbialo. Si los reutilizas, aceita el asiento del perno y el de la culata.",
+      "orden": "En el orden de la figura del manual, en 4 pasadas. Se sueltan en 2 o 3 pasadas siguiendo la figura.",
+      "fuente": {
+        "titulo": "Mazda, manual de servicio: reemplazo de empaquetadura de culata SKYACTIV-G 1.5, 2.0 y 2.5",
+        "url": "https://mazda3.neocities.org/esicont/srvc/html/id0110h6800700"
+      }
+    }
   },
   {
     "id": "mazda-skyg-25",
@@ -548,7 +695,33 @@
     "combustible": "bencina",
     "cilindros": 4,
     "cilindradaCc": 2488,
-    "distribucion": "cadena"
+    "distribucion": "cadena",
+    "culata": {
+      "etapas": [
+        {
+          "tipo": "torque",
+          "nm": "13 a 17"
+        },
+        {
+          "tipo": "torque",
+          "nm": "43 a 47"
+        },
+        {
+          "tipo": "angulo",
+          "grados": "85 a 95"
+        },
+        {
+          "tipo": "angulo",
+          "grados": "85 a 95"
+        }
+      ],
+      "pernos": "Mide el largo de cada perno: nominal 145,2 a 145,8 mm, máximo 146,5 mm. Si alguno pasa el máximo, cámbialo. Si los reutilizas, aceita el asiento del perno y el de la culata.",
+      "orden": "En el orden de la figura del manual, en 4 pasadas. Se sueltan en 2 o 3 pasadas siguiendo la figura.",
+      "fuente": {
+        "titulo": "Mazda, manual de servicio: reemplazo de empaquetadura de culata SKYACTIV-G 1.5, 2.0 y 2.5",
+        "url": "https://mazda3.neocities.org/esicont/srvc/html/id0110h6800700"
+      }
+    }
   },
   {
     "id": "mazda-skyd-22",

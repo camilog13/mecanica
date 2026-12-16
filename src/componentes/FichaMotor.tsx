@@ -1,5 +1,6 @@
 import { COMBUSTIBLE } from '../api';
 import type { Motor } from '../tipos';
+import AprieteCulata from './AprieteCulata';
 
 const ETIQUETAS: Record<string, string> = {
   aceite: 'Aceite', refrigerante: 'Refrigerante', bujias: 'Bujías', frenos: 'Frenos',
@@ -31,6 +32,7 @@ export default function FichaMotor({ motor, compacta = false }: { motor: Motor; 
       ) : (
         <p className="ficha-motor__vacia">Ficha técnica de capacidades en preparación para este motor: por ahora confirma capacidades y especificaciones en el manual.</p>
       )}
+      {motor.culata && <AprieteCulata motor={motor} />}
       {motor.fuentes && motor.fuentes.length > 0 && (
         <p className="ficha-motor__fuentes">
           Fuente: {motor.fuentes.map((f, i) => <span key={i}>{f.url ? <a href={f.url} target="_blank" rel="noopener noreferrer">{f.titulo}</a> : f.titulo}</span>)}. Confirma con el manual del año exacto.

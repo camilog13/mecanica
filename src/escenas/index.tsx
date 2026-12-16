@@ -31,6 +31,7 @@ import EscenaDistribucion from './Distribucion';
 import EscenaRadiador from './Radiador';
 import EscenaElectrico from './Electrico';
 import EscenaTapaValvulas from './TapaValvulas';
+import EscenaCulata from './Culata';
 import EscenaSensorOxigeno from './SensorOxigeno';
 import EscenaEmbrague from './Embrague';
 import EscenaLimpiaparabrisas from './Limpiaparabrisas';
@@ -70,6 +71,7 @@ export const ESCENAS: Record<string, ComponentType<PropsEscena>> = {
   radiador: EscenaRadiador,
   electrico: EscenaElectrico,
   'tapa-valvulas': EscenaTapaValvulas,
+  culata: EscenaCulata,
   'sensor-oxigeno': EscenaSensorOxigeno,
   embrague: EscenaEmbrague,
   limpiaparabrisas: EscenaLimpiaparabrisas,

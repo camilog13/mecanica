@@ -47,7 +47,8 @@
         "Si la radio pide código, búscalo antes en el manual o la tarjeta del auto.",
         "Abre el capó y ubica la batería."
       ],
-      "consejo": "Si quieres conservar la memoria de la radio y la configuración, puedes usar un mantenedor de memoria en la toma de 12 V."
+      "consejo": "Si quieres conservar la memoria de la radio y la configuración, puedes usar un mantenedor de memoria en la toma de 12 V.",
+      "estadoEscena": 0
     },
     {
       "titulo": "Identifica los bornes",
@@ -55,7 +56,8 @@
         "El borne positivo está marcado con + y suele tener capuchón rojo.",
         "El negativo está marcado con - y su cable va a la carrocería o al motor.",
         "Fíjate en la posición de cada uno: la batería nueva debe quedar igual."
-      ]
+      ],
+      "estadoEscena": 1
     },
     {
       "titulo": "Desconecta primero el borne negativo",
@@ -67,7 +69,8 @@
       "herramientas": [
         "Llave de 10 mm"
       ],
-      "advertencia": "Siempre el negativo primero. Si empiezas por el positivo y la llave toca metal, provocas un cortocircuito."
+      "advertencia": "Siempre el negativo primero. Si empiezas por el positivo y la llave toca metal, provocas un cortocircuito.",
+      "estadoEscena": 2
     },
     {
       "titulo": "Desconecta el borne positivo",
@@ -77,14 +80,16 @@
       ],
       "herramientas": [
         "Llave de 10 mm"
-      ]
+      ],
+      "estadoEscena": 3
     },
     {
       "titulo": "Saca la sujeción de la batería",
       "detalle": [
         "La batería va sujeta con una barra o con una pestaña en la base.",
         "Suelta los pernos y guarda la sujeción aparte."
-      ]
+      ],
+      "estadoEscena": 4
     },
     {
       "titulo": "Saca la batería vieja",
@@ -92,7 +97,8 @@
         "Levántala derecho hacia arriba con ambas manos o por su manilla. Pesa entre 10 y 20 kg.",
         "Mantenla siempre vertical para que no se derrame ácido."
       ],
-      "advertencia": "Dobla las rodillas al levantarla, no la espalda."
+      "advertencia": "Dobla las rodillas al levantarla, no la espalda.",
+      "estadoEscena": 5
     },
     {
       "titulo": "Limpia la bandeja y las abrazaderas",
@@ -103,21 +109,24 @@
       ],
       "herramientas": [
         "Escobilla de bornes"
-      ]
+      ],
+      "estadoEscena": 6
     },
     {
       "titulo": "Instala la batería nueva",
       "detalle": [
         "Bájala con cuidado en la bandeja, con el positivo hacia el mismo lado que la original.",
         "Comprueba que asiente plana y no quede montada sobre ningún borde."
-      ]
+      ],
+      "estadoEscena": 7
     },
     {
       "titulo": "Pon la sujeción",
       "detalle": [
         "Monta la barra o pestaña y aprieta hasta que la batería no se mueva.",
         "No aprietes de más: puedes quebrar la carcasa."
-      ]
+      ],
+      "estadoEscena": 8
     },
     {
       "titulo": "Conecta primero el borne positivo",
@@ -129,7 +138,8 @@
         "componente": "Abrazaderas de bornes",
         "valor": "5 a 8 N·m (firme, sin forzar)",
         "verificar": true
-      }
+      },
+      "estadoEscena": 9
     },
     {
       "titulo": "Conecta el borne negativo al final",
@@ -138,7 +148,18 @@
         "Es normal una chispa pequeña al tocar: es la electrónica despertando.",
         "Intenta girar cada abrazadera con la mano: no deben moverse."
       ],
-      "advertencia": "Conectar el negativo al último evita cortocircuitos mientras trabajas en el positivo."
+      "advertencia": "Conectar el negativo al último evita cortocircuitos mientras trabajas en el positivo.",
+      "estadoEscena": 10
+    },
+    {
+      "titulo": "Reaprendizajes después de conectar",
+      "detalle": [
+        "Si el auto tiene start-stop o gestión electrónica de batería, la batería nueva debe ser del mismo tipo (AGM, EFB o convencional) y de igual o mayor capacidad. Nunca de menos.",
+        "Algunos autos aprenden la batería solos; otros exigen registrarla con escáner, indicando capacidad, marca y tecnología. Si no se registra, el start-stop puede fallar y la carga queda mal regulada.",
+        "Tras desconectar, muchos motores pierden el aprendizaje del ralentí y del acelerador: déjalo en ralentí unos minutos sin tocar nada y sigue el procedimiento del manual si el ralentí queda irregular.",
+        "Ten a mano el código de la radio si el equipo lo pide."
+      ],
+      "estadoEscena": 11
     },
     {
       "titulo": "Prueba el sistema",
@@ -150,7 +171,8 @@
       ],
       "herramientas": [
         "Multímetro"
-      ]
+      ],
+      "estadoEscena": 11
     }
   ],
   "notasVehiculo": {
@@ -171,6 +193,47 @@
         ]
       },
       "nota": "Esta guía es para la batería de 12 V (auxiliar). En muchos híbridos y eléctricos va en el maletero, bajo un asiento o bajo una tapa en el frente. La batería de alto voltaje nunca se toca en este trabajo."
+    },
+    {
+      "si": {
+        "vehiculo": {
+          "marca": [
+            "BMW",
+            "MINI",
+            "Volkswagen",
+            "Audi",
+            "Skoda",
+            "SEAT",
+            "Land Rover",
+            "Jaguar",
+            "Jeep",
+            "Mazda"
+          ]
+        }
+      },
+      "nota": "Esta marca registra la batería nueva con escáner de diagnóstico (según VARTA). Ten el escáner listo antes de empezar: algunos modelos de BMW y del grupo VW piden además un código específico de la batería."
+    },
+    {
+      "si": {
+        "vehiculo": {
+          "marca": [
+            "Ford",
+            "Hyundai",
+            "Kia",
+            "Lexus",
+            "Nissan",
+            "Opel",
+            "Porsche"
+          ]
+        }
+      },
+      "nota": "En esta marca depende del modelo: algunos aprenden la batería solos y otros piden registrarla con escáner (en algunos Ford hay un reseteo manual con botones del tablero). Confírmalo en el manual del modelo."
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "VARTA: codificación del sistema de gestión de batería al reemplazarla",
+      "url": "https://www.varta-automotive.com/en/knowledge/articles/article-details/the-right-code-of-the-bem-for-battery-replacement"
     }
   ]
 }

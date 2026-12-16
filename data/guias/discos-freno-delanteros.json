@@ -74,14 +74,16 @@
         "Llave de ruedas",
         "Gata",
         "Caballete"
-      ]
+      ],
+      "estadoEscena": 0
     },
     {
       "titulo": "Saca la rueda",
       "detalle": [
         "Termina de sacar los pernos a mano y retira la rueda.",
         "Gira el volante hacia el lado contrario para tener más espacio."
-      ]
+      ],
+      "estadoEscena": 1
     },
     {
       "titulo": "Saca el cáliper y cuélgalo",
@@ -90,14 +92,16 @@
         "Saca el cáliper completo y cuélgalo con alambre de la suspensión.",
         "La manguera debe quedar sin tensión ni torceduras."
       ],
-      "advertencia": "No abras la manguera de freno: si entra aire tendrás que purgar el sistema."
+      "advertencia": "No abras la manguera de freno: si entra aire tendrás que purgar el sistema.",
+      "estadoEscena": 2
     },
     {
       "titulo": "Saca las pastillas",
       "detalle": [
         "Retira las pastillas y los clips del soporte.",
         "Fíjate cómo iban puestos los clips. Una foto con el celular ayuda."
-      ]
+      ],
+      "estadoEscena": 3
     },
     {
       "titulo": "Saca el soporte del cáliper",
@@ -109,7 +113,8 @@
       "herramientas": [
         "Dado del soporte",
         "Barra de fuerza"
-      ]
+      ],
+      "estadoEscena": 4
     },
     {
       "titulo": "Retira el disco viejo",
@@ -121,7 +126,8 @@
         "Destornillador de impacto",
         "Mazo de goma"
       ],
-      "consejo": "Un poco de desoxidante alrededor de los espárragos ayuda a soltarlo."
+      "consejo": "Un poco de desoxidante alrededor de los espárragos ayuda a soltarlo.",
+      "estadoEscena": 5
     },
     {
       "titulo": "Limpia la cara del cubo",
@@ -130,7 +136,8 @@
         "Cualquier suciedad entre el cubo y el disco hace que el disco quede torcido y vibre al frenar.",
         "Aplica una capa muy fina de grasa en la cara del cubo para evitar que se pegue."
       ],
-      "advertencia": "Este paso es el que más se salta y es la causa número uno de vibraciones después del cambio."
+      "advertencia": "Este paso es el que más se salta y es la causa número uno de vibraciones después del cambio.",
+      "estadoEscena": 6
     },
     {
       "titulo": "Limpia y monta el disco nuevo",
@@ -143,7 +150,22 @@
         "componente": "Tornillo retén del disco",
         "valor": "5 a 10 N·m (solo posiciona el disco)",
         "verificar": true
-      }
+      },
+      "estadoEscena": 7
+    },
+    {
+      "titulo": "Mide el alabeo del disco con comparador",
+      "detalle": [
+        "Aprieta el disco contra el cubo con todos los pernos o tuercas de rueda (con golillas o separadores si hace falta) para que quede firme como en marcha.",
+        "Monta un reloj comparador en la mangueta o el amortiguador, con la punta a 10 o 15 mm del borde exterior del disco, y ponlo en cero.",
+        "Gira el disco varias vueltas en el sentido de marcha y anota la variación máxima.",
+        "Manda el valor del fabricante. Como referencia, HELLA indica un máximo de 0,07 mm. Si te pasas, revisa la limpieza del cubo y el rodamiento antes de culpar al disco."
+      ],
+      "herramientas": [
+        "Reloj comparador con base magnética"
+      ],
+      "advertencia": "Un alabeo fuera de medida se siente como vibración en el pedal a los pocos miles de kilómetros, aunque el disco sea nuevo.",
+      "estadoEscena": 7
     },
     {
       "titulo": "Monta el soporte del cáliper",
@@ -160,7 +182,8 @@
         "valor": "70 a 120 N·m",
         "verificar": true
       },
-      "advertencia": "Este torque es crítico para la seguridad. Busca el valor exacto de tu modelo en el manual de servicio."
+      "advertencia": "Este torque es crítico para la seguridad. Busca el valor exacto de tu modelo en el manual de servicio.",
+      "estadoEscena": 8
     },
     {
       "titulo": "Pastillas nuevas y cáliper",
@@ -173,7 +196,8 @@
         "componente": "Tornillos guía del cáliper",
         "valor": "22 a 35 N·m",
         "verificar": true
-      }
+      },
+      "estadoEscena": 9
     },
     {
       "titulo": "Monta la rueda, baja y da torque",
@@ -186,7 +210,8 @@
         "componente": "Pernos o tuercas de rueda",
         "valor": "90 a 120 N·m",
         "verificar": true
-      }
+      },
+      "estadoEscena": 10
     },
     {
       "titulo": "Bombea el pedal y asienta los frenos",
@@ -194,15 +219,24 @@
         "Antes de mover el auto, bombea el pedal hasta que quede firme.",
         "Revisa el nivel del líquido de frenos.",
         "Haz una prueba a baja velocidad en un lugar seguro.",
-        "Durante los primeros 200 a 300 km evita frenadas fuertes o largas para asentar discos y pastillas."
+        "Asentamiento: durante unos 300 km frena de forma breve y progresiva, sin frenadas bruscas ni largas que sobrecalienten pastillas y disco. Fíjate si aparecen vibraciones o ruidos."
       ],
-      "advertencia": "Si el pedal se siente esponjoso o se va al fondo, no manejes y revisa el sistema."
+      "advertencia": "Si el pedal se siente esponjoso o se va al fondo, no manejes y revisa el sistema.",
+      "estadoEscena": 11
     }
   ],
   "fuentes": [
     {
       "titulo": "HELLA Tech World: notas de instalación de discos de freno",
       "url": "https://www.hella.com/techworld/ae/ti/installation-notes-for-brake-discs/"
+    },
+    {
+      "titulo": "HELLA Tech World: control del alabeo lateral del disco de freno",
+      "url": "https://www.hella.com/techworld/en/ti/checking-the-lateral-runout-of-the-brake-disc/"
+    },
+    {
+      "titulo": "Brembo: indicaciones y asentamiento de discos y pastillas",
+      "url": "https://www.bremboparts.com/africa/en/support/car/maintenance/indications-and-bedding-in-90374"
     }
   ],
   "notasVehiculo": {

@@ -60,6 +60,14 @@
     {
       "titulo": "Autodoc: cómo cambiar una bandeja",
       "url": "https://club.autodoc.co.uk/pdf-manuals/club/new/universal/control-arm/pdf/EN-how-to-change-control-arm-on-a-car-replacement-tutorial.pdf"
+    },
+    {
+      "titulo": "Hunter Engineering: reseteo del sensor de ángulo de dirección tras la alineación",
+      "url": "https://www.hunter.com/media-center/industry-insight/steering-angle-sensor-reset/"
+    },
+    {
+      "titulo": "Delphi: calibración del sensor de ángulo de dirección",
+      "url": "https://www.delphiautoparts.com/en-gb/mom/how-to/article/ready.-reset.-go.-steering-angle-sensor-calibration"
     }
   ],
   "pasos": [
@@ -117,7 +125,8 @@
     {
       "titulo": "Alinea",
       "detalle": [
-        "Lleva el auto a alinear."
+        "Lleva el auto a alinear.",
+        "Si el auto tiene control de estabilidad (ESP), el sensor de ángulo de dirección puede necesitar recalibrarse con escáner después de alinear. Sin eso, el ESP y la asistencia de carril pueden actuar mal. Pide al alineador que lo haga y confirma que el volante quede derecho."
       ],
       "estadoEscena": 23
     }

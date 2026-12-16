@@ -39,6 +39,10 @@
     {
       "titulo": "O'Reilly Auto Parts: cómo rotar neumáticos",
       "url": "https://www.oreillyauto.com/how-to-hub/wheel-and-tire/diy-tire-rotation"
+    },
+    {
+      "titulo": "Tire Review: cómo diagnosticar y reaprender sistemas TPMS",
+      "url": "https://www.tirereview.com/proper-way-diagnose-reset-tpms-systems/"
     }
   ],
   "pasos": [
@@ -90,8 +94,19 @@
       "titulo": "Baja, da torque y ajusta presiones",
       "detalle": [
         "Torque final con el vehículo en el suelo.",
-        "Ajusta la presión: puede ser distinta adelante y atrás según la etiqueta de la puerta.",
-        "Si el vehículo tiene sensores de presión, puede pedir reaprender posiciones."
+        "Ajusta la presión: puede ser distinta adelante y atrás según la etiqueta de la puerta."
+      ],
+      "estadoEscena": 6
+    },
+    {
+      "titulo": "Sensores de presión (TPMS): reaprende posiciones",
+      "detalle": [
+        "Con sensores en las válvulas (TPMS directo), el auto debe saber en qué rueda quedó cada sensor. Según el modelo, se aprende solo manejando unos minutos, en estático con una herramienta TPMS que activa cada sensor, o cargando los códigos por el conector OBD.",
+        "Si el sistema es indirecto (sin sensores, usa el ABS), basta con inflar a la presión correcta y hacer la inicialización del manual, normalmente desde un botón o menú del tablero.",
+        "Antes de rotar, revisa con la herramienta que todos los sensores respondan: un sensor muerto no se arregla con el reaprendizaje."
+      ],
+      "herramientas": [
+        "Herramienta de activación TPMS (si el auto usa sensores)"
       ],
       "estadoEscena": 6
     }

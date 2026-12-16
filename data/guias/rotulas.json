@@ -64,6 +64,14 @@
     {
       "titulo": "Delphi: consejos para cambiar piezas de suspensión y dirección",
       "url": "https://www.delphiautoparts.com/apac/mom/how-to/article/steering-and-suspension-replacement-tips"
+    },
+    {
+      "titulo": "Hunter Engineering: reseteo del sensor de ángulo de dirección tras la alineación",
+      "url": "https://www.hunter.com/media-center/industry-insight/steering-angle-sensor-reset/"
+    },
+    {
+      "titulo": "Delphi: calibración del sensor de ángulo de dirección",
+      "url": "https://www.delphiautoparts.com/en-gb/mom/how-to/article/ready.-reset.-go.-steering-angle-sensor-calibration"
     }
   ],
   "pasos": [
@@ -113,7 +121,8 @@
     {
       "titulo": "Rueda, torque y alineación",
       "detalle": [
-        "Monta la rueda y aprieta al torque. Lleva el auto a alinear."
+        "Monta la rueda y aprieta al torque. Lleva el auto a alinear.",
+        "Si el auto tiene control de estabilidad (ESP), el sensor de ángulo de dirección puede necesitar recalibrarse con escáner después de alinear. Sin eso, el ESP y la asistencia de carril pueden actuar mal. Pide al alineador que lo haga y confirma que el volante quede derecho."
       ],
       "estadoEscena": 23
     }

@@ -1,0 +1,108 @@
+{
+  "id": "electroventilador",
+  "titulo": "Cambio de electroventilador",
+  "sistema": "refrigeracion",
+  "pieza": "Electroventilador",
+  "escena": "radiador",
+  "dificultad": 2,
+  "tiempoMin": 75,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "resumen": "El electroventilador tira aire a través del radiador cuando el auto está detenido o en tráfico. Si no enciende, el motor se calienta en los tacos aunque en carretera vaya bien. Antes de cambiarlo, descarta el fusible, el relé y el sensor de temperatura.",
+  "cuandoCambiar": [
+    "Motor que se calienta detenido o en tráfico, pero no en carretera.",
+    "Ventilador que no gira con el motor caliente o con el aire acondicionado encendido.",
+    "Ruido o vibración del ventilador.",
+    "Aspas rotas."
+  ],
+  "herramientas": [
+    "Multímetro o lámpara de prueba",
+    "Dados y llaves",
+    "Escáner para activar el ventilador (opcional)"
+  ],
+  "repuestos": [
+    "Electroventilador con su carcasa (o solo el motor, si viene aparte)",
+    "Fusible o relé si están dañados"
+  ],
+  "seguridad": [
+    "El ventilador puede encender solo aunque el motor esté apagado: desconecta la batería o su conector antes de meter las manos.",
+    "Espera a que el motor esté frío."
+  ],
+  "torques": [
+    {
+      "componente": "Pernos de la carcasa del ventilador",
+      "valor": "según manual (bajo)",
+      "verificar": true
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "YourMechanic: cómo cambiar el motor del ventilador del radiador",
+      "url": "https://www.yourmechanic.com/article/-how-to-replace-a-radiator-fan-motor-on-most-cars-by-ty-thompson"
+    },
+    {
+      "titulo": "2CarPros: cómo cambiar un electroventilador",
+      "url": "https://2carpros.com/articles/replace-electric-fan-motor/"
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Descarta fusible y relé",
+      "detalle": [
+        "Revisa el fusible y cambia el relé del ventilador por otro igual para probar.",
+        "Con escáner, activa el ventilador desde las pruebas de actuadores."
+      ],
+      "estadoEscena": 4
+    },
+    {
+      "titulo": "Prueba el motor del ventilador directo",
+      "detalle": [
+        "Desconecta el conector y dale 12 V directo con cables con fusible: si no gira, el motor está malo."
+      ],
+      "estadoEscena": 4
+    },
+    {
+      "titulo": "Desconecta la batería",
+      "detalle": [
+        "Saca el negativo de la batería."
+      ],
+      "estadoEscena": 4
+    },
+    {
+      "titulo": "Saca los pernos de la carcasa",
+      "detalle": [
+        "Saca los pernos superiores de la carcasa y suelta el cableado de sus clips."
+      ],
+      "estadoEscena": 4
+    },
+    {
+      "titulo": "Saca el electroventilador",
+      "detalle": [
+        "Levanta la carcasa con cuidado de no golpear el panal del radiador."
+      ],
+      "estadoEscena": 5
+    },
+    {
+      "titulo": "Monta el nuevo",
+      "detalle": [
+        "Baja la carcasa, aprieta los pernos y conecta el conector y el cableado."
+      ],
+      "estadoEscena": 7
+    },
+    {
+      "titulo": "Prueba",
+      "detalle": [
+        "Conecta la batería y deja el motor en ralentí: el ventilador debe encender al llegar a temperatura, o al prender el aire."
+      ],
+      "estadoEscena": 9
+    }
+  ],
+  "variantes": [
+    {
+      "si": {
+        "combustible": "electrico"
+      },
+      "nota": "Eléctrico: el circuito enfría la batería y el motor eléctrico. Puede tener varias bombas eléctricas, válvulas y un procedimiento de llenado y purga con escáner. Sigue el manual de servicio."
+    }
+  ]
+}

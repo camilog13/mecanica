@@ -1,0 +1,131 @@
+{
+  "id": "radiador",
+  "titulo": "Cambio de radiador",
+  "sistema": "refrigeracion",
+  "pieza": "Radiador",
+  "escena": "radiador",
+  "dificultad": 2,
+  "tiempoMin": 150,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "resumen": "El radiador enfría el refrigerante con el aire que pasa por sus panales. Se cambia cuando tiene fugas (muy común en los tanques plásticos), cuando está tapado por dentro o dañado por un choque. Es un trabajo directo, pero hay que purgar bien el aire al final.",
+  "cuandoCambiar": [
+    "Fuga por los tanques plásticos o el panal.",
+    "Motor que se calienta en tráfico o al subir, con termostato y ventilador buenos.",
+    "Panal tapado, con aletas podridas o dañado por un choque.",
+    "Refrigerante con óxido o barro."
+  ],
+  "herramientas": [
+    "Dados y llaves",
+    "Alicate para abrazaderas",
+    "Recipiente para refrigerante",
+    "Embudo de llenado con purga (recomendado)"
+  ],
+  "repuestos": [
+    "Radiador del tipo exacto (caja manual o automática pueden ser distintos)",
+    "Abrazaderas nuevas si las viejas están vencidas",
+    "Refrigerante del tipo del manual"
+  ],
+  "seguridad": [
+    "Nunca abras la tapa del radiador con el motor caliente.",
+    "Las aletas del radiador cortan: usa guantes.",
+    "El refrigerante es tóxico para personas y animales."
+  ],
+  "torques": [
+    {
+      "componente": "Pernos de los soportes del radiador",
+      "valor": "según manual",
+      "verificar": true
+    },
+    {
+      "componente": "Líneas del enfriador de caja automática",
+      "valor": "según manual",
+      "verificar": true
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "YourMechanic: cómo cambiar un radiador",
+      "url": "https://www.yourmechanic.com/article/how-to-replace-a-car-radiator"
+    },
+    {
+      "titulo": "2CarPros: cómo cambiar un radiador",
+      "url": "https://www.2carpros.com/articles/how-to-replace-a-car-radiator"
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Motor frío y tapa abierta",
+      "detalle": [
+        "Espera a que el motor esté frío y abre la tapa del depósito."
+      ],
+      "estadoEscena": 0
+    },
+    {
+      "titulo": "Vacía el refrigerante",
+      "detalle": [
+        "Abre el grifo del radiador y recoge todo el refrigerante."
+      ],
+      "estadoEscena": 1
+    },
+    {
+      "titulo": "Suelta mangueras superior e inferior",
+      "detalle": [
+        "Suelta las abrazaderas y saca las mangueras girándolas, sin tirar fuerte del tubo plástico del radiador."
+      ],
+      "estadoEscena": 3
+    },
+    {
+      "titulo": "Desconecta el electroventilador",
+      "detalle": [
+        "Desconecta el conector del electroventilador y saca sus pernos si sale junto al radiador."
+      ],
+      "estadoEscena": 5
+    },
+    {
+      "titulo": "Saca los soportes y el radiador",
+      "detalle": [
+        "Saca los soportes superiores y levanta el radiador con cuidado de no dañar el condensador del aire acondicionado."
+      ],
+      "estadoEscena": 6
+    },
+    {
+      "titulo": "Monta el radiador nuevo",
+      "detalle": [
+        "Traspasa gomas de apoyo y soportes. Baja el radiador a su lugar, monta ventilador, mangueras y abrazaderas."
+      ],
+      "estadoEscena": 7
+    },
+    {
+      "titulo": "Llena y purga",
+      "detalle": [
+        "Llena con refrigerante nuevo y purga con el motor en marcha y la calefacción al máximo, hasta que no salgan burbujas."
+      ],
+      "estadoEscena": 8
+    },
+    {
+      "titulo": "Prueba el ventilador",
+      "detalle": [
+        "Deja el motor en ralentí hasta que encienda el ventilador. Revisa que no haya fugas y que la temperatura se estabilice."
+      ],
+      "estadoEscena": 9
+    }
+  ],
+  "variantes": [
+    {
+      "si": {
+        "combustible": "electrico"
+      },
+      "nota": "Eléctrico: el circuito enfría la batería y el motor eléctrico. Puede tener varias bombas eléctricas, válvulas y un procedimiento de llenado y purga con escáner. Sigue el manual de servicio."
+    },
+    {
+      "si": {
+        "caja": [
+          "automatica",
+          "cvt"
+        ]
+      },
+      "nota": "Caja automática o CVT: el radiador puede traer el enfriador del aceite de caja con dos líneas. Desconéctalas con cuidado, tapa los extremos y revisa el nivel de aceite de caja al terminar."
+    }
+  ]
+}

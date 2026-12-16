@@ -1,0 +1,177 @@
+{
+  "id": "caliper-freno",
+  "titulo": "Cambio de cáliper de freno",
+  "sistema": "frenos",
+  "pieza": "Cáliper",
+  "escena": "esquina",
+  "dificultad": 2,
+  "tiempoMin": 75,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "resumen": "El cáliper aprieta las pastillas contra el disco. Se cambia cuando el pistón se agarrota, cuando pierde líquido o cuando el freno queda pegado y calienta la rueda. Al abrir el circuito hidráulico entra aire, así que este trabajo siempre termina purgando el freno de esa rueda.",
+  "cuandoCambiar": [
+    "El auto se tira hacia un lado al frenar.",
+    "Una rueda se calienta mucho más que las otras o huele a quemado después de manejar.",
+    "Fuga de líquido de frenos por el guardapolvo del pistón.",
+    "Pastillas gastadas de forma muy desigual en la misma rueda."
+  ],
+  "herramientas": [
+    "Gata, caballetes y llave de ruedas",
+    "Llaves o dados para pernos guía y soporte del cáliper",
+    "Llave de tubo (de pestaña) para la conexión del flexible",
+    "Pinza para estrangular manguera o tapón para el flexible",
+    "Llave de torque",
+    "Kit de purga: manguera transparente y botella"
+  ],
+  "repuestos": [
+    "Cáliper nuevo o reacondicionado del lado correcto (izquierdo o derecho)",
+    "Golillas de cobre nuevas para el perno banjo, si lleva",
+    "Líquido de frenos del tipo que dice la tapa del depósito (DOT 3, DOT 4 o DOT 5.1)",
+    "Pastillas nuevas si las actuales están contaminadas o gastadas"
+  ],
+  "seguridad": [
+    "Nunca trabajes bajo un auto sostenido solo por la gata.",
+    "El líquido de frenos daña la pintura y la piel: lávalo de inmediato con agua.",
+    "No pises el pedal de freno con el cáliper fuera: el pistón puede salirse.",
+    "No dejes el cáliper colgando del flexible: amárralo con un alambre."
+  ],
+  "torques": [
+    {
+      "componente": "Pernos del soporte del cáliper",
+      "valor": "según manual (muchos entre 80 y 120 N·m)",
+      "verificar": true
+    },
+    {
+      "componente": "Pernos guía del cáliper",
+      "valor": "según manual (muchos entre 25 y 35 N·m)",
+      "verificar": true
+    },
+    {
+      "componente": "Perno banjo del flexible",
+      "valor": "según manual (muchos entre 25 y 35 N·m)",
+      "verificar": true
+    },
+    {
+      "componente": "Tuercas de rueda",
+      "valor": "según manual",
+      "verificar": true
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "Brembo: instrucciones para reemplazar el cáliper",
+      "url": "https://www.bremboparts.com/europe/en/support/car/car-fitting/instructions-for-replacing-the-brake-caliper-280503"
+    },
+    {
+      "titulo": "Haynes: cómo cambiar un cáliper de freno",
+      "url": "https://us.haynes.com/blogs/tips-tutorials/how-change-brake-caliper"
+    },
+    {
+      "titulo": "YourMechanic: cómo cambiar un cáliper de freno",
+      "url": "https://www.yourmechanic.com/article/how-to-change-a-brake-caliper-by-spencer-cates"
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Suelta las tuercas y saca la rueda",
+      "detalle": [
+        "Con el auto en el suelo, suelta un cuarto de vuelta las tuercas.",
+        "Levanta, pon caballetes en el punto de apoyo y saca la rueda."
+      ],
+      "estadoEscena": 0
+    },
+    {
+      "titulo": "Estrangula el flexible y suelta la conexión",
+      "detalle": [
+        "Pon la pinza en la parte de goma del flexible para que no se vacíe el depósito.",
+        "Suelta el perno banjo o la tuerca del flexible en el cáliper con llave de tubo. Ten un tarro para el goteo."
+      ],
+      "estadoEscena": 4,
+      "advertencia": "Nunca uses alicates comunes en el flexible: lo cortan por dentro."
+    },
+    {
+      "titulo": "Saca los pernos guía y el cáliper",
+      "detalle": [
+        "Saca los pernos guía y retira el cáliper del soporte.",
+        "Revisa las pastillas: si tienen líquido de frenos o grasa, cámbialas."
+      ],
+      "estadoEscena": 2
+    },
+    {
+      "titulo": "Compara el cáliper nuevo con el viejo",
+      "detalle": [
+        "Mismo lado, misma posición del purgador (siempre hacia arriba) y misma entrada del flexible.",
+        "Pasa las pastillas al cáliper nuevo con grasa de frenos en los puntos de contacto."
+      ],
+      "estadoEscena": 3
+    },
+    {
+      "titulo": "Monta el cáliper nuevo",
+      "detalle": [
+        "Pon el cáliper sobre las pastillas y aprieta los pernos guía al torque.",
+        "Conecta el flexible con golillas de cobre nuevas y aprieta al torque. Saca la pinza."
+      ],
+      "estadoEscena": 20
+    },
+    {
+      "titulo": "Purga el freno de esa rueda",
+      "detalle": [
+        "Llena el depósito. Conecta la manguera transparente al purgador y ábrelo.",
+        "Un ayudante pisa el pedal suave mientras abres y cierras el purgador, hasta que salga líquido sin burbujas.",
+        "No dejes que el depósito baje del mínimo."
+      ],
+      "estadoEscena": 22,
+      "advertencia": "Si entra aire al ABS, el pedal queda esponjoso y puede necesitar purga con escáner."
+    },
+    {
+      "titulo": "Pon la rueda y prueba el pedal",
+      "detalle": [
+        "Monta la rueda y aprieta las tuercas en cruz al torque.",
+        "Antes de mover el auto, bombea el pedal hasta que quede firme. Prueba a baja velocidad."
+      ],
+      "estadoEscena": 21
+    }
+  ],
+  "variantes": [
+    {
+      "si": {
+        "combustible": [
+          "hibrido",
+          "electrico"
+        ]
+      },
+      "nota": "Híbrido o eléctrico: muchos tienen un sistema de freno con bomba eléctrica que puede activarse solo al abrir la puerta o pisar el pedal. Antes de tocar los frenos, revisa en el manual cómo dejarlo en modo mantenimiento."
+    },
+    {
+      "si": {
+        "vehiculo": {
+          "frenoTrasero": "tambor"
+        }
+      },
+      "nota": "Este vehículo tiene tambores atrás: esta guía aplica a los cálipers delanteros. Para atrás, revisa la guía del cilindro de rueda."
+    },
+    {
+      "si": {
+        "combustible": [
+          "bencina",
+          "diesel",
+          "hibrido"
+        ],
+        "vehiculo": {
+          "marca": [
+            "Volkswagen",
+            "Audi",
+            "Skoda",
+            "SEAT",
+            "BMW",
+            "Mercedes-Benz",
+            "Volvo",
+            "Land Rover",
+            "Porsche"
+          ]
+        }
+      },
+      "nota": "Muchos autos europeos tienen freno de mano eléctrico en el cáliper trasero: para cambiarlo hay que abrir el freno con escáner (modo servicio) antes de sacar el cáliper."
+    }
+  ]
+}

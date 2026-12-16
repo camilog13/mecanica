@@ -1,0 +1,134 @@
+{
+  "id": "amortiguadores-traseros",
+  "titulo": "Cambio de amortiguadores traseros",
+  "sistema": "suspension",
+  "pieza": "Amortiguadores traseros",
+  "escena": "eje-rigido",
+  "dificultad": 2,
+  "tiempoMin": 90,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "resumen": "Atrás, en la mayoría de los autos el amortiguador va separado del espiral: se cambia sin compresor, sosteniendo el eje con una gata. Se cambian siempre de a pares. El torque final de los pernos con bujes de goma se da con el peso del auto en el suelo.",
+  "cuandoCambiar": [
+    "La parte trasera rebota más de una vez al empujarla hacia abajo.",
+    "Fuga de aceite por el cuerpo del amortiguador.",
+    "Desgaste irregular de los neumáticos traseros.",
+    "Ruido sordo atrás al pasar lomos de toro."
+  ],
+  "herramientas": [
+    "Gata y caballetes",
+    "Llaves y dados, llave de torque",
+    "Llave para sujetar el vástago (Allen o plana)",
+    "Penetrante"
+  ],
+  "repuestos": [
+    "Par de amortiguadores traseros",
+    "Topes, guardapolvos y bujes nuevos si vienen aparte"
+  ],
+  "seguridad": [
+    "Sostén el eje con la gata antes de sacar el amortiguador: si no, el eje cae y estira flexibles y cables.",
+    "No uses llave de impacto en la tuerca del vástago sin sujetarlo."
+  ],
+  "torques": [
+    {
+      "componente": "Perno inferior del amortiguador",
+      "valor": "según manual (muchos entre 70 y 100 N·m), con el auto en el suelo",
+      "verificar": true
+    },
+    {
+      "componente": "Tuerca superior del vástago",
+      "valor": "según manual",
+      "verificar": true
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "O'Reilly: cómo cambiar los amortiguadores traseros",
+      "url": "https://www.oreillyauto.com/how-to-hub/diy-replace-rear-shocks"
+    },
+    {
+      "titulo": "Autodoc: cómo cambiar amortiguadores",
+      "url": "https://club.autodoc.co.uk/manuals/universal-how-to-change-shock-absorbers-on-a-car-replacement-tutorial-34089"
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Levanta y sostén el eje",
+      "detalle": [
+        "Levanta la parte trasera, pon caballetes en el chasis y saca las ruedas.",
+        "Pon la gata bajo el eje o el brazo para sostenerlo."
+      ],
+      "estadoEscena": 0
+    },
+    {
+      "titulo": "Suelta la fijación superior",
+      "detalle": [
+        "En muchos autos se llega desde la maleta, quitando un tapiz. En camionetas, desde arriba del eje.",
+        "Sujeta el vástago y suelta la tuerca."
+      ],
+      "estadoEscena": 1
+    },
+    {
+      "titulo": "Saca el perno inferior",
+      "detalle": [
+        "Con el eje sostenido, saca el perno inferior."
+      ],
+      "estadoEscena": 2
+    },
+    {
+      "titulo": "Saca el amortiguador",
+      "detalle": [
+        "Comprime el amortiguador con la mano y sácalo."
+      ],
+      "estadoEscena": 3
+    },
+    {
+      "titulo": "Monta el nuevo con sus bujes",
+      "detalle": [
+        "Bombea el amortiguador nuevo varias veces antes de montarlo.",
+        "Monta con bujes y golillas en el mismo orden, sin apretar del todo el perno inferior."
+      ],
+      "estadoEscena": 4
+    },
+    {
+      "titulo": "Torque final con el peso en el suelo",
+      "detalle": [
+        "Monta las ruedas y baja el auto. Con el auto en el suelo, aprieta los pernos al torque."
+      ],
+      "estadoEscena": 5,
+      "advertencia": "Apretar con la rueda colgando tuerce los bujes y se rompen antes."
+    },
+    {
+      "titulo": "Repite al otro lado",
+      "detalle": [
+        "Cambia siempre los dos del mismo eje."
+      ],
+      "estadoEscena": 6
+    }
+  ],
+  "variantes": [
+    {
+      "si": {
+        "vehiculo": {
+          "carroceria": "pickup"
+        }
+      },
+      "nota": "Camioneta con eje trasero rígido y paquete de hojas: los amortiguadores van por fuera, entre el chasis y el eje. No hace falta sostener el eje si el auto está apoyado en el suelo o sobre caballetes en el eje."
+    },
+    {
+      "si": {
+        "vehiculo": {
+          "marca": [
+            "BMW",
+            "Mercedes-Benz",
+            "Audi",
+            "Volvo",
+            "Land Rover",
+            "Porsche"
+          ]
+        }
+      },
+      "nota": "Suspensión trasera multibrazo: en algunas versiones el amortiguador y el espiral van juntos (como un McPherson). En ese caso se necesita compresor de espirales."
+    }
+  ]
+}

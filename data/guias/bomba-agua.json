@@ -1,0 +1,133 @@
+{
+  "id": "bomba-agua",
+  "titulo": "Cambio de bomba de agua",
+  "sistema": "refrigeracion",
+  "pieza": "Bomba de agua",
+  "escena": "distribucion",
+  "dificultad": 3,
+  "tiempoMin": 150,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "requiere": {
+    "combustible": [
+      "bencina",
+      "diesel",
+      "hibrido"
+    ],
+    "motivos": {
+      "electrico": "Los vehículos 100 % eléctricos tienen bombas eléctricas de refrigerante para la batería y el motor, con un procedimiento propio del fabricante."
+    }
+  },
+  "resumen": "La bomba de agua mueve el refrigerante por el motor y el radiador. Cuando falla, gotea por su orificio de alivio, hace ruido de rodamiento o deja de circular y el motor se recalienta. En muchos motores va movida por la correa de distribución y se cambia junto con ella; en otros va por la correa de accesorios o por la cadena.",
+  "cuandoCambiar": [
+    "Goteo o costra de refrigerante bajo la bomba.",
+    "Ruido de rodamiento o polea con juego.",
+    "Temperatura alta sin falla de termostato ni ventilador.",
+    "Siempre al cambiar la correa de distribución si la bomba va movida por ella."
+  ],
+  "herramientas": [
+    "Dados y llaves, llave de torque",
+    "Recipiente para refrigerante",
+    "Raspador plástico",
+    "Herramientas de calado si la bomba está detrás de la correa de distribución"
+  ],
+  "repuestos": [
+    "Bomba de agua con empaquetadura o anillo",
+    "Refrigerante del tipo del manual",
+    "Kit de distribución si la bomba va detrás de la correa"
+  ],
+  "seguridad": [
+    "Nunca abras el circuito con el motor caliente.",
+    "El refrigerante es tóxico: recógelo y no lo botes al desagüe."
+  ],
+  "torques": [
+    {
+      "componente": "Pernos de la bomba de agua",
+      "valor": "según manual (bajo, muchos entre 10 y 25 N·m), en cruz",
+      "verificar": true
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "Gates: cómo cambiar una bomba de agua en 13 pasos",
+      "url": "https://www.gatestechzone.com/en/installation/water-pumps"
+    },
+    {
+      "titulo": "The Drive: cómo cambiar una bomba de agua",
+      "url": "https://thedrive.com/guides-and-gear/how-to-replace-a-water-pump"
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Vacía el refrigerante con el motor frío",
+      "detalle": [
+        "Abre la tapa del depósito y vacía por el grifo del radiador."
+      ],
+      "estadoEscena": 0
+    },
+    {
+      "titulo": "Llega a la bomba",
+      "detalle": [
+        "Si va por la correa de accesorios: saca la correa y la polea de la bomba.",
+        "Si va por la correa de distribución: sigue la guía de correa de distribución hasta sacar la correa, con el calado puesto."
+      ],
+      "estadoEscena": 1
+    },
+    {
+      "titulo": "Saca los pernos y la bomba",
+      "detalle": [
+        "Saca los pernos en cruz y retira la bomba. Puede salir refrigerante que quedó en el bloque."
+      ],
+      "estadoEscena": 7
+    },
+    {
+      "titulo": "Limpia la superficie",
+      "detalle": [
+        "Limpia la superficie del bloque sin rayarla. Restos de empaquetadura vieja causan fugas."
+      ],
+      "estadoEscena": 8
+    },
+    {
+      "titulo": "Monta la bomba nueva",
+      "detalle": [
+        "Pon la empaquetadura o anillo nuevo, sin sellador salvo que el manual lo pida, y aprieta los pernos en cruz al torque."
+      ],
+      "estadoEscena": 9
+    },
+    {
+      "titulo": "Vuelve a armar la correa",
+      "detalle": [
+        "Monta la correa que corresponda. Si es la de distribución, revisa las marcas dos vueltas antes de seguir."
+      ],
+      "estadoEscena": 11
+    },
+    {
+      "titulo": "Llena, purga y prueba",
+      "detalle": [
+        "Llena con refrigerante nuevo, purga el aire con el motor en marcha y la calefacción al máximo.",
+        "Revisa que no gotee y que la temperatura se mantenga normal."
+      ],
+      "estadoEscena": 12
+    }
+  ],
+  "variantes": [
+    {
+      "si": {
+        "combustible": "hibrido"
+      },
+      "nota": "Híbrido: el motor a bencina puede arrancar solo si el auto está en modo READY. Apaga el sistema por completo y deja la llave lejos antes de trabajar."
+    },
+    {
+      "si": {
+        "distribucion": "correa"
+      },
+      "nota": "El {{motor|motor}} tiene correa de distribución: en muchos de estos motores la bomba va detrás de ella. Cambia bomba y kit de distribución juntos."
+    },
+    {
+      "si": {
+        "distribucion": "cadena"
+      },
+      "nota": "El {{motor|motor}} tiene cadena de distribución: la bomba suele ir por fuera, movida por la correa de accesorios o eléctrica. Confirma en el manual antes de desarmar."
+    }
+  ]
+}

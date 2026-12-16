@@ -26,6 +26,13 @@ import EscenaFiltroCombustible from './FiltroCombustible';
 import EscenaBieletas from './Bieletas';
 import EscenaCajaManual from './CajaManual';
 import EscenaCajaAutomatica from './CajaAutomatica';
+import EscenaEsquina from './Esquina';
+import EscenaDistribucion from './Distribucion';
+import EscenaRadiador from './Radiador';
+import EscenaElectrico from './Electrico';
+import EscenaTapaValvulas from './TapaValvulas';
+import EscenaSensorOxigeno from './SensorOxigeno';
+import EscenaEmbrague from './Embrague';
 import EscenaLimpiaparabrisas from './Limpiaparabrisas';
 
 /** Registro de escenas animadas. Cada guía indica en su campo `escena` cuál usa. */
@@ -57,5 +64,13 @@ export const ESCENAS: Record<string, ComponentType<PropsEscena>> = {
   bieletas: EscenaBieletas,
   'caja-manual': EscenaCajaManual,
   'caja-automatica': EscenaCajaAutomatica,
+  esquina: EscenaEsquina,
+  distribucion: EscenaDistribucion,
+  'distribucion-cadena': (p: PropsEscena) => <EscenaDistribucion {...p} cadena />,
+  radiador: EscenaRadiador,
+  electrico: EscenaElectrico,
+  'tapa-valvulas': EscenaTapaValvulas,
+  'sensor-oxigeno': EscenaSensorOxigeno,
+  embrague: EscenaEmbrague,
   limpiaparabrisas: EscenaLimpiaparabrisas,
 };

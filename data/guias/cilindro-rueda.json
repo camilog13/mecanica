@@ -1,0 +1,153 @@
+{
+  "id": "cilindro-rueda",
+  "titulo": "Cambio de cilindro de rueda (freno de tambor)",
+  "sistema": "frenos",
+  "pieza": "Cilindro de rueda",
+  "escena": "balatas",
+  "dificultad": 2,
+  "tiempoMin": 90,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "excluyeSi": [
+    {
+      "si": {
+        "vehiculo": {
+          "frenoTrasero": "disco"
+        }
+      },
+      "motivo": "Este vehículo tiene frenos de disco atrás: no tiene cilindros de rueda. El equivalente es el cáliper trasero."
+    }
+  ],
+  "alternativas": [
+    "caliper-freno"
+  ],
+  "resumen": "El cilindro de rueda está dentro del tambor y empuja las balatas contra él. Cuando sus gomas se gastan, pierde líquido, moja las balatas y el freno trasero deja de funcionar bien. Se cambia con el tambor abierto y termina siempre con purga.",
+  "cuandoCambiar": [
+    "Humedad o líquido de frenos en el interior del tambor o en la llanta trasera.",
+    "Balatas manchadas de líquido.",
+    "Pedal que baja más de lo normal y nivel del depósito que baja sin otra fuga visible.",
+    "Al cambiar balatas, si el guardapolvo del cilindro está húmedo al levantarlo."
+  ],
+  "herramientas": [
+    "Gata, caballetes y llave de ruedas",
+    "Herramientas de resortes de freno o alicate",
+    "Llave de tubo (de pestaña) para la cañería",
+    "Llave o dado para los pernos del cilindro",
+    "Kit de purga"
+  ],
+  "repuestos": [
+    "Cilindro de rueda del diámetro correcto",
+    "Balatas nuevas si las actuales se mojaron con líquido",
+    "Líquido de frenos del tipo del depósito",
+    "Limpiador de frenos"
+  ],
+  "seguridad": [
+    "El polvo de balatas no se sopla con aire: límpialo con limpiador de frenos.",
+    "Cambia los cilindros de ambos lados si son del mismo kilometraje.",
+    "No pises el pedal con el tambor fuera."
+  ],
+  "torques": [
+    {
+      "componente": "Pernos del cilindro de rueda",
+      "valor": "según manual (bajo, muchos entre 8 y 15 N·m)",
+      "verificar": true
+    },
+    {
+      "componente": "Tuerca de la cañería",
+      "valor": "según manual (muchos entre 14 y 18 N·m)",
+      "verificar": true
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "Brembo: instrucciones para reemplazar cilindros de rueda",
+      "url": "https://www.bremboparts.com/asiapacific/en/support/car/car-fitting/instructions-for-replacing-wheel-cylinders-280519"
+    },
+    {
+      "titulo": "NAPA Know How: consejos para cambiar cilindros de rueda",
+      "url": "https://knowhow.napaonline.com/know-how-notes-wheel-cylinder-replacement-tips/"
+    },
+    {
+      "titulo": "YourMechanic: cómo cambiar un cilindro de rueda",
+      "url": "https://www.yourmechanic.com/article/how-to-replace-a-brake-wheel-cylinder-by-tim-charlet"
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Saca la rueda y el tambor",
+      "detalle": [
+        "Bloquea las ruedas delanteras, suelta el freno de mano, levanta y pon caballetes.",
+        "Saca la rueda y el tambor. Si no sale, retrae el ajustador por la ventana de la placa."
+      ],
+      "estadoEscena": 1
+    },
+    {
+      "titulo": "Confirma la fuga en el cilindro",
+      "detalle": [
+        "Levanta con cuidado los guardapolvos del cilindro: si hay líquido, está con fuga.",
+        "Revisa si las balatas se mojaron."
+      ],
+      "estadoEscena": 2
+    },
+    {
+      "titulo": "Saca resortes y balatas",
+      "detalle": [
+        "Toma una foto antes de desarmar.",
+        "Saca resortes, retenes y balatas para dejar libre el cilindro."
+      ],
+      "estadoEscena": 4
+    },
+    {
+      "titulo": "Suelta la cañería y el cilindro",
+      "detalle": [
+        "Suelta la tuerca de la cañería por detrás de la placa con llave de tubo.",
+        "Saca los pernos del cilindro y retíralo. Tapa la cañería para que no gotee."
+      ],
+      "estadoEscena": 2,
+      "advertencia": "Si la tuerca está oxidada, usa llave de tubo y penetrante: una llave común la redondea."
+    },
+    {
+      "titulo": "Monta el cilindro nuevo",
+      "detalle": [
+        "Comienza a mano la rosca de la cañería antes de apretar los pernos, así no se cruza.",
+        "Aprieta pernos y cañería al torque."
+      ],
+      "estadoEscena": 2
+    },
+    {
+      "titulo": "Arma balatas, resortes y ajustador",
+      "detalle": [
+        "Arma todo como en la foto, con balatas nuevas si las viejas estaban mojadas.",
+        "Deja el ajustador casi cerrado para que entre el tambor."
+      ],
+      "estadoEscena": 8
+    },
+    {
+      "titulo": "Purga y regula",
+      "detalle": [
+        "Purga ese freno hasta que salga líquido sin burbujas.",
+        "Monta el tambor, regula el ajustador y comprueba que la rueda gire con un roce leve."
+      ],
+      "estadoEscena": 9
+    },
+    {
+      "titulo": "Rueda y prueba",
+      "detalle": [
+        "Monta la rueda, aprieta al torque y bombea el pedal hasta que quede firme.",
+        "Prueba el freno de mano y el freno de servicio a baja velocidad."
+      ],
+      "estadoEscena": 10
+    }
+  ],
+  "variantes": [
+    {
+      "si": {
+        "combustible": [
+          "hibrido",
+          "electrico"
+        ]
+      },
+      "nota": "Híbrido o eléctrico: muchos tienen un sistema de freno con bomba eléctrica que puede activarse solo al abrir la puerta o pisar el pedal. Antes de tocar los frenos, revisa en el manual cómo dejarlo en modo mantenimiento."
+    }
+  ]
+}

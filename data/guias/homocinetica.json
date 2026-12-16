@@ -1,0 +1,138 @@
+{
+  "id": "homocinetica",
+  "titulo": "Cambio de homocinética (semieje)",
+  "sistema": "transmision",
+  "pieza": "Homocinética",
+  "escena": "esquina",
+  "dificultad": 2,
+  "tiempoMin": 120,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "resumen": "La homocinética transmite la fuerza desde la caja a la rueda mientras la rueda gira y sube y baja. Cuando el fuelle se rompe, entra tierra y la junta se gasta: suena un tac tac tac al doblar acelerando. Lo más común hoy es cambiar el semieje completo.",
+  "cuandoCambiar": [
+    "Tac tac tac al doblar acelerando (junta exterior).",
+    "Vibración al acelerar en recta (junta interior).",
+    "Fuelle roto con grasa salpicada en la rueda."
+  ],
+  "herramientas": [
+    "Gata, caballetes y llave de ruedas",
+    "Dado grande para la tuerca central y barra",
+    "Separador de rótulas",
+    "Palanca para sacar la junta interior de la caja",
+    "Llave de torque"
+  ],
+  "repuestos": [
+    "Semieje completo o junta homocinética del lado correcto",
+    "Tuerca central nueva",
+    "Retén de la caja si se daña, y aceite de caja para reponer"
+  ],
+  "seguridad": [
+    "La tuerca central se suelta con el auto en el suelo y frenado.",
+    "No dejes el semieje colgando de la junta interior.",
+    "No tires de la manguera de freno ni del cable del ABS al separar la mangueta."
+  ],
+  "torques": [
+    {
+      "componente": "Tuerca central de la homocinética",
+      "valor": "según manual (alto, muchas entre 200 y 300 N·m)",
+      "verificar": true
+    },
+    {
+      "componente": "Tuerca de la rótula",
+      "valor": "según manual",
+      "verificar": true
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "Mobil: diez pasos para cambiar semiejes",
+      "url": "https://mobil.com/en/lubricants/for-personal-vehicles/auto-care/vehicle-maintenance/ten-steps-to-replacing-cv-axles"
+    },
+    {
+      "titulo": "Autodoc: cómo cambiar un semieje",
+      "url": "https://club.autodoc.co.uk/manuals/universal-how-to-change-drive-shaft-on-a-car-replacement-tutorial-34069"
+    },
+    {
+      "titulo": "O'Reilly: cómo cambiar un semieje",
+      "url": "https://www.oreillyauto.com/how-to-hub/replace-cv-axle-shaft"
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Suelta la tuerca central en el suelo",
+      "detalle": [
+        "Con el auto en el suelo y frenado, saca el tapón y suelta la tuerca central."
+      ],
+      "estadoEscena": 13
+    },
+    {
+      "titulo": "Levanta y saca la rueda",
+      "detalle": [
+        "Levanta con caballetes y saca la rueda."
+      ],
+      "estadoEscena": 1
+    },
+    {
+      "titulo": "Separa la rótula o abre la mangueta",
+      "detalle": [
+        "Separa la rótula inferior (o la bandeja) para poder mover la mangueta hacia afuera."
+      ],
+      "estadoEscena": 12
+    },
+    {
+      "titulo": "Saca el semieje de la maza",
+      "detalle": [
+        "Empuja el estriado hacia adentro mientras tiras la mangueta hacia afuera. Usa martillo de goma si está pegado."
+      ],
+      "estadoEscena": 14
+    },
+    {
+      "titulo": "Saca la junta interior de la caja",
+      "detalle": [
+        "Con una palanca, haz saltar el seguro de la junta interior y saca el semieje derecho, sin dañar el retén. Puede salir aceite de caja."
+      ],
+      "estadoEscena": 14
+    },
+    {
+      "titulo": "Monta el semieje nuevo",
+      "detalle": [
+        "Mete la junta interior hasta que el seguro calce con un clic. Pasa el estriado por la maza."
+      ],
+      "estadoEscena": 20
+    },
+    {
+      "titulo": "Une la rótula y aprieta",
+      "detalle": [
+        "Une la rótula con tuerca nueva al torque. Monta la rueda."
+      ],
+      "estadoEscena": 21
+    },
+    {
+      "titulo": "Tuerca central y aceite",
+      "detalle": [
+        "Con el auto en el suelo, aprieta la tuerca central nueva al torque. Revisa y repone el aceite de caja."
+      ],
+      "estadoEscena": 23
+    }
+  ],
+  "variantes": [
+    {
+      "si": {
+        "vehiculo": {
+          "traccion": "Trasera"
+        }
+      },
+      "nota": "Tracción trasera: adelante no hay homocinéticas. Si tiene suspensión trasera independiente, los palieres traseros llevan homocinéticas y se cambian de forma parecida, desde el diferencial trasero."
+    },
+    {
+      "si": {
+        "vehiculo": {
+          "traccion": [
+            "Trasera o 4x4"
+          ]
+        }
+      },
+      "nota": "4x4: adelante hay homocinéticas que salen del diferencial delantero. En camionetas con doble horquilla se cambian soltando la rótula superior o inferior según el modelo."
+    }
+  ]
+}

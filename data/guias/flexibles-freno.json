@@ -1,0 +1,126 @@
+{
+  "id": "flexibles-freno",
+  "titulo": "Cambio de flexibles de freno",
+  "sistema": "frenos",
+  "pieza": "Flexibles de freno",
+  "escena": "esquina",
+  "dificultad": 2,
+  "tiempoMin": 60,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "resumen": "Los flexibles son las mangueras de goma reforzada que llevan el líquido desde la cañería rígida del chasis hasta el cáliper o el cilindro de rueda. Con los años se agrietan o se hinchan por dentro y el pedal se vuelve esponjoso. Se cambian de a pares y se purga al terminar.",
+  "cuandoCambiar": [
+    "Grietas, hinchazón o goma reseca en la manguera.",
+    "Pedal esponjoso que no mejora con una purga.",
+    "Freno que queda pegado en una rueda (el flexible se desarma por dentro y hace de válvula).",
+    "Cada vez que se cambian cálipers en autos con muchos años."
+  ],
+  "herramientas": [
+    "Gata, caballetes y llave de ruedas",
+    "Llave de tubo (de pestaña) para la cañería",
+    "Llaves para el perno banjo o la tuerca del cáliper",
+    "Pinza para estrangular manguera",
+    "Kit de purga"
+  ],
+  "repuestos": [
+    "Flexibles de freno del lado y largo correctos",
+    "Golillas de cobre nuevas para el banjo",
+    "Clip de fijación si viene suelto",
+    "Líquido de frenos del tipo del depósito"
+  ],
+  "seguridad": [
+    "No tuerzas el flexible al montarlo: con la dirección girada a ambos lados no debe rozar ni quedar tirante.",
+    "El líquido de frenos daña la pintura: limpia de inmediato."
+  ],
+  "torques": [
+    {
+      "componente": "Perno banjo o conexión en el cáliper",
+      "valor": "según manual",
+      "verificar": true
+    },
+    {
+      "componente": "Tuerca de la cañería rígida",
+      "valor": "según manual (muchos entre 14 y 18 N·m)",
+      "verificar": true
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "O'Reilly: cómo cambiar cañerías y flexibles de freno",
+      "url": "https://www.oreillyauto.com/how-to-hub/replace-brake-lines-and-hoses"
+    },
+    {
+      "titulo": "Brembo: instrucciones para reemplazar el cáliper",
+      "url": "https://www.bremboparts.com/europe/en/support/car/car-fitting/instructions-for-replacing-the-brake-caliper-280503"
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Saca la rueda",
+      "detalle": [
+        "Levanta con caballetes y saca la rueda."
+      ],
+      "estadoEscena": 1
+    },
+    {
+      "titulo": "Ubica el flexible y su clip",
+      "detalle": [
+        "Sigue la manguera desde el cáliper hasta el soporte del chasis, donde se une con la cañería rígida.",
+        "Echa penetrante en la tuerca de la cañería."
+      ],
+      "estadoEscena": 4
+    },
+    {
+      "titulo": "Suelta la cañería rígida",
+      "detalle": [
+        "Sujeta el extremo del flexible con una llave y suelta la tuerca de la cañería con la llave de tubo.",
+        "Saca el clip que fija el flexible al soporte."
+      ],
+      "estadoEscena": 4,
+      "advertencia": "Si giras el flexible junto con la tuerca, tuerces la cañería rígida."
+    },
+    {
+      "titulo": "Suelta el flexible del cáliper",
+      "detalle": [
+        "Saca el perno banjo o desenrosca el flexible del cáliper.",
+        "Tapa la cañería para que no se vacíe el depósito."
+      ],
+      "estadoEscena": 5
+    },
+    {
+      "titulo": "Monta el flexible nuevo sin torcerlo",
+      "detalle": [
+        "Atornilla primero en el cáliper con golillas nuevas.",
+        "Luego pasa por el soporte, pon el clip y conecta la cañería rígida. Aprieta todo al torque."
+      ],
+      "estadoEscena": 20
+    },
+    {
+      "titulo": "Purga y revisa el recorrido",
+      "detalle": [
+        "Purga esa rueda hasta que salga líquido sin burbujas.",
+        "Gira la dirección a tope a ambos lados y sube y baja la suspensión: el flexible no debe rozar ni estirarse."
+      ],
+      "estadoEscena": 22
+    },
+    {
+      "titulo": "Rueda y prueba",
+      "detalle": [
+        "Monta la rueda, aprieta al torque y bombea el pedal hasta que quede firme.",
+        "Revisa que no haya goteo en ninguna conexión."
+      ],
+      "estadoEscena": 21
+    }
+  ],
+  "variantes": [
+    {
+      "si": {
+        "combustible": [
+          "hibrido",
+          "electrico"
+        ]
+      },
+      "nota": "Híbrido o eléctrico: muchos tienen un sistema de freno con bomba eléctrica que puede activarse solo al abrir la puerta o pisar el pedal. Antes de tocar los frenos, revisa en el manual cómo dejarlo en modo mantenimiento."
+    }
+  ]
+}

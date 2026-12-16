@@ -1,0 +1,180 @@
+{
+  "id": "cadena-distribucion",
+  "titulo": "Cambio de kit de cadena de distribución",
+  "sistema": "motor",
+  "pieza": "Kit de cadena de distribución",
+  "escena": "distribucion-cadena",
+  "dificultad": 3,
+  "tiempoMin": 480,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "requiere": {
+    "combustible": [
+      "bencina",
+      "diesel",
+      "hibrido"
+    ],
+    "motivos": {
+      "electrico": "Los vehículos 100 % eléctricos no tienen motor a combustión ni sistema de distribución."
+    }
+  },
+  "excluyeSi": [
+    {
+      "si": {
+        "distribucion": "correa"
+      },
+      "motivo": "El {{motor|motor}} tiene correa de distribución, no cadena. Revisa la guía de correa de distribución."
+    }
+  ],
+  "alternativas": [
+    "correa-distribucion"
+  ],
+  "resumen": "La cadena de distribución está pensada para durar mucho, pero se estira con el desgaste, sobre todo si el aceite no se cambió a tiempo. Cuando pasa, suena al arrancar en frío, se corre la sincronización y aparecen códigos de correlación entre cigüeñal y levas. El cambio incluye cadena, guías, tensor y a menudo piñones.",
+  "cuandoCambiar": [
+    "Ruido de cascabeleo los primeros segundos al arrancar en frío.",
+    "Códigos de correlación cigüeñal y levas (por ejemplo P0016, P0017, P0008).",
+    "Medición de estiramiento fuera de rango según el manual.",
+    "Guías de plástico rotas encontradas en el cárter al cambiar aceite."
+  ],
+  "herramientas": [
+    "Juego de dados y llaves, con llave de torque y goniómetro",
+    "Herramientas de calado o bloqueo del motor",
+    "Extractor de la polea del cigüeñal",
+    "Gata para sostener el motor",
+    "Sellador de silicona para la tapa de distribución, si el motor lo usa",
+    "Manual de servicio del motor"
+  ],
+  "repuestos": [
+    "Kit de cadena: cadena, guías, tensor, y piñones si el kit los trae",
+    "Retén delantero del cigüeñal y empaquetaduras de la tapa",
+    "Perno de la polea del cigüeñal nuevo si es de un solo uso",
+    "Aceite y filtro de motor"
+  ],
+  "seguridad": [
+    "Desconecta el negativo de la batería.",
+    "No gires levas ni cigüeñal por separado con la cadena fuera.",
+    "Gira el motor solo a mano y en su sentido normal.",
+    "La tapa de distribución suele sellar con silicona: respeta el tiempo de secado antes de llenar aceite."
+  ],
+  "torques": [
+    {
+      "componente": "Perno de la polea del cigüeñal",
+      "valor": "según manual (a menudo con ángulo)",
+      "verificar": true
+    },
+    {
+      "componente": "Pernos de los piñones de levas",
+      "valor": "según manual",
+      "verificar": true
+    },
+    {
+      "componente": "Pernos de la tapa de distribución",
+      "valor": "según manual (bajo, en orden)",
+      "verificar": true
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "Gates: guía de cambio de cadena de distribución",
+      "url": "https://www.gatestechzone.com/en/news/2025-06-chain-maintenance"
+    },
+    {
+      "titulo": "Dayco: las dos razones principales para cambiar una cadena",
+      "url": "https://www.dayco.com/techhub/the-top-two-reasons-timing-chains-need-replacement/"
+    },
+    {
+      "titulo": "Brake & Front End: cambio de cadena en motores Nissan",
+      "url": "https://www.brakeandfrontend.com/nissan-timing-chain-replacement/"
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Prepara el motor",
+      "detalle": [
+        "Desconecta la batería, vacía el aceite y saca correa de accesorios, tapa de válvulas y lo que pida el manual.",
+        "Sostén el motor si hay que sacar un soporte."
+      ],
+      "estadoEscena": 0
+    },
+    {
+      "titulo": "Lleva el cilindro 1 a punto muerto superior",
+      "detalle": [
+        "Gira el cigüeñal a mano hasta alinear su marca y confirma las marcas de las levas."
+      ],
+      "estadoEscena": 2
+    },
+    {
+      "titulo": "Bloquea levas y cigüeñal",
+      "detalle": [
+        "Pon las herramientas de calado. Marca los piñones con pintura."
+      ],
+      "estadoEscena": 4
+    },
+    {
+      "titulo": "Saca polea y tapa de distribución",
+      "detalle": [
+        "Saca el perno y la polea del cigüeñal con el bloqueo puesto.",
+        "Saca los pernos de la tapa y despégala sin dañar las superficies."
+      ],
+      "estadoEscena": 1
+    },
+    {
+      "titulo": "Comprime el tensor y saca la cadena",
+      "detalle": [
+        "Comprime y traba el tensor, saca las guías y la cadena.",
+        "Revisa piñones: dientes con punta o gastados se cambian."
+      ],
+      "estadoEscena": 6,
+      "advertencia": "Con la cadena fuera, no muevas levas ni cigüeñal."
+    },
+    {
+      "titulo": "Monta la cadena nueva con sus marcas",
+      "detalle": [
+        "Las cadenas suelen traer eslabones de color: cada uno va frente a la marca de su piñón.",
+        "Monta guías nuevas y el tensor; suelta la traba del tensor al final."
+      ],
+      "estadoEscena": 9
+    },
+    {
+      "titulo": "Gira dos vueltas y comprueba",
+      "detalle": [
+        "Saca el calado y gira el cigüeñal dos vueltas a mano.",
+        "Vuelve a poner el calado: debe entrar sin forzar."
+      ],
+      "estadoEscena": 11
+    },
+    {
+      "titulo": "Sella, arma y llena",
+      "detalle": [
+        "Limpia las superficies, aplica sellador donde lo pide el manual y monta la tapa con retén nuevo.",
+        "Aprieta el perno del cigüeñal al torque y ángulo. Arma todo, pon aceite y filtro nuevos."
+      ],
+      "estadoEscena": 12
+    },
+    {
+      "titulo": "Arranca y revisa",
+      "detalle": [
+        "Conecta la batería y arranca. El ruido de cadena debe desaparecer en segundos.",
+        "Borra códigos y revisa fugas."
+      ],
+      "estadoEscena": 12
+    }
+  ],
+  "variantes": [
+    {
+      "si": {
+        "combustible": "hibrido"
+      },
+      "nota": "Híbrido: el motor a bencina puede arrancar solo si el auto está en modo READY. Apaga el sistema por completo y deja la llave lejos antes de trabajar."
+    },
+    {
+      "si": {
+        "cilindros": [
+          6,
+          8
+        ]
+      },
+      "nota": "Motor V6 o V8: suele haber cadena principal y cadenas secundarias por bancada, con más tensores y guías. Es un trabajo de taller con el motor a veces fuera del vehículo."
+    }
+  ]
+}

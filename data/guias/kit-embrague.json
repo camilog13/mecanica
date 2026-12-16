@@ -1,0 +1,192 @@
+{
+  "id": "kit-embrague",
+  "titulo": "Cambio de kit de embrague",
+  "sistema": "transmision",
+  "pieza": "Kit de embrague",
+  "escena": "embrague",
+  "dificultad": 3,
+  "tiempoMin": 420,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "requiere": {
+    "combustible": [
+      "bencina",
+      "diesel"
+    ],
+    "motivos": {
+      "hibrido": "Los híbridos de este catálogo no tienen embrague de pedal: su transmisión híbrida no usa disco de embrague convencional.",
+      "electrico": "Los vehículos 100 % eléctricos no tienen embrague."
+    },
+    "caja": [
+      "mecanica",
+      "amt"
+    ],
+    "motivosCaja": {
+      "automatica": "La caja automática no tiene kit de embrague de pedal: usa convertidor de par y embragues internos que se reparan desarmando la caja.",
+      "cvt": "La caja CVT no tiene kit de embrague de pedal.",
+      "doble-embrague": "La caja de doble embrague tiene un conjunto de embrague doble que necesita herramientas específicas de la marca y adaptación con escáner. No se cambia como un kit de embrague común.",
+      "hibrida": "La transmisión híbrida no tiene embrague de pedal.",
+      "reductor": "Los vehículos eléctricos no tienen embrague."
+    }
+  },
+  "resumen": "El kit de embrague (disco, plato y rodamiento) une el motor con la caja manual. Con el uso el disco se gasta y el embrague patina. Es un trabajo grande: hay que separar la caja del motor. Se cambia siempre el kit completo y se revisa el volante.",
+  "cuandoCambiar": [
+    "El motor sube de vueltas pero el auto no acelera igual (patina), sobre todo en marchas altas o subidas.",
+    "El pedal engancha muy arriba.",
+    "Olor a embrague quemado.",
+    "Vibración al partir o ruido al pisar el pedal (rodamiento)."
+  ],
+  "herramientas": [
+    "Gata, caballetes y gata de caja",
+    "Soporte o gata para sostener el motor",
+    "Dados, extensiones y llave de torque",
+    "Centrador de disco de embrague",
+    "Extractores de homocinéticas según el auto"
+  ],
+  "repuestos": [
+    "Kit de embrague: disco, plato y rodamiento (o bombín concéntrico)",
+    "Volante bimasa o rectificado del volante, si está dañado",
+    "Retén trasero del cigüeñal si gotea",
+    "Aceite de caja si se pierde al sacar homocinéticas",
+    "Líquido de embrague, si es hidráulico"
+  ],
+  "seguridad": [
+    "La caja pesa mucho: usa gata de caja y ayuda.",
+    "No toques la superficie del disco nuevo con grasa.",
+    "El polvo del embrague no se sopla: límpialo con limpiador de frenos."
+  ],
+  "torques": [
+    {
+      "componente": "Pernos del plato de presión",
+      "valor": "según manual, en cruz y por etapas",
+      "verificar": true
+    },
+    {
+      "componente": "Pernos de la caja al motor",
+      "valor": "según manual",
+      "verificar": true
+    },
+    {
+      "componente": "Pernos del volante (si se saca)",
+      "valor": "según manual, con pernos nuevos",
+      "verificar": true
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "2CarPros: cómo cambiar el embrague de una caja manual",
+      "url": "https://www.2carpros.com/articles/how-to-replace-a-clutch"
+    },
+    {
+      "titulo": "NAPA Know How: cómo usar el centrador de embrague",
+      "url": "https://knowhow.napaonline.com/know-how-notes-how-to-use-a-clutch-alignment-tool/"
+    },
+    {
+      "titulo": "LuK (CARiD): instrucciones de instalación de embrague",
+      "url": "https://CARiD.com/luk/info/installation.html"
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Levanta el auto y sostén el motor",
+      "detalle": [
+        "Desconecta la batería. Levanta con caballetes en los puntos firmes.",
+        "Pon un soporte o gata bajo el motor: al sacar la caja quedará colgando de los otros soportes."
+      ],
+      "estadoEscena": 0
+    },
+    {
+      "titulo": "Desconecta la caja",
+      "detalle": [
+        "Saca cables o varillas de cambios, el cilindro o cable del embrague, conectores, motor de partida y el aceite si hay que sacar homocinéticas.",
+        "Saca homocinéticas o cardán según el auto."
+      ],
+      "estadoEscena": 0
+    },
+    {
+      "titulo": "Separa la caja del motor",
+      "detalle": [
+        "Con la gata de caja debajo, saca los pernos de la campana y el soporte de caja. Separa la caja derecho, sin dejar que cuelgue del eje primario."
+      ],
+      "estadoEscena": 1,
+      "advertencia": "Si la caja queda colgando del eje primario, se dobla el disco o la caja."
+    },
+    {
+      "titulo": "Saca el plato y el disco",
+      "detalle": [
+        "Suelta los pernos del plato en cruz, de a poco. Sostén el disco al sacar el último perno."
+      ],
+      "estadoEscena": 3
+    },
+    {
+      "titulo": "Revisa el volante",
+      "detalle": [
+        "Busca grietas, zonas azules o escalón de desgaste. Si es bimasa, revisa el juego según el manual. Rectifica o cambia si hace falta.",
+        "Revisa si el retén trasero del cigüeñal gotea."
+      ],
+      "estadoEscena": 4
+    },
+    {
+      "titulo": "Centra el disco nuevo",
+      "detalle": [
+        "Pon el disco con el lado que dice «lado volante» o «flywheel side» hacia el volante.",
+        "Mete el centrador por el disco hasta el rodamiento piloto o el centro del cigüeñal."
+      ],
+      "estadoEscena": 5
+    },
+    {
+      "titulo": "Aprieta el plato en cruz",
+      "detalle": [
+        "Pon el plato y aprieta los pernos en cruz, por etapas, hasta el torque. Saca el centrador."
+      ],
+      "estadoEscena": 6
+    },
+    {
+      "titulo": "Cambia el rodamiento",
+      "detalle": [
+        "Monta el rodamiento o bombín nuevo. Pon grasa solo donde indica el fabricante en la horquilla y las estrías."
+      ],
+      "estadoEscena": 7
+    },
+    {
+      "titulo": "Monta la caja",
+      "detalle": [
+        "Sube la caja derecho, alineando el eje en las estrías del disco (gira la salida de la caja en marcha si no entra). Aprieta pernos al torque."
+      ],
+      "estadoEscena": 8
+    },
+    {
+      "titulo": "Arma, purga y prueba",
+      "detalle": [
+        "Monta todo lo que sacaste, rellena aceite de caja. Purga el embrague hidráulico o regula el cable.",
+        "Prueba que todos los cambios entren y que el embrague no patine."
+      ],
+      "estadoEscena": 9
+    }
+  ],
+  "variantes": [
+    {
+      "si": {
+        "caja": "amt"
+      },
+      "nota": "Caja automatizada (AMT): el embrague lo mueve un actuador. Después del cambio hay que hacer el aprendizaje del punto de embrague con escáner, o el auto no partirá suave."
+    },
+    {
+      "si": {
+        "vehiculo": {
+          "traccion": [
+            "Trasera",
+            "Trasera o 4x4"
+          ]
+        }
+      },
+      "nota": "Tracción trasera o 4x4: la caja sale hacia atrás sacando el cardán (y la caja de transferencia en 4x4), sin tocar homocinéticas. Es más pesada: usa gata de caja."
+    },
+    {
+      "si": {
+        "combustible": "diesel"
+      },
+      "nota": "Diésel: muchos traen volante bimasa. Si está con juego excesivo o hace ruido, cámbialo junto con el kit o el embrague nuevo vibrará."
+    }
+  ]
+}

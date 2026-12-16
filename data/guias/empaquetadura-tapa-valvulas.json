@@ -1,0 +1,159 @@
+{
+  "id": "empaquetadura-tapa-valvulas",
+  "titulo": "Cambio de empaquetadura de tapa de válvulas",
+  "sistema": "motor",
+  "pieza": "Empaquetadura de tapa de válvulas",
+  "escena": "tapa-valvulas",
+  "dificultad": 2,
+  "tiempoMin": 90,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "requiere": {
+    "combustible": [
+      "bencina",
+      "diesel",
+      "hibrido"
+    ],
+    "motivos": {
+      "electrico": "Los vehículos 100 % eléctricos no tienen motor a combustión ni tapa de válvulas."
+    }
+  },
+  "resumen": "La empaquetadura de la tapa de válvulas sella la parte superior del motor. Cuando se endurece, el aceite escurre por los costados del motor, puede llenar los pozos de las bujías y gotear sobre el escape, con olor a quemado. Es un trabajo sencillo si se respeta la secuencia de apriete.",
+  "cuandoCambiar": [
+    "Aceite escurriendo por los costados de la culata.",
+    "Aceite en los pozos de las bujías (provoca fallas de encendido).",
+    "Olor a aceite quemado con el motor caliente.",
+    "Empaquetadura dura o quebradiza al revisarla."
+  ],
+  "herramientas": [
+    "Dados y extensión, llave de torque en N·m bajos",
+    "Raspador plástico y limpiador",
+    "Destornillador para mangueras y conectores"
+  ],
+  "repuestos": [
+    "Empaquetadura de tapa de válvulas (y sellos de los pozos de bujías si son aparte)",
+    "Sellador de silicona para motor, si el manual lo indica en las esquinas",
+    "Golillas o gomas de los pernos si vienen aparte"
+  ],
+  "seguridad": [
+    "Trabaja con el motor frío.",
+    "Tapa los pozos de bujías mientras la tapa está fuera para que no caiga nada.",
+    "No aprietes de más: la tapa puede ser plástica y se tuerce."
+  ],
+  "torques": [
+    {
+      "componente": "Pernos de la tapa de válvulas",
+      "valor": "según manual (bajo, muchos entre 8 y 12 N·m), en secuencia del centro hacia afuera",
+      "verificar": true
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "Mobil: cómo cambiar una empaquetadura de tapa de válvulas",
+      "url": "https://www.mobil.com/en/lubricants/for-personal-vehicles/auto-care/vehicle-maintenance/how-to-replace-a-valve-cover-gasket"
+    },
+    {
+      "titulo": "eBay Motors: guía de empaquetaduras de tapa de válvulas",
+      "url": "https://www.ebay.com/motors/diy/guide-to-valve-cover-gaskets"
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Motor frío y acceso",
+      "detalle": [
+        "Espera a que el motor esté frío. Saca la cubierta plástica del motor si tiene."
+      ],
+      "estadoEscena": 0
+    },
+    {
+      "titulo": "Saca bobinas, mangueras y conectores",
+      "detalle": [
+        "Desconecta las bobinas o cables de bujías, la manguera del PCV y los conectores que pasen sobre la tapa.",
+        "Marca lo que pueda confundirse."
+      ],
+      "estadoEscena": 1
+    },
+    {
+      "titulo": "Suelta los pernos de afuera hacia el centro",
+      "detalle": [
+        "Suelta todos los pernos un poco y luego sácalos, en orden inverso a la secuencia de apriete."
+      ],
+      "estadoEscena": 2
+    },
+    {
+      "titulo": "Levanta la tapa",
+      "detalle": [
+        "Levanta la tapa derecho hacia arriba. Si está pegada, haz palanca suave con plástico, nunca con destornillador en la junta."
+      ],
+      "estadoEscena": 3
+    },
+    {
+      "titulo": "Limpia las superficies",
+      "detalle": [
+        "Limpia culata y tapa sin rayarlas, con raspador plástico y limpiador.",
+        "Revisa si hay aceite en los pozos de bujías y límpialo."
+      ],
+      "estadoEscena": 4
+    },
+    {
+      "titulo": "Sellador en las esquinas, si corresponde",
+      "detalle": [
+        "Pon un punto de sellador en las uniones de la culata con la tapa de distribución (donde hay escalón), solo si el manual lo indica."
+      ],
+      "estadoEscena": 5
+    },
+    {
+      "titulo": "Monta la empaquetadura nueva",
+      "detalle": [
+        "Calza la empaquetadura y los sellos de los pozos en su canal, sin torcerla."
+      ],
+      "estadoEscena": 6
+    },
+    {
+      "titulo": "Monta la tapa y aprieta en secuencia",
+      "detalle": [
+        "Baja la tapa derecho, pon los pernos a mano y apriétalos al torque desde el centro hacia afuera."
+      ],
+      "estadoEscena": 7,
+      "advertencia": "Un apriete excesivo deforma la tapa y vuelve a filtrar."
+    },
+    {
+      "titulo": "Conecta todo y revisa",
+      "detalle": [
+        "Monta bobinas, mangueras y conectores. Arranca y deja calentar: revisa que no haya filtraciones."
+      ],
+      "estadoEscena": 8
+    }
+  ],
+  "variantes": [
+    {
+      "si": {
+        "combustible": "hibrido"
+      },
+      "nota": "Híbrido: el motor a bencina puede arrancar solo si el auto está en modo READY. Apaga el sistema por completo y deja la llave lejos antes de trabajar."
+    },
+    {
+      "si": {
+        "cilindros": [
+          6,
+          8
+        ]
+      },
+      "nota": "Motor V6 o V8: tiene dos tapas de válvulas, una por bancada. La de atrás puede requerir sacar el múltiple de admisión."
+    },
+    {
+      "si": {
+        "vehiculo": {
+          "marca": "Subaru"
+        }
+      },
+      "nota": "Motor bóxer: las tapas de válvulas están a los costados del motor, una por lado, y se sacan desde abajo o desde el lado de la rueda."
+    },
+    {
+      "si": {
+        "combustible": "diesel"
+      },
+      "nota": "Diésel: en muchos motores los inyectores pasan a través de la tapa. Revisa los sellos de los inyectores y no los golpees al sacar la tapa."
+    }
+  ]
+}

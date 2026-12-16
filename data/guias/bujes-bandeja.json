@@ -1,0 +1,135 @@
+{
+  "id": "bujes-bandeja",
+  "titulo": "Cambio de bujes de bandeja",
+  "sistema": "suspension",
+  "pieza": "Bujes de bandeja",
+  "escena": "esquina",
+  "dificultad": 3,
+  "tiempoMin": 120,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "excluyeSi": [
+    {
+      "si": {
+        "vehiculo": {
+          "suspensionDelantera": "eje-rigido"
+        }
+      },
+      "motivo": "Este vehículo tiene eje rígido adelante: no tiene bandejas ni rótulas como un McPherson. La dirección y el eje se revisan con el manual del modelo."
+    }
+  ],
+  "resumen": "Los bujes son las gomas que unen la bandeja con el chasis. Cuando se agrietan, la rueda se mueve al frenar o acelerar, suena y se pierde la alineación. Se pueden cambiar solo los bujes con prensa, o cambiar la bandeja completa con bujes y rótula nuevos, que suele ser más rápido.",
+  "cuandoCambiar": [
+    "Gomas agrietadas o separadas del metal.",
+    "Golpe al frenar o al pasar de marcha atrás a primera.",
+    "El auto se va de lado al frenar.",
+    "Volante que vibra al frenar fuerte, sin problema de discos."
+  ],
+  "herramientas": [
+    "Gata, caballetes y llave de ruedas",
+    "Separador de rótulas",
+    "Prensa hidráulica o extractor de bujes, si cambias solo los bujes",
+    "Llaves y dados, llave de torque",
+    "Barra de palanca"
+  ],
+  "repuestos": [
+    "Bujes de bandeja, o bandeja completa con bujes y rótula",
+    "Pernos o tuercas nuevos si el manual lo indica"
+  ],
+  "seguridad": [
+    "El torque final de los pernos de los bujes se da con el auto en el suelo, no con la rueda colgando.",
+    "Después del cambio hay que alinear."
+  ],
+  "torques": [
+    {
+      "componente": "Pernos de los bujes de bandeja al chasis",
+      "valor": "según manual, con el peso del auto en el suelo",
+      "verificar": true
+    },
+    {
+      "componente": "Tuerca de la rótula",
+      "valor": "según manual",
+      "verificar": true
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "NAPA Know How: cómo cambiar un buje de bandeja",
+      "url": "https://knowhow.napaonline.com/replace-control-arm-bushing/"
+    },
+    {
+      "titulo": "Autodoc: cómo cambiar una bandeja",
+      "url": "https://club.autodoc.co.uk/pdf-manuals/club/new/universal/control-arm/pdf/EN-how-to-change-control-arm-on-a-car-replacement-tutorial.pdf"
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Saca la rueda",
+      "detalle": [
+        "Levanta con caballetes en el chasis y saca la rueda."
+      ],
+      "estadoEscena": 1
+    },
+    {
+      "titulo": "Revisa los bujes",
+      "detalle": [
+        "Haz palanca suave entre la bandeja y el chasis: si la goma se mueve mucho o está agrietada, hay que cambiarla."
+      ],
+      "estadoEscena": 18
+    },
+    {
+      "titulo": "Suelta la rótula de la mangueta",
+      "detalle": [
+        "Saca la tuerca y separa la rótula de la mangueta."
+      ],
+      "estadoEscena": 12
+    },
+    {
+      "titulo": "Saca los pernos de los bujes y la bandeja",
+      "detalle": [
+        "Saca los pernos que unen la bandeja al chasis y retira la bandeja."
+      ],
+      "estadoEscena": 19
+    },
+    {
+      "titulo": "Cambia los bujes o la bandeja",
+      "detalle": [
+        "Con prensa: saca los bujes viejos y mete los nuevos derecho, en la posición correcta.",
+        "O monta una bandeja nueva completa."
+      ],
+      "estadoEscena": 19
+    },
+    {
+      "titulo": "Monta la bandeja sin dar el torque final",
+      "detalle": [
+        "Pon la bandeja y los pernos de los bujes sin apretar del todo. Une la rótula y apriétala al torque."
+      ],
+      "estadoEscena": 20
+    },
+    {
+      "titulo": "Torque final con el auto en el suelo",
+      "detalle": [
+        "Monta la rueda y baja el auto. Con el peso en el suelo, aprieta los pernos de los bujes al torque."
+      ],
+      "estadoEscena": 21,
+      "advertencia": "Si aprietas con la rueda colgando, el buje queda torcido y se rompe pronto."
+    },
+    {
+      "titulo": "Alinea",
+      "detalle": [
+        "Lleva el auto a alinear."
+      ],
+      "estadoEscena": 23
+    }
+  ],
+  "variantes": [
+    {
+      "si": {
+        "vehiculo": {
+          "suspensionDelantera": "doble-horquilla"
+        }
+      },
+      "nota": "Doble horquilla: hay bandeja superior e inferior, cada una con sus bujes. En camionetas, los pernos de la bandeja inferior suelen tener excéntricas de alineación: marca su posición antes de soltarlos."
+    }
+  ]
+}

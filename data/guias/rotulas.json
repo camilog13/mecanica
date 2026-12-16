@@ -1,0 +1,131 @@
+{
+  "id": "rotulas",
+  "titulo": "Cambio de rótulas de suspensión",
+  "sistema": "suspension",
+  "pieza": "Rótulas",
+  "escena": "esquina",
+  "dificultad": 2,
+  "tiempoMin": 90,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "excluyeSi": [
+    {
+      "si": {
+        "vehiculo": {
+          "suspensionDelantera": "eje-rigido"
+        }
+      },
+      "motivo": "Este vehículo tiene eje rígido adelante: no tiene bandejas ni rótulas como un McPherson. La dirección y el eje se revisan con el manual del modelo."
+    }
+  ],
+  "resumen": "La rótula une la bandeja con la mangueta y deja que la rueda suba, baje y gire. Cuando se gasta tiene juego, suena al pasar baches y la dirección se vuelve imprecisa. Si se suelta, la rueda se desarma: es una pieza de seguridad. En muchos autos la rótula viene integrada en la bandeja y se cambia la bandeja completa.",
+  "cuandoCambiar": [
+    "Juego al mover la rueda de arriba hacia abajo con el auto levantado.",
+    "Golpeteo al pasar baches o lomos de toro.",
+    "Guardapolvo roto con grasa afuera.",
+    "Desgaste irregular del borde de los neumáticos."
+  ],
+  "herramientas": [
+    "Gata, caballetes y llave de ruedas",
+    "Separador de rótulas (horquilla o extractor)",
+    "Llaves y dados, llave de torque",
+    "Barra de palanca"
+  ],
+  "repuestos": [
+    "Rótula del lado correcto, o bandeja con rótula integrada",
+    "Tuerca autoblocante y chaveta nuevas"
+  ],
+  "seguridad": [
+    "Nunca reutilices tuercas autoblocantes ni chavetas.",
+    "Al soltar la rótula, la bandeja puede saltar: mantén las manos fuera.",
+    "Después de cambiarla, hay que alinear."
+  ],
+  "torques": [
+    {
+      "componente": "Tuerca del perno de la rótula",
+      "valor": "según manual",
+      "verificar": true
+    },
+    {
+      "componente": "Pernos de la rótula a la bandeja (si va apernada)",
+      "valor": "según manual",
+      "verificar": true
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "O'Reilly: cómo cambiar rótulas",
+      "url": "https://www.oreillyauto.com/how-to-hub/suspension-and-steering/ball-joint-replacement"
+    },
+    {
+      "titulo": "eBay Motors: cómo cambiar rótulas",
+      "url": "https://www.ebay.com/motors/diy/how-to-replace-ball-joints"
+    },
+    {
+      "titulo": "Delphi: consejos para cambiar piezas de suspensión y dirección",
+      "url": "https://www.delphiautoparts.com/apac/mom/how-to/article/steering-and-suspension-replacement-tips"
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Revisa el juego con la rueda en el aire",
+      "detalle": [
+        "Levanta con caballetes. Toma la rueda arriba y abajo y muévela: si hay juego, mira si viene de la rótula."
+      ],
+      "estadoEscena": 0
+    },
+    {
+      "titulo": "Saca la rueda",
+      "detalle": [
+        "Saca la rueda para tener acceso a la mangueta."
+      ],
+      "estadoEscena": 1
+    },
+    {
+      "titulo": "Suelta la tuerca de la rótula",
+      "detalle": [
+        "Saca la chaveta y suelta la tuerca del perno de la rótula, dejándola puesta unas vueltas."
+      ],
+      "estadoEscena": 11
+    },
+    {
+      "titulo": "Separa la rótula de la mangueta",
+      "detalle": [
+        "Usa el separador para soltar el cono. Baja la bandeja con la barra de palanca."
+      ],
+      "estadoEscena": 12,
+      "advertencia": "La bandeja puede saltar al soltarse: manos fuera."
+    },
+    {
+      "titulo": "Saca la rótula o la bandeja",
+      "detalle": [
+        "Si la rótula va apernada o remachada, sácala de la bandeja. Si es integrada, saca la bandeja completa."
+      ],
+      "estadoEscena": 19
+    },
+    {
+      "titulo": "Monta la nueva",
+      "detalle": [
+        "Monta la rótula, mete el perno en la mangueta y pon la tuerca nueva al torque, con chaveta."
+      ],
+      "estadoEscena": 20
+    },
+    {
+      "titulo": "Rueda, torque y alineación",
+      "detalle": [
+        "Monta la rueda y aprieta al torque. Lleva el auto a alinear."
+      ],
+      "estadoEscena": 23
+    }
+  ],
+  "variantes": [
+    {
+      "si": {
+        "vehiculo": {
+          "suspensionDelantera": "doble-horquilla"
+        }
+      },
+      "nota": "Doble horquilla: hay rótula superior e inferior. En camionetas, la bandeja inferior suele soportar el peso del espiral: sostén la bandeja con gata antes de soltar la rótula inferior."
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "id": "alternador",
+  "titulo": "Cambio de alternador",
+  "sistema": "electrico",
+  "pieza": "Alternador",
+  "escena": "electrico",
+  "dificultad": 2,
+  "tiempoMin": 90,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "requiere": {
+    "combustible": [
+      "bencina",
+      "diesel"
+    ],
+    "motivos": {
+      "hibrido": "Los híbridos de este catálogo no tienen alternador convencional: el motor-generador del sistema híbrido hace ese trabajo. Es un componente de alto voltaje que se atiende con el manual de servicio.",
+      "electrico": "Los vehículos 100 % eléctricos no tienen alternador: la batería de 12 V se carga con un convertidor DC-DC."
+    }
+  },
+  "resumen": "El alternador carga la batería y alimenta el auto con el motor en marcha. Cuando falla, la batería se descarga aunque sea nueva y se enciende la luz de carga. Antes de cambiarlo, confirma con un multímetro que el problema es el alternador y no la batería, la correa o un cable.",
+  "cuandoCambiar": [
+    "Luz de batería encendida con el motor en marcha.",
+    "Voltaje con el motor en marcha menor a 13,5 V o mayor a 15 V.",
+    "Batería que se descarga una y otra vez.",
+    "Ruido de rodamiento en el alternador."
+  ],
+  "herramientas": [
+    "Multímetro",
+    "Llaves y dados, llave de torque",
+    "Barra o llave para el tensor de la correa",
+    "Foto del recorrido de la correa"
+  ],
+  "repuestos": [
+    "Alternador del mismo amperaje y conexiones",
+    "Correa de accesorios si está gastada"
+  ],
+  "seguridad": [
+    "Desconecta el negativo de la batería antes de tocar el cable grueso del alternador: tiene corriente siempre.",
+    "Saca anillos y relojes."
+  ],
+  "torques": [
+    {
+      "componente": "Pernos de fijación del alternador",
+      "valor": "según manual (muchos entre 40 y 55 N·m)",
+      "verificar": true
+    },
+    {
+      "componente": "Tuerca del cable B+",
+      "valor": "según manual (bajo, muchos entre 8 y 15 N·m)",
+      "verificar": true
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "O'Reilly: cómo cambiar el alternador",
+      "url": "https://www.oreillyauto.com/how-to-hub/how-to-replace-alternator"
+    },
+    {
+      "titulo": "Vehicle Service Pros: probar y cambiar motores de partida y alternadores",
+      "url": "https://vehicleservicepros.com/service-repair/the-garage/blogs/blog/55336484/back-to-basics-testing-replacing-starters-and-alternators"
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Confirma la falla con el multímetro",
+      "detalle": [
+        "Con el motor apagado la batería debe marcar unos 12,6 V. Con el motor en marcha, entre 13,8 y 14,7 V aprox.",
+        "Si el voltaje en marcha no sube, revisa correa y conexiones antes de condenar el alternador."
+      ],
+      "estadoEscena": 9
+    },
+    {
+      "titulo": "Desconecta la batería",
+      "detalle": [
+        "Saca primero el borne negativo y aíslalo."
+      ],
+      "estadoEscena": 0
+    },
+    {
+      "titulo": "Saca la correa del alternador",
+      "detalle": [
+        "Toma una foto del recorrido. Destensa el tensor y saca la correa de la polea del alternador."
+      ],
+      "estadoEscena": 2
+    },
+    {
+      "titulo": "Desconecta los cables",
+      "detalle": [
+        "Saca la tuerca del cable grueso (B+) y el conector del regulador."
+      ],
+      "estadoEscena": 3
+    },
+    {
+      "titulo": "Saca los pernos y el alternador",
+      "detalle": [
+        "Saca los pernos de fijación y retira el alternador. Compara con el nuevo: polea, conector y orejas deben coincidir."
+      ],
+      "estadoEscena": 4
+    },
+    {
+      "titulo": "Monta el alternador nuevo",
+      "detalle": [
+        "Pon pernos y aprieta al torque. Conecta el conector y el cable B+ con su capuchón."
+      ],
+      "estadoEscena": 8
+    },
+    {
+      "titulo": "Pon la correa y conecta la batería",
+      "detalle": [
+        "Monta la correa según la foto y suelta el tensor. Conecta el negativo."
+      ],
+      "estadoEscena": 8
+    },
+    {
+      "titulo": "Mide la carga",
+      "detalle": [
+        "Arranca y mide el voltaje en la batería: debe estar entre 13,8 y 14,7 V aprox. Prende luces y aire: no debe caer bajo 13,5 V."
+      ],
+      "estadoEscena": 9
+    }
+  ],
+  "variantes": [
+    {
+      "si": {
+        "combustible": "diesel"
+      },
+      "nota": "Diésel: algunos alternadores traen la bomba de vacío del freno montada atrás. Al cambiarlo, traspasa la bomba o compra el alternador con ella, y revisa su manguera de aceite."
+    },
+    {
+      "si": {
+        "vehiculo": {
+          "marca": [
+            "Volkswagen",
+            "Audi",
+            "BMW",
+            "Mercedes-Benz",
+            "Volvo",
+            "Land Rover",
+            "Porsche",
+            "MINI"
+          ]
+        }
+      },
+      "nota": "Muchos autos europeos tienen batería registrada en el computador y alternador con comunicación LIN: si el alternador no carga, revisa la codificación con escáner."
+    }
+  ]
+}

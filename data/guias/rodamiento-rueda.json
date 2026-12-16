@@ -1,0 +1,143 @@
+{
+  "id": "rodamiento-rueda",
+  "titulo": "Cambio de rodamiento de rueda",
+  "sistema": "suspension",
+  "pieza": "Rodamiento de rueda",
+  "escena": "esquina",
+  "dificultad": 3,
+  "tiempoMin": 120,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "resumen": "El rodamiento deja girar la rueda sobre la mangueta. Gastado, hace un zumbido que sube con la velocidad y cambia al doblar. Hay dos tipos: maza completa apernada (se cambia entera, con herramientas comunes) o rodamiento prensado en la mangueta (necesita prensa).",
+  "cuandoCambiar": [
+    "Zumbido o rugido que aumenta con la velocidad y cambia al doblar a un lado u otro.",
+    "Juego en la rueda que no viene de rótulas ni terminales.",
+    "Luz de ABS encendida en algunos autos con sensor en el rodamiento."
+  ],
+  "herramientas": [
+    "Gata, caballetes y llave de ruedas",
+    "Dado grande para la tuerca de la homocinética",
+    "Llaves y dados, llave de torque",
+    "Prensa hidráulica y juego de bujes si el rodamiento va prensado",
+    "Martillo de goma"
+  ],
+  "repuestos": [
+    "Maza con rodamiento, o rodamiento y seguro (circlip)",
+    "Tuerca de la homocinética nueva (muchas son de un solo uso)"
+  ],
+  "seguridad": [
+    "La tuerca de la homocinética se suelta con el auto en el suelo y frenado.",
+    "No golpees el rodamiento nuevo por la pista interior: se daña.",
+    "Si el rodamiento tiene anillo magnético para el ABS, debe quedar hacia el sensor."
+  ],
+  "torques": [
+    {
+      "componente": "Tuerca de la homocinética",
+      "valor": "según manual (alto, muchas entre 200 y 300 N·m)",
+      "verificar": true
+    },
+    {
+      "componente": "Pernos de la maza a la mangueta",
+      "valor": "según manual",
+      "verificar": true
+    },
+    {
+      "componente": "Pernos del soporte del cáliper",
+      "valor": "según manual",
+      "verificar": true
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "NSK: cómo cambiar un rodamiento de rueda",
+      "url": "https://nsk.com/eu-en/products/automotive/automotive-aftermarket/wheel-bearing-replacement/how-to-replace-a-wheel-bearing"
+    },
+    {
+      "titulo": "O'Reilly: cómo cambiar una maza",
+      "url": "https://oreillyauto.com/how-to-hub/how-to-replace-a-hub-assembly"
+    },
+    {
+      "titulo": "Timken: cómo sacar una maza con rodamiento y la mangueta",
+      "url": "https://www.timken.com/wp-content/uploads/2017/08/LV9-Removing-a-Hub-Unit-Bearing-Assembly-and-Steering-Knuckle.pdf"
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Confirma qué rodamiento suena",
+      "detalle": [
+        "Maneja y dobla suave a cada lado: si el ruido baja al cargar un lado, el rodamiento malo suele ser el del lado contrario.",
+        "Con el auto levantado, gira la rueda y busca juego o aspereza."
+      ],
+      "estadoEscena": 0
+    },
+    {
+      "titulo": "Suelta la tuerca de la homocinética",
+      "detalle": [
+        "Con el auto en el suelo y frenado, saca el tapón y suelta la tuerca central."
+      ],
+      "estadoEscena": 13
+    },
+    {
+      "titulo": "Saca rueda, cáliper y disco",
+      "detalle": [
+        "Levanta, saca la rueda, cuelga el cáliper con alambre y saca el disco."
+      ],
+      "estadoEscena": 8
+    },
+    {
+      "titulo": "Saca el sensor ABS",
+      "detalle": [
+        "Saca el sensor del rodamiento o de la mangueta para no dañarlo."
+      ],
+      "estadoEscena": 24
+    },
+    {
+      "titulo": "Saca la maza o la mangueta",
+      "detalle": [
+        "Maza apernada: saca los pernos por detrás y retírala.",
+        "Rodamiento prensado: saca la mangueta (terminal, rótula, homocinética) y llévala a la prensa."
+      ],
+      "estadoEscena": 16
+    },
+    {
+      "titulo": "Cambia el rodamiento",
+      "detalle": [
+        "Prensa el rodamiento viejo hacia afuera y el nuevo hacia adentro, empujando solo por la pista exterior. Pon el seguro."
+      ],
+      "estadoEscena": 17,
+      "advertencia": "Empujar por la pista interior daña el rodamiento nuevo."
+    },
+    {
+      "titulo": "Arma todo",
+      "detalle": [
+        "Monta maza o mangueta, sensor ABS, disco y cáliper. Aprieta al torque."
+      ],
+      "estadoEscena": 20
+    },
+    {
+      "titulo": "Tuerca central y prueba",
+      "detalle": [
+        "Monta la rueda, baja el auto y aprieta la tuerca nueva al torque. Prueba: el ruido debe desaparecer."
+      ],
+      "estadoEscena": 21
+    }
+  ],
+  "variantes": [
+    {
+      "si": {
+        "vehiculo": {
+          "traccion": "Trasera"
+        }
+      },
+      "nota": "Tracción trasera: adelante no hay homocinética; el rodamiento delantero suele venir en una maza con tuerca y chaveta o apernada. Atrás, en ejes rígidos, el rodamiento va en el palier."
+    },
+    {
+      "si": {
+        "vehiculo": {
+          "carroceria": "pickup"
+        }
+      },
+      "nota": "Camioneta: atrás el rodamiento va en el palier del eje rígido y se cambia sacando el palier. Adelante, en 4x4, hay que soltar el cubo de rueda libre si tiene."
+    }
+  ]
+}

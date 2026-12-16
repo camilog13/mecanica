@@ -1,0 +1,111 @@
+{
+  "id": "fuelle-homocinetica",
+  "titulo": "Cambio de fuelle de homocinética",
+  "sistema": "transmision",
+  "pieza": "Fuelle de homocinética",
+  "escena": "esquina",
+  "dificultad": 2,
+  "tiempoMin": 120,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "resumen": "El fuelle es la goma que protege la grasa de la homocinética. Si se cambia a tiempo, apenas se rompe, la junta se salva. Si ya suena, el polvo la gastó y conviene cambiar el semieje completo.",
+  "cuandoCambiar": [
+    "Fuelle rajado o con grasa salpicada en la rueda o el pasarrueda.",
+    "Abrazadera suelta.",
+    "Al revisar el auto en elevador: cualquier grieta en los pliegues."
+  ],
+  "herramientas": [
+    "Lo mismo que para sacar la homocinética",
+    "Alicate para abrazaderas de oreja",
+    "Prensa o martillo de bronce para separar la junta del eje",
+    "Paños y limpiador"
+  ],
+  "repuestos": [
+    "Kit de fuelle: fuelle, abrazaderas y grasa especial para homocinética",
+    "Seguro (circlip) nuevo de la junta"
+  ],
+  "seguridad": [
+    "Usa solo la grasa que trae el kit: una grasa común se derrite y la junta se gasta.",
+    "Si la grasa vieja tiene arena o la junta tiene juego, cambia el semieje."
+  ],
+  "torques": [
+    {
+      "componente": "Tuerca central de la homocinética",
+      "valor": "según manual",
+      "verificar": true
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "Autodoc: cómo cambiar un fuelle de homocinética",
+      "url": "https://club.autodoc.co.uk/manuals/universal-how-to-change-cv-boot-on-a-car-replacement-tutorial-34135"
+    },
+    {
+      "titulo": "YourMechanic: cómo cambiar un fuelle de homocinética",
+      "url": "https://www.yourmechanic.com/article/how-to-replace-a-cv-boot-by-jose-guzman"
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Revisa el fuelle y la junta",
+      "detalle": [
+        "Gira la dirección a tope y mira todos los pliegues. Si la junta ya suena, mejor cambia el semieje."
+      ],
+      "estadoEscena": 15
+    },
+    {
+      "titulo": "Saca el semieje",
+      "detalle": [
+        "Sigue los pasos de la guía de homocinética para sacar el semieje."
+      ],
+      "estadoEscena": 14
+    },
+    {
+      "titulo": "Corta abrazaderas y fuelle viejo",
+      "detalle": [
+        "Corta las abrazaderas y el fuelle. Limpia la grasa vieja."
+      ],
+      "estadoEscena": 15
+    },
+    {
+      "titulo": "Separa la junta del eje",
+      "detalle": [
+        "Abre el seguro y saca la junta del eje con golpes secos de martillo de bronce en la pista interior."
+      ],
+      "estadoEscena": 15
+    },
+    {
+      "titulo": "Limpia y engrasa",
+      "detalle": [
+        "Limpia la junta con limpiador, revisa que no tenga picaduras y llénala con la grasa del kit."
+      ],
+      "estadoEscena": 15
+    },
+    {
+      "titulo": "Monta el fuelle nuevo",
+      "detalle": [
+        "Pasa la abrazadera chica y el fuelle por el eje, mete la junta hasta que calce el seguro nuevo.",
+        "Pon el resto de la grasa en el fuelle, ubícalo en sus canales y aprieta las abrazaderas."
+      ],
+      "estadoEscena": 15,
+      "consejo": "Antes de cerrar la abrazadera grande, levanta el labio del fuelle con un destornillador sin filo para que salga el aire."
+    },
+    {
+      "titulo": "Monta el semieje",
+      "detalle": [
+        "Vuelve a montar el semieje como en la guía de homocinética y aprieta la tuerca central al torque."
+      ],
+      "estadoEscena": 21
+    }
+  ],
+  "variantes": [
+    {
+      "si": {
+        "vehiculo": {
+          "traccion": "Trasera"
+        }
+      },
+      "nota": "Tracción trasera: adelante no hay homocinéticas. Este trabajo aplica a los palieres traseros si tienen suspensión independiente."
+    }
+  ]
+}

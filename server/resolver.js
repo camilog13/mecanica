@@ -13,7 +13,7 @@
 //  - textos con marcadores {{ruta|texto alternativo}} que se completan con la ficha del motor,
 //    por ejemplo {{cilindros}} o {{aceite.litrosConFiltro|la cantidad indicada en el manual}}.
 
-const CAMPOS_MOTOR = ['combustible', 'cilindros'];
+const CAMPOS_MOTOR = ['combustible', 'cilindros', 'distribucion'];
 const NOMBRE_COMBUSTIBLE = { bencina: 'bencina', diesel: 'diésel', hibrido: 'híbrido', electrico: 'eléctrico' };
 const combustibles = (lista) => lista.map((c) => NOMBRE_COMBUSTIBLE[c] || c).join(' o ');
 const NOMBRE_CAJA = {

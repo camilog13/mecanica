@@ -1,0 +1,112 @@
+{
+  "id": "sensor-abs",
+  "titulo": "Cambio de sensor ABS (sensor de velocidad de rueda)",
+  "sistema": "electrico",
+  "pieza": "Sensor ABS",
+  "escena": "esquina",
+  "dificultad": 1,
+  "tiempoMin": 45,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "resumen": "Cada rueda tiene un sensor que mide su velocidad para el ABS, el control de tracción y a veces el velocímetro. Cuando falla uno, se encienden las luces de ABS y control de estabilidad. El código del escáner dice qué rueda es.",
+  "cuandoCambiar": [
+    "Luz de ABS o de control de estabilidad encendida con código de sensor de rueda (por ejemplo C0035 a C0050).",
+    "ABS que actúa a baja velocidad sin motivo.",
+    "Cable del sensor cortado o roído."
+  ],
+  "herramientas": [
+    "Escáner con lectura de ABS",
+    "Dados, Torx o Allen según el sensor",
+    "Penetrante",
+    "Gata y caballetes",
+    "Multímetro (opcional, para medir el sensor)"
+  ],
+  "repuestos": [
+    "Sensor ABS de la rueda exacta (delantero o trasero, izquierdo o derecho)",
+    "Grasa dieléctrica para el conector"
+  ],
+  "seguridad": [
+    "No hagas palanca contra el anillo dentado: se daña y el sensor nuevo tampoco leerá.",
+    "Pasa el cable por todos sus clips, lejos del disco y del escape."
+  ],
+  "torques": [
+    {
+      "componente": "Perno del sensor ABS",
+      "valor": "según manual (bajo, muchos entre 7 y 10 N·m)",
+      "verificar": true
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "Delphi: cómo cambiar un sensor ABS",
+      "url": "https://www.delphiautoparts.com/apac/mom/how-to/article/how-to-replace-an-abs-sensor"
+    },
+    {
+      "titulo": "2CarPros: cambio de sensor de velocidad de rueda",
+      "url": "https://2carpros.com/articles/how-to-replace-an-abs-wheel-speed-sensor/"
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Confirma la rueda con el escáner",
+      "detalle": [
+        "Lee el código de ABS: indica la rueda. Mira los datos en vivo: el sensor malo marca 0 o salta mientras los otros marcan la velocidad."
+      ],
+      "estadoEscena": 0
+    },
+    {
+      "titulo": "Saca la rueda",
+      "detalle": [
+        "Levanta con caballetes y saca la rueda para tener acceso."
+      ],
+      "estadoEscena": 1
+    },
+    {
+      "titulo": "Sigue el cable hasta el conector",
+      "detalle": [
+        "Sigue el cable del sensor desde la mangueta hasta el conector en el pasarrueda o el chasis. Suelta los clips."
+      ],
+      "estadoEscena": 6
+    },
+    {
+      "titulo": "Saca el perno y el sensor",
+      "detalle": [
+        "Pon penetrante, saca el perno y gira el sensor suavemente mientras tiras. Si está pegado por óxido, no lo fuerces contra el anillo."
+      ],
+      "estadoEscena": 7
+    },
+    {
+      "titulo": "Limpia el alojamiento",
+      "detalle": [
+        "Limpia el óxido del agujero con lija fina enrollada. Revisa el anillo dentado: no debe tener dientes rotos ni suciedad."
+      ],
+      "estadoEscena": 7
+    },
+    {
+      "titulo": "Monta el sensor nuevo",
+      "detalle": [
+        "Pon el sensor, aprieta el perno al torque y pasa el cable por todos sus clips como el original.",
+        "Conecta con un poco de grasa dieléctrica."
+      ],
+      "estadoEscena": 20
+    },
+    {
+      "titulo": "Borra y prueba",
+      "detalle": [
+        "Monta la rueda y borra los códigos. Maneja sobre 20 km/h: la luz debe apagarse."
+      ],
+      "estadoEscena": 23
+    }
+  ],
+  "variantes": [
+    {
+      "si": {
+        "combustible": [
+          "hibrido",
+          "electrico"
+        ]
+      },
+      "nota": "Híbrido o eléctrico: muchos tienen un sistema de freno con bomba eléctrica que puede activarse solo al abrir la puerta o pisar el pedal. Antes de tocar los frenos, revisa en el manual cómo dejarlo en modo mantenimiento."
+    }
+  ]
+}

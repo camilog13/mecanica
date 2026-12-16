@@ -1,0 +1,190 @@
+{
+  "id": "correa-distribucion",
+  "titulo": "Cambio de correa de distribución",
+  "sistema": "motor",
+  "pieza": "Correa de distribución",
+  "escena": "distribucion",
+  "dificultad": 3,
+  "tiempoMin": 240,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "requiere": {
+    "combustible": [
+      "bencina",
+      "diesel",
+      "hibrido"
+    ],
+    "motivos": {
+      "electrico": "Los vehículos 100 % eléctricos no tienen motor a combustión ni sistema de distribución."
+    }
+  },
+  "excluyeSi": [
+    {
+      "si": {
+        "distribucion": "cadena"
+      },
+      "motivo": "El {{motor|motor}} tiene cadena de distribución, no correa. Revisa la guía del kit de cadena."
+    }
+  ],
+  "alternativas": [
+    "cadena-distribucion"
+  ],
+  "resumen": "La correa de distribución sincroniza el cigüeñal con los árboles de levas. Si se corta, en la mayoría de los motores modernos los pistones chocan con las válvulas y el daño es grave. Se cambia por kilometraje o tiempo aunque se vea bien, junto con tensor, polea loca y, muy a menudo, la bomba de agua. Es un trabajo de precisión: las marcas de sincronización deben quedar exactas.",
+  "cuandoCambiar": [
+    "Según el plan del fabricante: muchos motores entre 60.000 y 120.000 km, o cada 5 a 7 años aunque no se llegue al kilometraje.",
+    "Correa con grietas, dientes gastados, aceite o refrigerante encima.",
+    "Ruido de rodamiento en el tensor o la polea loca.",
+    "Al cambiar una bomba de agua que va detrás de la correa."
+  ],
+  "herramientas": [
+    "Juego de dados y llaves, con llave de torque",
+    "Herramientas de bloqueo o calado específicas del motor",
+    "Extractor o retén para la polea del cigüeñal",
+    "Gata para sostener el motor si hay que sacar un soporte",
+    "Manual de servicio con el procedimiento y torques del motor"
+  ],
+  "repuestos": [
+    "Kit de distribución: correa, tensor y polea loca",
+    "Bomba de agua y empaquetadura si va movida por la correa",
+    "Perno de la polea del cigüeñal nuevo si es de un solo uso",
+    "Refrigerante si se cambia la bomba",
+    "Correa de accesorios si está gastada"
+  ],
+  "seguridad": [
+    "Desconecta el negativo de la batería.",
+    "Nunca gires los árboles de levas o el cigüeñal por separado sin la correa puesta: las válvulas pueden chocar.",
+    "Gira el motor solo en su sentido normal y a mano, nunca con el motor de partida.",
+    "Si no tienes las herramientas de calado del motor, no hagas este trabajo."
+  ],
+  "torques": [
+    {
+      "componente": "Perno de la polea del cigüeñal",
+      "valor": "según manual (a menudo con ángulo adicional)",
+      "verificar": true
+    },
+    {
+      "componente": "Tensor de la correa",
+      "valor": "según manual",
+      "verificar": true
+    },
+    {
+      "componente": "Pernos de la bomba de agua",
+      "valor": "según manual (bajo)",
+      "verificar": true
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "Gates: cómo cambiar correas y tensores de distribución",
+      "url": "https://www.gatestechzone.com/en/installation/belts-and-kits/timing-belts"
+    },
+    {
+      "titulo": "YourMechanic: cómo cambiar una correa de distribución",
+      "url": "https://www.yourmechanic.com/article/how-to-replace-a-timing-belt-by-robert-tomashek"
+    },
+    {
+      "titulo": "Brake & Front End: método confiable para cambiar correas de distribución",
+      "url": "https://www.brakeandfrontend.com/timing-belt-replacement-tried-and-true-repair-method-works-every-time/"
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Prepara el motor y el acceso",
+      "detalle": [
+        "Motor frío, negativo de batería desconectado.",
+        "Saca la correa de accesorios, la tapa de distribución y lo que estorbe (soporte de motor, depósito, poleas), según el manual."
+      ],
+      "estadoEscena": 0
+    },
+    {
+      "titulo": "Lleva el cilindro 1 a punto muerto superior",
+      "detalle": [
+        "Gira el cigüeñal a mano, en su sentido normal, hasta que la marca de la polea quede en la marca de la tapa o el bloque.",
+        "Confirma que las marcas de los árboles de levas también calcen. Si no, da una vuelta más al cigüeñal."
+      ],
+      "estadoEscena": 2
+    },
+    {
+      "titulo": "Bloquea y marca todo",
+      "detalle": [
+        "Pon las herramientas de calado en cigüeñal y levas.",
+        "Marca con pintura la correa vieja y los piñones: te sirve para comparar."
+      ],
+      "estadoEscena": 4,
+      "consejo": "Toma fotos de cada marca antes de soltar nada."
+    },
+    {
+      "titulo": "Suelta el tensor y saca la correa",
+      "detalle": [
+        "Afloja el tensor y saca la correa sin mover los piñones.",
+        "Saca tensor y polea loca."
+      ],
+      "estadoEscena": 6
+    },
+    {
+      "titulo": "Revisa o cambia la bomba de agua",
+      "detalle": [
+        "Si la bomba va detrás de la correa, cámbiala ahora: es casi el mismo trabajo.",
+        "Limpia la superficie y monta con empaquetadura nueva."
+      ],
+      "estadoEscena": 8
+    },
+    {
+      "titulo": "Monta tensor, polea y correa nueva",
+      "detalle": [
+        "Pon el tensor y la polea loca nuevos.",
+        "Monta la correa empezando por el cigüeñal y siguiendo el sentido de giro, dejando el lado tenso sin holgura.",
+        "Las flechas de la correa deben apuntar en el sentido de giro."
+      ],
+      "estadoEscena": 9
+    },
+    {
+      "titulo": "Tensa según el manual",
+      "detalle": [
+        "Ajusta el tensor hasta que el indicador quede en su ventana y aprieta al torque.",
+        "Saca las herramientas de calado."
+      ],
+      "estadoEscena": 10
+    },
+    {
+      "titulo": "Gira dos vueltas y comprueba las marcas",
+      "detalle": [
+        "Gira el cigüeñal a mano dos vueltas completas en su sentido.",
+        "Las marcas deben volver a calzar exactas y las herramientas de calado deben entrar sin forzar. Si no, desarma y corrige."
+      ],
+      "estadoEscena": 11,
+      "advertencia": "Si sientes un tope duro al girar, detente: puede haber contacto entre válvulas y pistones."
+    },
+    {
+      "titulo": "Arma y prueba",
+      "detalle": [
+        "Monta tapas, soporte, poleas y correa de accesorios. Aprieta el perno del cigüeñal al torque y ángulo.",
+        "Rellena refrigerante si sacaste la bomba. Conecta la batería, enciende y escucha que no haya ruidos."
+      ],
+      "estadoEscena": 12
+    }
+  ],
+  "variantes": [
+    {
+      "si": {
+        "combustible": "hibrido"
+      },
+      "nota": "Híbrido: el motor a bencina puede arrancar solo si el auto está en modo READY. Apaga el sistema por completo y deja la llave lejos antes de trabajar."
+    },
+    {
+      "si": {
+        "cilindros": [
+          6,
+          8
+        ]
+      },
+      "nota": "Motor V6: la correa mueve los árboles de levas de las dos bancadas. Hay más marcas que alinear y más herramientas de calado."
+    },
+    {
+      "si": {
+        "combustible": "diesel"
+      },
+      "nota": "Diésel: además de las levas, la correa puede mover la bomba de inyección. Su piñón también tiene marca o pasador de calado, y un error deja el motor sin arrancar o humeando."
+    }
+  ]
+}

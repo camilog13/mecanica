@@ -1,0 +1,128 @@
+{
+  "id": "motor-partida",
+  "titulo": "Cambio de motor de partida",
+  "sistema": "electrico",
+  "pieza": "Motor de partida",
+  "escena": "electrico",
+  "dificultad": 2,
+  "tiempoMin": 90,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "requiere": {
+    "combustible": [
+      "bencina",
+      "diesel"
+    ],
+    "motivos": {
+      "hibrido": "Los híbridos de este catálogo no tienen motor de partida convencional: el motor-generador del sistema híbrido hace ese trabajo. Es un componente de alto voltaje que se atiende con el manual de servicio.",
+      "electrico": "Los vehículos 100 % eléctricos no tienen motor de partida: la batería de 12 V se carga con un convertidor DC-DC."
+    }
+  },
+  "resumen": "El motor de partida hace girar el motor al dar contacto. Cuando falla, se escucha un clic sin giro, un giro lento o un chirrido metálico. Va atornillado entre el motor y la caja, normalmente por abajo. Antes de cambiarlo, descarta la batería y los cables.",
+  "cuandoCambiar": [
+    "Un clic fuerte al dar contacto y el motor no gira, con la batería cargada.",
+    "Giro lento aunque la batería esté bien.",
+    "Chirrido o golpeteo metálico al arrancar.",
+    "El motor de partida sigue girando después de soltar la llave."
+  ],
+  "herramientas": [
+    "Multímetro",
+    "Dados con extensiones largas y rótula",
+    "Gata y caballetes",
+    "Llave de torque"
+  ],
+  "repuestos": [
+    "Motor de partida para la caja de tu versión (manual y automática pueden ser distintos)"
+  ],
+  "seguridad": [
+    "Desconecta el negativo de la batería: el cable grueso del motor de partida tiene corriente siempre.",
+    "Sostén el motor de partida al sacar el último perno: pesa más de lo que parece."
+  ],
+  "torques": [
+    {
+      "componente": "Pernos de fijación del motor de partida",
+      "valor": "según manual (muchos entre 35 y 50 N·m)",
+      "verificar": true
+    },
+    {
+      "componente": "Tuerca del cable de batería",
+      "valor": "según manual (bajo)",
+      "verificar": true
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "O'Reilly: cómo cambiar el motor de partida",
+      "url": "https://www.oreillyauto.com/how-to-hub/how-to-replace-starter"
+    },
+    {
+      "titulo": "eBay Motors: cómo cambiar un motor de partida",
+      "url": "https://www.ebay.com/motors/diy/how-to-replace-starter"
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Descarta la batería",
+      "detalle": [
+        "Mide la batería: debe tener unos 12,6 V. Al dar contacto no debe caer bajo 9,6 V.",
+        "Revisa que los bornes y la tierra del motor estén limpios y apretados."
+      ],
+      "estadoEscena": 9
+    },
+    {
+      "titulo": "Desconecta la batería",
+      "detalle": [
+        "Saca primero el borne negativo."
+      ],
+      "estadoEscena": 0
+    },
+    {
+      "titulo": "Ubica el motor de partida",
+      "detalle": [
+        "Normalmente está abajo, en la unión entre el motor y la caja. Levanta el auto si hace falta."
+      ],
+      "estadoEscena": 5
+    },
+    {
+      "titulo": "Desconecta los cables",
+      "detalle": [
+        "Saca la tuerca del cable grueso y el conector delgado del solenoide. Marca cuál es cuál."
+      ],
+      "estadoEscena": 6
+    },
+    {
+      "titulo": "Saca los pernos y el motor de partida",
+      "detalle": [
+        "Saca los pernos de fijación sosteniendo el motor de partida y retíralo."
+      ],
+      "estadoEscena": 7
+    },
+    {
+      "titulo": "Compara y monta el nuevo",
+      "detalle": [
+        "Compara el piñón y las orejas. Monta y aprieta los pernos al torque.",
+        "Conecta cables y capuchón."
+      ],
+      "estadoEscena": 8
+    },
+    {
+      "titulo": "Conecta la batería y prueba",
+      "detalle": [
+        "Conecta el negativo y arranca varias veces: debe girar firme y soltar de inmediato."
+      ],
+      "estadoEscena": 9
+    }
+  ],
+  "variantes": [
+    {
+      "si": {
+        "caja": [
+          "automatica",
+          "cvt",
+          "doble-embrague"
+        ]
+      },
+      "nota": "Caja automática: el motor de partida puede ser distinto al de la versión mecánica (otra posición o largo). Compra con el VIN."
+    }
+  ]
+}

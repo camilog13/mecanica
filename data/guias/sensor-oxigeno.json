@@ -1,0 +1,142 @@
+{
+  "id": "sensor-oxigeno",
+  "titulo": "Cambio de sensor de oxígeno (sonda lambda)",
+  "sistema": "motor",
+  "pieza": "Sensor de oxígeno",
+  "escena": "sensor-oxigeno",
+  "dificultad": 1,
+  "tiempoMin": 40,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "requiere": {
+    "combustible": [
+      "bencina",
+      "diesel",
+      "hibrido"
+    ],
+    "motivos": {
+      "electrico": "Los vehículos 100 % eléctricos no tienen escape ni sensores de oxígeno."
+    }
+  },
+  "resumen": "El sensor de oxígeno mide cuánto oxígeno queda en los gases de escape para que el computador ajuste la mezcla. El de antes del catalizador controla el consumo; el de después vigila al catalizador. Uno defectuoso enciende la luz del motor y aumenta el consumo.",
+  "cuandoCambiar": [
+    "Luz de motor con códigos de sensor de oxígeno (por ejemplo P0130 a P0167).",
+    "Consumo de combustible que sube sin otra causa.",
+    "Según el plan del fabricante, en algunos autos cada 100.000 km aprox.",
+    "Sensor dañado o con cable quemado por el escape."
+  ],
+  "herramientas": [
+    "Escáner OBD2",
+    "Llave o dado especial para sensor de oxígeno (con ranura para el cable)",
+    "Penetrante",
+    "Gata y caballetes si se accede por abajo"
+  ],
+  "repuestos": [
+    "Sensor de oxígeno con el mismo conector y largo de cable (anterior o posterior, según el código)",
+    "Grasa antiadherente para la rosca, si el sensor nuevo no la trae"
+  ],
+  "seguridad": [
+    "El escape quema: trabaja con el motor tibio, no caliente.",
+    "No pongas antiadherente en la punta del sensor, solo en la rosca.",
+    "No cortes ni empalmes el cable del sensor."
+  ],
+  "torques": [
+    {
+      "componente": "Sensor de oxígeno",
+      "valor": "según manual (muchos entre 40 y 50 N·m)",
+      "verificar": true
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "eBay Motors: cómo cambiar un sensor de oxígeno",
+      "url": "https://www.ebay.com/motors/diy/how-to-replace-oxygen-sensor"
+    },
+    {
+      "titulo": "O'Reilly: cómo cambiar sensores de oxígeno",
+      "url": "https://www.oreillyauto.com/diy-how-to-change-o2-sensors"
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Lee el código y define qué sensor es",
+      "detalle": [
+        "Con el escáner, revisa el código: el banco 1 es el lado del cilindro 1, el sensor 1 es antes del catalizador y el 2 después."
+      ],
+      "estadoEscena": 0
+    },
+    {
+      "titulo": "Ubica el sensor en el escape",
+      "detalle": [
+        "Sigue el escape desde el múltiple: el sensor 1 está antes del catalizador y el sensor 2 después."
+      ],
+      "estadoEscena": 1
+    },
+    {
+      "titulo": "Desconecta el conector",
+      "detalle": [
+        "Suelta el conector desde su soporte, sin tirar del cable."
+      ],
+      "estadoEscena": 2
+    },
+    {
+      "titulo": "Suelta el sensor con la llave especial",
+      "detalle": [
+        "Con el motor tibio, pon penetrante en la rosca y suelta el sensor con la llave ranurada."
+      ],
+      "estadoEscena": 3,
+      "consejo": "Un escape tibio suelta el sensor más fácil que uno frío; no trabajes con el escape caliente."
+    },
+    {
+      "titulo": "Saca el sensor viejo",
+      "detalle": [
+        "Desenrosca a mano y saca el sensor."
+      ],
+      "estadoEscena": 4
+    },
+    {
+      "titulo": "Prepara el sensor nuevo",
+      "detalle": [
+        "Si la rosca no trae antiadherente, pon un poco solo en la rosca."
+      ],
+      "estadoEscena": 5
+    },
+    {
+      "titulo": "Monta y aprieta al torque",
+      "detalle": [
+        "Enrosca a mano y aprieta al torque. Pasa el cable lejos del escape y conecta."
+      ],
+      "estadoEscena": 6
+    },
+    {
+      "titulo": "Borra códigos y prueba",
+      "detalle": [
+        "Borra los códigos y maneja unos minutos. Revisa con el escáner que el sensor responda."
+      ],
+      "estadoEscena": 7
+    }
+  ],
+  "variantes": [
+    {
+      "si": {
+        "combustible": "hibrido"
+      },
+      "nota": "Híbrido: el motor a bencina puede arrancar solo si el auto está en modo READY. Apaga el sistema por completo y deja la llave lejos antes de trabajar."
+    },
+    {
+      "si": {
+        "cilindros": [
+          6,
+          8
+        ]
+      },
+      "nota": "Motor V6 o V8: hay dos bancos, cada uno con sus sensores. El código indica el banco (B1 o B2): no cambies el del lado equivocado."
+    },
+    {
+      "si": {
+        "combustible": "diesel"
+      },
+      "nota": "Diésel: suele llevar un sensor de oxígeno de banda ancha antes del DPF, además de sensores de temperatura y presión diferencial. Confirma el sensor exacto con el código, porque son fáciles de confundir."
+    }
+  ]
+}

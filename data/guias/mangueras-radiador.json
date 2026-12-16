@@ -1,0 +1,95 @@
+{
+  "id": "mangueras-radiador",
+  "titulo": "Cambio de mangueras de radiador",
+  "sistema": "refrigeracion",
+  "pieza": "Mangueras de radiador",
+  "escena": "radiador",
+  "dificultad": 1,
+  "tiempoMin": 60,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "resumen": "Las mangueras llevan el refrigerante entre el motor y el radiador. Con el calor se endurecen o se ablandan y terminan reventando. Revisarlas apretándolas con el motor frío es la forma más rápida de detectar una a punto de fallar.",
+  "cuandoCambiar": [
+    "Manguera agrietada, hinchada, blanda o dura como plástico.",
+    "Fuga o costra de refrigerante en una unión.",
+    "Manguera que colapsa (se aplana) con el motor caliente.",
+    "Cada 4 o 5 años en autos con mucho uso, de forma preventiva."
+  ],
+  "herramientas": [
+    "Alicate para abrazaderas de resorte o destornillador para las de tornillo",
+    "Cuchillo cartonero",
+    "Recipiente para refrigerante"
+  ],
+  "repuestos": [
+    "Manguera con la forma exacta (superior o inferior)",
+    "Abrazaderas nuevas",
+    "Refrigerante del tipo del manual"
+  ],
+  "seguridad": [
+    "Solo con el motor frío.",
+    "No hagas palanca contra los tubos plásticos del radiador: se quiebran."
+  ],
+  "torques": [],
+  "fuentes": [
+    {
+      "titulo": "O'Reilly: cómo cambiar mangueras de radiador",
+      "url": "https://oreillyauto.com/how-to-hub/how-to-replace-radiator-hoses"
+    },
+    {
+      "titulo": "YourMechanic: cómo cambiar una manguera de radiador",
+      "url": "https://www.yourmechanic.com/article/how-to-replace-a-radiator-hose-by-mia-bevacqua"
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Revisa las mangueras con el motor frío",
+      "detalle": [
+        "Apriétalas con la mano: deben sentirse firmes y elásticas."
+      ],
+      "estadoEscena": 0
+    },
+    {
+      "titulo": "Baja el nivel de refrigerante",
+      "detalle": [
+        "Vacía por el grifo hasta que el nivel quede bajo la manguera que vas a cambiar."
+      ],
+      "estadoEscena": 1
+    },
+    {
+      "titulo": "Suelta las abrazaderas",
+      "detalle": [
+        "Corre las abrazaderas hacia el centro de la manguera."
+      ],
+      "estadoEscena": 2
+    },
+    {
+      "titulo": "Saca la manguera",
+      "detalle": [
+        "Gira la manguera para despegarla. Si está pegada, córtala a lo largo con cuidado, sin rayar el tubo."
+      ],
+      "estadoEscena": 3
+    },
+    {
+      "titulo": "Monta la manguera nueva",
+      "detalle": [
+        "Limpia los tubos, mete la manguera hasta el tope y pon abrazaderas nuevas sobre el resalte del tubo."
+      ],
+      "estadoEscena": 7
+    },
+    {
+      "titulo": "Llena, purga y revisa",
+      "detalle": [
+        "Rellena y purga el aire. Con el motor caliente, revisa que no haya goteo en las uniones."
+      ],
+      "estadoEscena": 8
+    }
+  ],
+  "variantes": [
+    {
+      "si": {
+        "combustible": "electrico"
+      },
+      "nota": "Eléctrico: el circuito enfría la batería y el motor eléctrico. Puede tener varias bombas eléctricas, válvulas y un procedimiento de llenado y purga con escáner. Sigue el manual de servicio."
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "id": "terminales-direccion",
+  "titulo": "Cambio de terminales de dirección",
+  "sistema": "suspension",
+  "pieza": "Terminales de dirección",
+  "escena": "esquina",
+  "dificultad": 2,
+  "tiempoMin": 60,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "resumen": "El terminal une la barra de la dirección con la mangueta. Con desgaste, la dirección tiene juego, el auto se va de lado y los neumáticos se gastan por el borde. El truco para no perder la alineación es contar las vueltas al sacar el terminal viejo y ponerlo igual.",
+  "cuandoCambiar": [
+    "Juego al mover la rueda de lado a lado con el auto levantado.",
+    "Golpeteo al girar o al pasar baches.",
+    "Guardapolvo del terminal roto.",
+    "Volante que queda chueco o dirección imprecisa."
+  ],
+  "herramientas": [
+    "Gata, caballetes y llave de ruedas",
+    "Separador de terminales",
+    "Llaves para la contratuerca",
+    "Llave de torque",
+    "Pintura o cinta para marcar"
+  ],
+  "repuestos": [
+    "Terminal del lado correcto",
+    "Tuerca autoblocante y chaveta nuevas"
+  ],
+  "seguridad": [
+    "Usa tuercas nuevas.",
+    "Aprieta bien la contratuerca: si se suelta, la dirección pierde el control.",
+    "Después del cambio hay que alinear."
+  ],
+  "torques": [
+    {
+      "componente": "Tuerca del perno del terminal",
+      "valor": "según manual",
+      "verificar": true
+    },
+    {
+      "componente": "Contratuerca de la barra",
+      "valor": "según manual",
+      "verificar": true
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "eBay Motors: cómo cambiar terminales de dirección",
+      "url": "https://ebay.com/motors/diy/how-to-replace-tie-rod-ends"
+    },
+    {
+      "titulo": "Delphi: consejos para cambiar piezas de suspensión y dirección",
+      "url": "https://www.delphiautoparts.com/apac/mom/how-to/article/steering-and-suspension-replacement-tips"
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Saca la rueda",
+      "detalle": [
+        "Levanta con caballetes y saca la rueda."
+      ],
+      "estadoEscena": 1
+    },
+    {
+      "titulo": "Marca y suelta la contratuerca",
+      "detalle": [
+        "Marca la posición de la contratuerca en la barra y suéltala media vuelta."
+      ],
+      "estadoEscena": 9
+    },
+    {
+      "titulo": "Separa el terminal de la mangueta",
+      "detalle": [
+        "Saca la chaveta, suelta la tuerca y separa el cono con el separador."
+      ],
+      "estadoEscena": 10
+    },
+    {
+      "titulo": "Cuenta las vueltas al sacarlo",
+      "detalle": [
+        "Desenrosca el terminal de la barra contando las vueltas exactas."
+      ],
+      "estadoEscena": 10,
+      "consejo": "Anota el número de vueltas: el nuevo debe entrar las mismas."
+    },
+    {
+      "titulo": "Monta el terminal nuevo",
+      "detalle": [
+        "Enrosca el nuevo las mismas vueltas, mete el perno en la mangueta y aprieta la tuerca nueva al torque, con chaveta.",
+        "Aprieta la contratuerca."
+      ],
+      "estadoEscena": 20
+    },
+    {
+      "titulo": "Rueda y alineación",
+      "detalle": [
+        "Monta la rueda, aprieta al torque y alinea el auto."
+      ],
+      "estadoEscena": 23
+    }
+  ],
+  "variantes": [
+    {
+      "si": {
+        "vehiculo": {
+          "suspensionDelantera": "eje-rigido"
+        }
+      },
+      "nota": "Eje rígido: la barra de dirección une ambas ruedas y suele tener un amortiguador de dirección. Los terminales se cambian igual, contando vueltas, y hay que alinear."
+    }
+  ]
+}

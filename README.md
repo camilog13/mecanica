@@ -14,7 +14,7 @@ Webapp interna para talleres en Chile. Explica, por marca, modelo, año y motor,
 
 ## Desarrollo local
 
-Requiere Node.js 22.22 o superior.
+Requiere Node.js 22 o superior.
 
 ```bash
 npm install

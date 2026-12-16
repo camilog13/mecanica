@@ -1,0 +1,134 @@
+{
+  "id": "rotacion-neumaticos",
+  "titulo": "Rotación de neumáticos",
+  "sistema": "neumaticos",
+  "pieza": "Rotación de neumáticos",
+  "escena": "rotacion",
+  "dificultad": 1,
+  "tiempoMin": 45,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "resumen": "Rotar es cambiar los neumáticos de posición para que se gasten parejo y duren más. El patrón depende de la tracción del vehículo y de si los neumáticos son direccionales.",
+  "cuandoCambiar": [
+    "Cada 8.000 a 10.000 km, o en cada cambio de aceite.",
+    "Antes si los neumáticos son todo terreno o se nota desgaste disparejo."
+  ],
+  "herramientas": [
+    "Gata y caballetes (ideal cuatro)",
+    "Llave de ruedas y llave de torque",
+    "Tiza para marcar",
+    "Medidor de presión"
+  ],
+  "repuestos": [],
+  "seguridad": [
+    "No te metas bajo el vehículo sostenido solo por la gata.",
+    "Si solo tienes dos caballetes, rota de a un eje o de a un lado."
+  ],
+  "torques": [
+    {
+      "componente": "Pernos o tuercas de rueda",
+      "valor": "90 a 140 N·m según vehículo",
+      "verificar": true
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "Tire Rack: instrucciones de rotación de neumáticos",
+      "url": "https://tirerack.com/tires/tiretech/techpage.jsp?techid=229"
+    },
+    {
+      "titulo": "O'Reilly Auto Parts: cómo rotar neumáticos",
+      "url": "https://www.oreillyauto.com/how-to-hub/wheel-and-tire/diy-tire-rotation"
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Revisa tus neumáticos antes de rotar",
+      "detalle": [
+        "Busca una flecha con la palabra ROTATION en el costado: si la tiene, es direccional y solo se rota de adelante hacia atrás por el mismo lado.",
+        "Si los neumáticos de adelante y atrás son de medidas distintas, solo se pueden cambiar de lado en el mismo eje."
+      ],
+      "estadoEscena": 0
+    },
+    {
+      "titulo": "Marca cada rueda con su posición",
+      "detalle": [
+        "Con tiza, escribe DI, DD, TI y TD (delantera o trasera, izquierda o derecha) en cada neumático."
+      ],
+      "estadoEscena": 1
+    },
+    {
+      "titulo": "Suelta los pernos con las ruedas en el suelo",
+      "detalle": [
+        "Media vuelta a cada perno, en cruz."
+      ],
+      "estadoEscena": 2
+    },
+    {
+      "titulo": "Levanta el vehículo",
+      "detalle": [
+        "Levanta y apoya en caballetes en los puntos del manual."
+      ],
+      "estadoEscena": 3
+    },
+    {
+      "titulo": "Cambia de posición: patrón para tracción delantera",
+      "detalle": [
+        "Las delanteras pasan atrás por el mismo lado.",
+        "Las traseras pasan adelante cruzadas: la trasera izquierda a delantera derecha y la trasera derecha a delantera izquierda."
+      ],
+      "estadoEscena": 4
+    },
+    {
+      "titulo": "Monta y aprieta en estrella",
+      "detalle": [
+        "Pernos a mano y luego en estrella con la rueda en el aire."
+      ],
+      "estadoEscena": 5
+    },
+    {
+      "titulo": "Baja, da torque y ajusta presiones",
+      "detalle": [
+        "Torque final con el vehículo en el suelo.",
+        "Ajusta la presión: puede ser distinta adelante y atrás según la etiqueta de la puerta.",
+        "Si el vehículo tiene sensores de presión, puede pedir reaprender posiciones."
+      ],
+      "estadoEscena": 6
+    }
+  ],
+  "variantes": [
+    {
+      "si": {
+        "vehiculo": {
+          "traccion": [
+            "Trasera o 4x4",
+            "Trasera",
+            "Trasera o integral",
+            "Integral"
+          ]
+        }
+      },
+      "nota": "Tu vehículo tiene tracción trasera, 4x4 o integral: usa el patrón cruzado hacia atrás.",
+      "pasos": {
+        "reemplazar": {
+          "4": {
+            "titulo": "Cambia de posición: patrón para tracción trasera, 4x4 o integral",
+            "detalle": [
+              "Las traseras pasan adelante por el mismo lado.",
+              "Las delanteras pasan atrás cruzadas: la delantera izquierda a trasera derecha y la delantera derecha a trasera izquierda."
+            ],
+            "estadoEscena": 7
+          }
+        }
+      }
+    },
+    {
+      "si": {
+        "vehiculo": {
+          "carroceria": "pickup"
+        }
+      },
+      "nota": "Si la rueda de repuesto es igual a las otras cuatro y no es de uso temporal, puedes incluirla en la rotación."
+    }
+  ]
+}

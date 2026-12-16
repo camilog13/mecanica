@@ -41,12 +41,23 @@ function contexto(vid, mid) {
   return { vehiculo, motor, motoresVehiculo };
 }
 
+/** Si la guía no aplica, la primera guía alternativa que sí aplica a este vehículo y motor. */
+function alternativaDe(g, ctx) {
+  if (!ctx || !motivoNoAplica(g, ctx)) return null;
+  for (const id of g.alternativas || []) {
+    const alt = datos.guias.find((x) => x.id === id);
+    if (alt && !motivoNoAplica(alt, ctx)) return { id: alt.id, titulo: alt.titulo };
+  }
+  return null;
+}
+
 const resumenGuia = (g, ctx) => ({
   id: g.id, titulo: g.titulo, sistema: g.sistema, pieza: g.pieza, dificultad: g.dificultad,
   tiempoMin: g.tiempoMin, estado: g.estado, nPasos: g.pasos.length,
   noAplica: ctx ? motivoNoAplica(g, ctx) : null,
+  alternativa: alternativaDe(g, ctx),
   adaptada: ctx ? [...(g.variantes || []), ...Object.keys(g.notasVehiculo || {}).map((vid) => ({ si: { vehiculos: [vid] } }))]
-    .some((v) => cumple(v.si, ctx) && (v.si.vehiculos || ctx.motor)) : false,
+    .some((v) => cumple(v.si, ctx) && (v.si.vehiculos || v.si.vehiculo || ctx.motor)) : false,
 });
 
 const app = express();
@@ -70,7 +81,8 @@ app.get('/api/guias', (_req, res) => res.json(datos.guias.map((g) => resumenGuia
 app.get('/api/guias/:id', (req, res) => {
   const g = datos.guias.find((x) => x.id === req.params.id);
   if (!g) return res.status(404).json({ error: 'Guía no encontrada' });
-  res.json(resolverGuia(g, contexto(req.query.vehiculo, req.query.motor)));
+  const ctx = contexto(req.query.vehiculo, req.query.motor);
+  res.json({ ...resolverGuia(g, ctx), alternativa: req.query.vehiculo ? alternativaDe(g, ctx) : null });
 });
 app.use('/api', (_req, res) => res.status(404).json({ error: 'Ruta no encontrada' }));
 

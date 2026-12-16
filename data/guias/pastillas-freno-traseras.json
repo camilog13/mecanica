@@ -1,0 +1,185 @@
+{
+  "id": "pastillas-freno-traseras",
+  "titulo": "Cambio de pastillas de freno traseras",
+  "sistema": "frenos",
+  "pieza": "Pastillas traseras",
+  "escena": "frenos-traseros",
+  "dificultad": 2,
+  "tiempoMin": 90,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "resumen": "En los autos con disco atrás, las pastillas traseras se cambian casi igual que las delanteras, con dos diferencias clave: el freno de mano actúa sobre el mismo cáliper y, en muchos modelos, el pistón no se empuja sino que se gira. Si el freno de mano es eléctrico (botón con una P), primero hay que dejarlo en modo mantenimiento.",
+  "cuandoCambiar": [
+    "Menos de 3 mm de material de fricción.",
+    "Chillido o roce metálico atrás al frenar.",
+    "Luz de desgaste de pastillas o aviso en el tablero.",
+    "El freno de mano sujeta menos que antes."
+  ],
+  "herramientas": [
+    "Gata y dos caballetes",
+    "Calzos para las ruedas delanteras",
+    "Llave de ruedas y llave de torque",
+    "Dados para los tornillos guía (normalmente 12 a 15 mm o Torx)",
+    "Retractor de pistones de rosca (juego de adaptadores) o prensa en C si el pistón es de empuje",
+    "Escáner compatible si el freno de mano es eléctrico y no tiene modo mantenimiento por botones",
+    "Escobilla de acero y limpiador de frenos"
+  ],
+  "repuestos": [
+    "Juego de pastillas traseras para tu modelo exacto",
+    "Grasa para guías de cáliper",
+    "Clips antirruido si el juego no los trae"
+  ],
+  "seguridad": [
+    "Con las ruedas traseras en el aire, el freno de mano no sujeta el auto: pon calzos en las ruedas delanteras y deja el auto en P o en primera.",
+    "Nunca te metas bajo el auto sostenido solo por la gata.",
+    "No fuerces un pistón de rosca con prensa en C: se daña el mecanismo del freno de mano.",
+    "Cambia ambos lados del eje al mismo tiempo."
+  ],
+  "torques": [
+    {
+      "componente": "Tornillos guía del cáliper trasero",
+      "valor": "25 a 35 N·m",
+      "verificar": true
+    },
+    {
+      "componente": "Pernos o tuercas de rueda",
+      "valor": "90 a 120 N·m",
+      "verificar": true
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "HELLA Tech World: freno de estacionamiento electromecánico, modo mantenimiento",
+      "url": "https://www.hella.com/techworld/ae/bi/mazda-cx5-with-electromechanical-parking-brake-activate-and-deactivate-maintenance-mode/"
+    },
+    {
+      "titulo": "Snap-on: modo mantenimiento del freno de estacionamiento",
+      "url": "https://www.snapon.com/Diagnostics/US/KB/EV-Parking-Brake-Maintenance-Mode.htm"
+    }
+  ],
+  "excluyeSi": [
+    {
+      "si": {
+        "vehiculo": {
+          "frenoTrasero": "tambor"
+        }
+      },
+      "motivo": "Este vehículo lleva frenos de tambor atrás: usa la guía de balatas de tambor."
+    }
+  ],
+  "alternativas": [
+    "balatas-tambor"
+  ],
+  "pasos": [
+    {
+      "titulo": "Asegura el auto antes de empezar",
+      "detalle": [
+        "Piso plano y firme. Calza las ruedas delanteras por delante y por detrás.",
+        "Deja el auto en P (automático) o en primera (manual).",
+        "Mira la consola: si el freno de mano es una palanca o un pedal, es mecánico. Si es un botón con la letra P, es eléctrico."
+      ],
+      "estadoEscena": 0
+    },
+    {
+      "titulo": "Si el freno de mano es eléctrico, activa el modo mantenimiento",
+      "detalle": [
+        "Con el freno eléctrico puesto, el pistón no se puede retraer y se rompe el motor del cáliper si lo fuerzas.",
+        "Activa el modo mantenimiento con el escáner o con la secuencia de botones que indica el manual de tu modelo. Escucharás los motores del cáliper retroceder y la luz del freno de mano parpadeará.",
+        "Si tu freno de mano es mecánico, bájalo por completo y sigue al paso siguiente."
+      ],
+      "estadoEscena": 0,
+      "advertencia": "No desconectes la batería con el freno eléctrico aplicado: después no podrás soltarlo sin energía."
+    },
+    {
+      "titulo": "Suelta los pernos con la rueda en el suelo",
+      "detalle": [
+        "Afloja media vuelta cada perno de la rueda trasera, en cruz."
+      ],
+      "estadoEscena": 1,
+      "herramientas": [
+        "Llave de ruedas"
+      ]
+    },
+    {
+      "titulo": "Levanta el eje trasero y ponlo sobre caballetes",
+      "detalle": [
+        "Levanta en el punto que indica el manual y apoya en caballetes."
+      ],
+      "estadoEscena": 2
+    },
+    {
+      "titulo": "Saca la rueda",
+      "detalle": [
+        "Termina de sacar los pernos y retira la rueda."
+      ],
+      "estadoEscena": 3
+    },
+    {
+      "titulo": "Suelta los tornillos guía del cáliper",
+      "detalle": [
+        "Sujeta la guía con una llave fija si gira en falso.",
+        "Si el cable del freno de mano o el conector del motor eléctrico molesta, suéltalo de su soporte, sin desconectarlo si no es necesario."
+      ],
+      "estadoEscena": 4
+    },
+    {
+      "titulo": "Levanta el cáliper y cuélgalo",
+      "detalle": [
+        "Gira el cáliper hacia arriba o sácalo y cuélgalo con un alambre. No lo dejes colgando de la manguera."
+      ],
+      "estadoEscena": 5
+    },
+    {
+      "titulo": "Saca las pastillas y revisa el disco",
+      "detalle": [
+        "Fíjate cómo iban los clips y la laminilla antirruido.",
+        "Revisa que el disco no tenga ceja marcada ni esté bajo el espesor mínimo grabado en él."
+      ],
+      "estadoEscena": 6
+    },
+    {
+      "titulo": "Retrae el pistón: girando o empujando según tu cáliper",
+      "detalle": [
+        "Abre la tapa del depósito de líquido de frenos.",
+        "Si la cara del pistón tiene ranuras o agujeros, es de rosca: usa el retractor con el adaptador que calce y gira a la derecha mientras empujas.",
+        "Si la cara es lisa y el freno de mano es eléctrico, en modo mantenimiento se empuja como uno delantero.",
+        "Al final, deja las ranuras del pistón alineadas con el saliente de la pastilla, si la tiene."
+      ],
+      "estadoEscena": 7,
+      "herramientas": [
+        "Retractor de pistones de rosca"
+      ],
+      "advertencia": "Si no sabes cuál es tu caso, no lo fuerces: un pistón de rosca empujado con prensa queda inservible."
+    },
+    {
+      "titulo": "Limpia y monta las pastillas nuevas",
+      "detalle": [
+        "Limpia los asientos con escobilla, pon clips nuevos y una capa delgada de grasa solo en los puntos de apoyo."
+      ],
+      "estadoEscena": 8
+    },
+    {
+      "titulo": "Baja el cáliper y aprieta los tornillos guía",
+      "detalle": [
+        "Aprieta al torque del manual y vuelve a fijar el cable o el conector en su soporte."
+      ],
+      "estadoEscena": 9
+    },
+    {
+      "titulo": "Monta la rueda y aprieta en estrella",
+      "detalle": [
+        "Pernos a mano y luego en estrella."
+      ],
+      "estadoEscena": 10
+    },
+    {
+      "titulo": "Baja el auto, sal del modo mantenimiento y prueba",
+      "detalle": [
+        "Torque final con el auto en el suelo.",
+        "Bombea el pedal hasta que quede firme. Luego desactiva el modo mantenimiento (freno eléctrico) o ajusta el freno de mano mecánico si quedó con mucho recorrido.",
+        "Prueba en un lugar seguro que el freno de mano sujete el auto en pendiente."
+      ],
+      "estadoEscena": 11
+    }
+  ]
+}

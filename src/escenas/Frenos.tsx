@@ -15,7 +15,7 @@ const ANG_PERNOS = [0, 1, 2, 3, 4].map((k) => (-90 + k * 72) * (Math.PI / 180));
 const ORDEN_ESTRELLA = [0, 2, 4, 1, 3];
 const perno = (k: number, r = 24) => ({ x: CX + r * Math.cos(ANG_PERNOS[k]), y: CY + r * Math.sin(ANG_PERNOS[k]) });
 
-export default function EscenaFrenos({ paso }: PropsEscena) {
+export default function EscenaFrenos({ paso, trasero = false }: PropsEscena & { trasero?: boolean }) {
   const p = poses(paso);
   const elevado = (s: number) => s >= 2 && s <= 10;
   const sinRueda = (s: number) => s >= 3 && s <= 9;
@@ -51,11 +51,13 @@ export default function EscenaFrenos({ paso }: PropsEscena) {
         <rect x={CX - 9} y={150} width={18} height={CY - 150} fill={C.metalOsc} />
         <path d={Array.from({ length: 7 }, (_, k) => `M${CX - 26},${170 + k * 16} L${CX + 26},${178 + k * 16}`).join(' ')} stroke={C.info} strokeWidth={6} strokeLinecap="round" opacity={0.85} />
 
-        {/* Carrocería con arco de rueda */}
+        {/* Carrocería con arco de rueda (espejada en la escena trasera: la rueda queda atrás) */}
+        <g transform={trasero ? `translate(${2 * CX} 0) scale(-1 1)` : undefined}>
         <path d={`M20,330 L230,330 A100,100 0 0 1 430,330 L590,330 Q622,330 620,296 L614,252 Q608,226 578,221 L470,206 L398,150 Q384,138 358,138 L20,138 Z`}
           fill={C.carroceria} stroke={C.carroceriaBorde} strokeWidth={3} />
         <path d="M300,152 L384,152 Q392,152 400,160 L448,202 L300,202 Z" fill="#2a3640" stroke={C.carroceriaBorde} strokeWidth={2} />
-        <rect x={545} y={240} width={52} height={18} rx={6} fill="#ffe7a3" opacity={0.85} />
+        <rect x={545} y={240} width={52} height={18} rx={6} fill={trasero ? '#d94a4a' : '#ffe7a3'} opacity={0.85} />
+        </g>
 
         {/* Disco */}
         <circle cx={CX} cy={CY} r={68} fill="url(#metal)" stroke={C.metalOsc} strokeWidth={3} />
@@ -110,7 +112,7 @@ export default function EscenaFrenos({ paso }: PropsEscena) {
         </motion.g>
       </motion.g>
 
-      <Superposiciones paso={paso} yAuto={yAuto} />
+      <Superposiciones trasero={trasero} paso={paso} yAuto={yAuto} />
     </Lienzo>
   );
 }
@@ -128,8 +130,9 @@ function Pastilla({ x, y, gastada = false }: { x: number; y: number; gastada?: b
 const hexagono = (x: number, y: number, r: number) =>
   Array.from({ length: 6 }, (_, k) => `${x + r * Math.cos((k * Math.PI) / 3)},${y + r * Math.sin((k * Math.PI) / 3)}`).join(' ');
 
-function Superposiciones({ paso, yAuto }: { paso: number; yAuto: number }) {
+function Superposiciones({ paso, yAuto, trasero = false }: { paso: number; yAuto: number; trasero?: boolean }) {
   const top = perno(0);
+  if (trasero && paso === 7) return <PistonTrasero />;
   switch (paso) {
     case 0:
       return (
@@ -267,4 +270,24 @@ function Superposiciones({ paso, yAuto }: { paso: number; yAuto: number }) {
     default:
       return null;
   }
+}
+
+/** Cáliper trasero con freno de mano integrado: el pistón se gira y empuja a la vez. */
+function PistonTrasero() {
+  return (
+    <Detalle x={40} y={40} w={320} h={200} titulo="Detalle: pistón trasero de rosca" retraso={0.3}>
+      <path d="M40,20 L200,20 L200,140 L40,140 Z M70,50 L170,50 L170,110 L70,110 Z" fill="#c8473f" fillRule="evenodd" />
+      <motion.rect y={56} width={70} height={48} rx={6} fill={C.metalClaro} stroke={C.gomaBorde} strokeWidth={2}
+        initial={{ x: 150 }} animate={{ x: [150, 150, 96] }} transition={{ delay: 0.8, duration: 3, times: [0, 0.2, 1] }} />
+      <motion.g initial={{ x: 70 }} animate={{ x: [70, 70, 16] }} transition={{ delay: 0.8, duration: 3, times: [0, 0.2, 1] }}>
+        <rect x={150} y={62} width={14} height={36} rx={3} fill={C.acento} />
+        <motion.g animate={{ rotate: 360 }} transition={{ duration: 1.2, repeat: Infinity, ease: 'linear' }} style={{ transformBox: 'fill-box', transformOrigin: 'center' }}>
+          <circle cx={157} cy={80} r={14} fill="none" stroke={C.acento} strokeWidth={3} strokeDasharray="6 4" />
+        </motion.g>
+        <rect x={164} y={74} width={100} height={12} rx={4} fill={C.acento} />
+      </motion.g>
+      <motion.text x={40} y={14} fill={C.texto} fontSize={12} fontWeight={700} initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1 }}>Gira a la derecha y empuja a la vez</motion.text>
+      <motion.text x={10} y={160} fill={C.info} fontSize={11} initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 2.4 }}>Freno de mano eléctrico: antes, modo mantenimiento</motion.text>
+    </Detalle>
+  );
 }

@@ -168,5 +168,9 @@
       },
       "motivo": "Este vehículo usa suspensión delantera multibrazo, no McPherson. El procedimiento es distinto y se recomienda hacerlo con el manual de servicio."
     }
+  ],
+  "alternativas": [
+    "amortiguadores-delanteros-horquilla",
+    "amortiguadores-eje-rigido"
   ]
 }

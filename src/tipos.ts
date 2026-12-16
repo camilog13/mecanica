@@ -22,10 +22,10 @@ export interface Guia {
   fuentes?: Fuente[]; resumen: string; cuandoCambiar: string[];
   herramientas: string[]; repuestos: string[]; seguridad: string[]; torques: Torque[];
   pasos: Paso[];
-  notas?: string[]; noAplica?: string | null; necesitaMotor?: boolean; motor?: Motor | null;
+  notas?: string[]; noAplica?: string | null; alternativa?: { id: string; titulo: string } | null; necesitaMotor?: boolean; motor?: Motor | null;
 }
 export interface ResumenGuia {
   id: string; titulo: string; sistema: string; pieza: string; dificultad: 1 | 2 | 3;
-  tiempoMin: number; estado: Guia['estado']; nPasos: number; noAplica?: string | null; adaptada?: boolean;
+  tiempoMin: number; estado: Guia['estado']; nPasos: number; noAplica?: string | null; alternativa?: { id: string; titulo: string } | null; adaptada?: boolean;
 }
 export type VehiculoConGuias = Vehiculo & { guias: ResumenGuia[]; motorElegido: string | null };

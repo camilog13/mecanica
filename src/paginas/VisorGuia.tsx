@@ -72,7 +72,12 @@ export default function VisorGuia() {
         </div>
       </div>
 
-      {g.noAplica && <p className="alerta">{g.noAplica}</p>}
+      {g.noAplica && (
+        <p className="alerta">
+          {g.noAplica}
+          {g.alternativa && vid && <> <Link to={conMotor(`/v/${vid}/guia/${g.alternativa.id}`, motorQ)}>Abrir: {g.alternativa.titulo} →</Link></>}
+        </p>
+      )}
       {g.necesitaMotor && v && (
         <div className="motor-aviso">
           <b>Elige el motor</b> para ver la versión exacta de esta guía (capacidades, pasos y repuestos pueden cambiar).

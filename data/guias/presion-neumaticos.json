@@ -1,0 +1,97 @@
+{
+  "id": "presion-neumaticos",
+  "titulo": "Revisar y ajustar la presión de neumáticos",
+  "sistema": "neumaticos",
+  "pieza": "Presión de neumáticos",
+  "escena": "presion",
+  "dificultad": 1,
+  "tiempoMin": 15,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "resumen": "La presión correcta es la que indica el fabricante del vehículo, no la máxima grabada en el neumático. Una presión baja gasta los costados, sube el consumo y calienta el neumático; una alta reduce el agarre.",
+  "cuandoCambiar": [
+    "Una vez al mes y antes de un viaje largo.",
+    "Cuando se enciende la luz de presión de neumáticos.",
+    "Después de un cambio fuerte de temperatura."
+  ],
+  "herramientas": [
+    "Medidor de presión confiable",
+    "Compresor o bomba de servicentro"
+  ],
+  "repuestos": [
+    "Tapitas de válvula si faltan"
+  ],
+  "seguridad": [
+    "Mide en frío: con menos de 2 km recorridos o después de 3 horas detenido.",
+    "Nunca infles sobre la presión máxima grabada en el costado del neumático."
+  ],
+  "torques": [],
+  "fuentes": [
+    {
+      "titulo": "USTMA: guía de cuidado y seguridad de neumáticos (PDF)",
+      "url": "https://ustires.org/sites/default/files/2024-08/Tire%20Care%20and%20Safety%20Guide.pdf"
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Mide con los neumáticos fríos",
+      "detalle": [
+        "Si acabas de manejar, la presión marca más de lo real. Espera o mide antes de salir."
+      ],
+      "estadoEscena": 0
+    },
+    {
+      "titulo": "Busca la presión correcta",
+      "detalle": [
+        "Está en una etiqueta en el marco de la puerta del conductor, en la tapa del combustible o en el manual.",
+        "Puede ser distinta adelante y atrás, y con carga completa."
+      ],
+      "estadoEscena": 1
+    },
+    {
+      "titulo": "Saca la tapita y mide",
+      "detalle": [
+        "Pon el medidor recto y firme sobre la válvula para que no escape aire y lee el valor."
+      ],
+      "estadoEscena": 2
+    },
+    {
+      "titulo": "Infla o desinfla hasta el valor",
+      "detalle": [
+        "Agrega aire de a poco y vuelve a medir. Para bajar, presiona el centro de la válvula."
+      ],
+      "estadoEscena": 3
+    },
+    {
+      "titulo": "Repite en todas, incluida la de repuesto",
+      "detalle": [
+        "Revisa las cuatro y la de repuesto, que suele llevar más presión si es de uso temporal.",
+        "Pon las tapitas: evitan que entre tierra a la válvula."
+      ],
+      "estadoEscena": 4
+    },
+    {
+      "titulo": "Apaga la luz de presión si corresponde",
+      "detalle": [
+        "En algunos vehículos la luz se apaga sola tras unos kilómetros; en otros hay que reiniciar el sistema desde el menú o un botón según el manual."
+      ],
+      "estadoEscena": 5
+    }
+  ],
+  "variantes": [
+    {
+      "si": {
+        "vehiculo": {
+          "carroceria": "pickup"
+        }
+      },
+      "nota": "Camioneta: con la caja cargada, la presión trasera recomendada suele ser mayor. Revisa la etiqueta para carga completa."
+    },
+    {
+      "si": {
+        "combustible": "electrico"
+      },
+      "nota": "Eléctrico: la presión baja afecta directamente la autonomía. Revísala con más frecuencia."
+    }
+  ]
+}

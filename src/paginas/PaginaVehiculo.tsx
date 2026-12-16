@@ -45,8 +45,10 @@ export default function PaginaVehiculo() {
       </section>
 
       {sistemas.map((s) => {
-        const guias = v.guias.filter((g) => g.sistema === s.id);
-        const sinGuia = s.piezas.filter((p) => !guias.some((g) => g.pieza === p));
+        const todas = v.guias.filter((g) => g.sistema === s.id);
+        // Si una guía no aplica pero hay otra que sí, se muestra solo la que sirve para este vehículo.
+        const guias = todas.filter((g) => !(g.noAplica && g.alternativa)).sort((a, b) => Number(!!a.noAplica) - Number(!!b.noAplica));
+        const sinGuia = s.piezas.filter((p) => !todas.some((g) => g.pieza === p));
         return (
           <section key={s.id} className="sistema">
             <h2><span aria-hidden="true">{s.icono}</span> {s.nombre}</h2>

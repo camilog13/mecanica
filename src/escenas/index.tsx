@@ -15,10 +15,16 @@ import EscenaCorrea from './Correa';
 import EscenaAmpolleta from './Ampolleta';
 import EscenaRepuesto from './Repuesto';
 import EscenaAmortiguador from './Amortiguador';
+import EscenaPrecalentamiento from './Precalentamiento';
+import EscenaHorquilla from './Horquilla';
+import EscenaEjeRigido from './EjeRigido';
+import EscenaRotacion from './Rotacion';
+import EscenaPresion from './Presion';
 
 /** Registro de escenas animadas. Cada guía indica en su campo `escena` cuál usa. */
 export const ESCENAS: Record<string, ComponentType<PropsEscena>> = {
   frenos: EscenaFrenos,
+  'frenos-traseros': (p: PropsEscena) => <EscenaFrenos {...p} trasero />,
   discos: EscenaDiscos,
   bateria: EscenaBateria,
   aceite: EscenaAceite,
@@ -33,4 +39,9 @@ export const ESCENAS: Record<string, ComponentType<PropsEscena>> = {
   ampolleta: EscenaAmpolleta,
   repuesto: EscenaRepuesto,
   amortiguador: EscenaAmortiguador,
+  precalentamiento: EscenaPrecalentamiento,
+  horquilla: EscenaHorquilla,
+  'eje-rigido': EscenaEjeRigido,
+  rotacion: EscenaRotacion,
+  presion: EscenaPresion,
 };

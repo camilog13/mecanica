@@ -1,0 +1,148 @@
+{
+  "id": "amortiguadores-eje-rigido",
+  "titulo": "Cambio de amortiguadores delanteros (eje rígido)",
+  "sistema": "suspension",
+  "pieza": "Amortiguadores delanteros",
+  "escena": "eje-rigido",
+  "dificultad": 1,
+  "tiempoMin": 60,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "resumen": "Con eje rígido delantero, el amortiguador va separado del espiral: es una pieza sola sujeta arriba al chasis y abajo al eje. Es el cambio de amortiguador más simple, siempre que el eje quede bien sostenido para que no baje de golpe.",
+  "cuandoCambiar": [
+    "Rebote excesivo o vehículo que flota en las curvas.",
+    "Aceite en el cuerpo del amortiguador.",
+    "Bujes de goma rotos o golpeteo en la parte delantera.",
+    "Vibración del volante tras un bache (revisa también el amortiguador de dirección)."
+  ],
+  "herramientas": [
+    "Gata y dos caballetes",
+    "Dados y llaves de 15 a 21 mm",
+    "Llave fija para sujetar el vástago",
+    "Llave de torque"
+  ],
+  "repuestos": [
+    "Par de amortiguadores delanteros con sus bujes"
+  ],
+  "seguridad": [
+    "Apoya el chasis en caballetes y deja la gata sosteniendo el eje: si sacas el amortiguador con el eje colgando, puede bajar de golpe.",
+    "Cambia los amortiguadores de a pares."
+  ],
+  "torques": [
+    {
+      "componente": "Perno inferior del amortiguador",
+      "valor": "según manual",
+      "verificar": true
+    },
+    {
+      "componente": "Tuerca superior del amortiguador",
+      "valor": "según manual",
+      "verificar": true
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "Quadratec: instrucciones de instalación de amortiguadores Jeep JL",
+      "url": "https://www.quadratec.com/sites/default/files/installation_instructions/I-JL45E-REV1.pdf"
+    }
+  ],
+  "excluyeSi": [
+    {
+      "si": {
+        "vehiculo": {
+          "suspensionDelantera": "mcpherson"
+        }
+      },
+      "motivo": "Este vehículo usa suspensión McPherson: usa la guía de amortiguadores McPherson."
+    },
+    {
+      "si": {
+        "vehiculo": {
+          "suspensionDelantera": [
+            "doble-horquilla",
+            "multibrazo"
+          ]
+        }
+      },
+      "motivo": "Este vehículo tiene suspensión independiente: usa la guía de amortiguadores de doble horquilla o multibrazo."
+    }
+  ],
+  "alternativas": [
+    "amortiguadores-delanteros",
+    "amortiguadores-delanteros-horquilla"
+  ],
+  "pasos": [
+    {
+      "titulo": "Levanta y sostén el eje",
+      "detalle": [
+        "Levanta el frente, apoya el chasis en caballetes y deja la gata bajo el eje, sosteniéndolo sin levantar el chasis.",
+        "Saca la rueda si te da más espacio."
+      ],
+      "estadoEscena": 0
+    },
+    {
+      "titulo": "Suelta la fijación superior",
+      "detalle": [
+        "Si el amortiguador tiene vástago con tuerca, sujeta el vástago con una llave fija y suelta la tuerca. Saca golilla y buje de arriba.",
+        "Si tiene ojo con perno, saca el perno."
+      ],
+      "estadoEscena": 1
+    },
+    {
+      "titulo": "Saca el perno inferior",
+      "detalle": [
+        "Suelta la tuerca y el perno que unen el amortiguador al soporte del eje."
+      ],
+      "estadoEscena": 2
+    },
+    {
+      "titulo": "Comprime y saca el amortiguador",
+      "detalle": [
+        "Empuja el amortiguador para acortarlo y sácalo de sus soportes.",
+        "Compara largo cerrado y abierto con el nuevo."
+      ],
+      "estadoEscena": 3
+    },
+    {
+      "titulo": "Monta el amortiguador nuevo",
+      "detalle": [
+        "Pon los bujes y golillas en el mismo orden que el viejo.",
+        "Calza arriba y luego abajo; si el nuevo viene con correa que lo mantiene corto, córtala cuando esté puesto arriba."
+      ],
+      "estadoEscena": 4
+    },
+    {
+      "titulo": "Aprieta con el peso sobre el eje",
+      "detalle": [
+        "Ajusta la tuerca superior hasta que el buje quede firme sin aplastarse por completo.",
+        "Monta la rueda, baja el vehículo y da el torque final al perno inferior con el peso sobre la suspensión."
+      ],
+      "estadoEscena": 5
+    },
+    {
+      "titulo": "Repite al otro lado y prueba",
+      "detalle": [
+        "Cambia el del otro lado y haz una prueba de manejo atento a golpeteos."
+      ],
+      "estadoEscena": 6
+    }
+  ],
+  "variantes": [
+    {
+      "si": {
+        "vehiculos": [
+          "jeep-wrangler-2018"
+        ]
+      },
+      "nota": "Wrangler JL: además del amortiguador de suspensión hay un amortiguador de dirección horizontal frente al eje. No los confundas al comprar."
+    },
+    {
+      "si": {
+        "vehiculos": [
+          "suzuki-jimny-2018"
+        ]
+      },
+      "nota": "Jimny: la fijación superior del amortiguador delantero va dentro del arco de la rueda. Con la rueda puesta el acceso es incómodo: sácala."
+    }
+  ]
+}

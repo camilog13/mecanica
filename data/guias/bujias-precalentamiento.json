@@ -1,0 +1,165 @@
+{
+  "id": "bujias-precalentamiento",
+  "titulo": "Cambio de bujías de precalentamiento (diésel)",
+  "sistema": "motor",
+  "pieza": "Bujías de precalentamiento",
+  "escena": "precalentamiento",
+  "dificultad": 3,
+  "tiempoMin": 120,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "requiere": {
+    "combustible": [
+      "diesel"
+    ],
+    "motivos": {
+      "bencina": "Los motores a bencina no tienen bujías de precalentamiento: usan bujías de encendido.",
+      "hibrido": "Este motor híbrido es a bencina: usa bujías de encendido, no de precalentamiento.",
+      "electrico": "Los vehículos 100 % eléctricos no tienen bujías."
+    }
+  },
+  "alternativas": [
+    "bujias"
+  ],
+  "resumen": "Los motores diésel no tienen bujías de encendido: tienen bujías de precalentamiento (o calentadores) que calientan la cámara para que el motor parta en frío. El {{motor|motor}} lleva {{cilindros|una por cilindro}}. Son delgadas y se cortan con facilidad si se fuerzan, así que este trabajo se hace con paciencia y llave de torque.",
+  "cuandoCambiar": [
+    "Al motor le cuesta partir en frío o parte con humo blanco.",
+    "Luz de precalentamiento (espiral) que parpadea o queda encendida.",
+    "Una bujía mide fuera de rango con el multímetro.",
+    "Se recomienda cambiar el juego completo: se desgastan casi al mismo tiempo."
+  ],
+  "herramientas": [
+    "Llave de torque de rango bajo (5 a 30 N·m)",
+    "Dado largo y delgado del tamaño de la bujía (8, 10 o 12 mm son comunes)",
+    "Multímetro",
+    "Aceite penetrante",
+    "Aire comprimido o aspiradora",
+    "Escobilla para el alojamiento"
+  ],
+  "repuestos": [
+    "Juego de bujías de precalentamiento para el {{motor|motor}} ({{cilindros|una por cilindro}})"
+  ],
+  "seguridad": [
+    "Desconecta el negativo de la batería antes de empezar.",
+    "El motor tibio ayuda a soltarlas, pero el múltiple y la culata queman: usa guantes.",
+    "Si una bujía no cede al torque máximo de soltado, detente: cortarla obliga a sacar la culata."
+  ],
+  "torques": [
+    {
+      "componente": "Bujía de precalentamiento rosca M8 o M9",
+      "valor": "6 a 10 N·m",
+      "verificar": true
+    },
+    {
+      "componente": "Bujía de precalentamiento rosca M10",
+      "valor": "10 a 15 N·m",
+      "verificar": true
+    },
+    {
+      "componente": "Bujía de precalentamiento rosca M12",
+      "valor": "15 a 25 N·m",
+      "verificar": true
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "Bosch: consejos para bujías de precalentamiento (PDF)",
+      "url": "https://www.supercheapauto.com.au/on/demandware.static/-/Library-Sites-supercheap-shared-library/default/dwf477c87a/productsheets/Bosch_Glow_Plugs_Tips_and_Tricks.pdf"
+    },
+    {
+      "titulo": "Autodoc: cómo cambiar bujías de precalentamiento",
+      "url": "https://club.autodoc.co.uk/manuals/universal-how-to-change-glow-plugs-on-a-car-replacement-tutorial-34049"
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Desconecta la batería",
+      "detalle": [
+        "Suelta el borne negativo y aíslalo."
+      ],
+      "estadoEscena": 0
+    },
+    {
+      "titulo": "Despeja el acceso y aplica penetrante",
+      "detalle": [
+        "Ubica las bujías en la culata, del lado de los inyectores. En algunos motores hay que sacar tapas, el múltiple de admisión o mangueras para llegar.",
+        "Limpia la zona con aire para que no caiga suciedad al cilindro.",
+        "Aplica aceite penetrante en cada bujía y espera al menos 30 minutos."
+      ],
+      "estadoEscena": 1
+    },
+    {
+      "titulo": "Calienta el motor",
+      "detalle": [
+        "Reconecta la batería, deja el motor en marcha hasta temperatura normal y vuelve a desconectarla.",
+        "La culata caliente dilata el aluminio y la bujía suelta con menos esfuerzo."
+      ],
+      "estadoEscena": 2
+    },
+    {
+      "titulo": "Mide cada bujía con el multímetro",
+      "detalle": [
+        "Saca la tuerca o el conector del terminal.",
+        "Mide resistencia entre el terminal y la masa del motor. Una bujía sana marca unos pocos ohmios; si marca infinito, está cortada.",
+        "Anota cuál falló: te sirve para confirmar el diagnóstico."
+      ],
+      "estadoEscena": 3,
+      "herramientas": [
+        "Multímetro"
+      ]
+    },
+    {
+      "titulo": "Suelta cada bujía con la llave de torque",
+      "detalle": [
+        "Pon la llave de torque en el valor máximo de soltado para su rosca y gira lento.",
+        "Si cede, sácala a mano. Si llega al valor y no cede, pon más penetrante, haz pequeños movimientos de apretar y soltar, y vuelve a intentar con el motor caliente."
+      ],
+      "estadoEscena": 4,
+      "advertencia": "Nunca uses una barra larga para soltarla: la bujía se corta y el arreglo pasa a ser de taller especializado."
+    },
+    {
+      "titulo": "Limpia los alojamientos",
+      "detalle": [
+        "Saca el carbón del alojamiento con la escobilla adecuada y aspira los restos.",
+        "Revisa la punta de la bujía vieja: si está hinchada o rota, falta un trozo dentro del cilindro y debe sacarse."
+      ],
+      "estadoEscena": 5
+    },
+    {
+      "titulo": "Monta las bujías nuevas a mano y da torque",
+      "detalle": [
+        "Atornilla a mano hasta el fondo, sin herramienta, para no cruzar la rosca.",
+        "Da el torque de la tabla según la rosca, sin pasarte."
+      ],
+      "estadoEscena": 6,
+      "herramientas": [
+        "Llave de torque de rango bajo"
+      ]
+    },
+    {
+      "titulo": "Conecta los terminales y prueba",
+      "detalle": [
+        "Monta las tuercas o conectores, reconecta la batería.",
+        "Da contacto: la luz de precalentamiento debe encender unos segundos y apagarse. Parte el motor y revisa que no queden fallas registradas."
+      ],
+      "estadoEscena": 7
+    }
+  ],
+  "variantes": [
+    {
+      "si": {
+        "motores": [
+          "toyota-1gd-ftv",
+          "toyota-2gd-ftv"
+        ]
+      },
+      "nota": "Motores Toyota GD: las bujías quedan bajo el múltiple de admisión y la tubería de inyección. Es un trabajo largo; ten a mano juntas nuevas para lo que desarmes."
+    },
+    {
+      "si": {
+        "cilindros": 5
+      },
+      "nota": "Motor de 5 cilindros: son 5 bujías. La del extremo trasero suele ser la de acceso más difícil."
+    }
+  ]
+}

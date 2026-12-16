@@ -10,6 +10,7 @@ export default function TarjetaGuia({ g, vid, motor }: { g: ResumenGuia; vid?: s
         <span className="tarjeta__pieza">{g.pieza}</span>
         <strong className="tarjeta__titulo">{g.titulo}</strong>
         <span className="tarjeta__meta">No aplica: {g.noAplica}</span>
+        {g.alternativa && vid && <Link className="tarjeta__alternativa" to={conMotor(`/v/${vid}/guia/${g.alternativa.id}`, motor)}>Ver la guía para este vehículo →</Link>}
       </div>
     );
   }

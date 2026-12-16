@@ -194,5 +194,8 @@
       },
       "motivo": "Este vehículo lleva frenos de disco atrás, no de tambor. Para cambiar sus pastillas traseras sigue el mismo criterio de la guía de pastillas y revisa en el manual si el cáliper trasero tiene freno de mano integrado."
     }
+  ],
+  "alternativas": [
+    "pastillas-freno-traseras"
   ]
 }

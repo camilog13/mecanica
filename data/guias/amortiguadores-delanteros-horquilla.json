@@ -1,0 +1,195 @@
+{
+  "id": "amortiguadores-delanteros-horquilla",
+  "titulo": "Cambio de amortiguadores delanteros (doble horquilla o multibrazo)",
+  "sistema": "suspension",
+  "pieza": "Amortiguadores delanteros",
+  "escena": "horquilla",
+  "dificultad": 3,
+  "tiempoMin": 180,
+  "estado": "revision",
+  "aplicaA": "todos",
+  "resumen": "En las camionetas, muchos SUV y autos de gama alta, la rueda delantera va sujeta por dos brazos (bandejas), uno arriba y otro abajo. El amortiguador con su espiral va entre la bandeja inferior y la torre de la carrocería. Para sacarlo hay que bajar la bandeja inferior, así que se sueltan la barra estabilizadora y una rótula.",
+  "cuandoCambiar": [
+    "Rebote excesivo después de un lomo de toro.",
+    "Aceite escurrido por el cuerpo del amortiguador.",
+    "Ruido sordo al pasar baches o bujes destruidos.",
+    "Neumáticos con desgaste en ondas."
+  ],
+  "herramientas": [
+    "Gata y caballetes de capacidad adecuada (camioneta: 3 t o más)",
+    "Llave de torque de rango alto",
+    "Dados y llaves de 14 a 24 mm",
+    "Extractor o martillo para soltar rótulas",
+    "Barra para bajar la bandeja",
+    "Compresor de espirales de buena calidad (solo si traspasas el espiral)"
+  ],
+  "repuestos": [
+    "Amortiguadores delanteros (par) o conjuntos completos ya armados",
+    "Chavetas nuevas para tuercas almenadas",
+    "Tuercas autoblocantes nuevas si el manual lo pide"
+  ],
+  "seguridad": [
+    "Apoya los caballetes en el chasis, nunca en la bandeja que vas a mover.",
+    "El espiral está comprimido con mucha fuerza: si no tienes compresor profesional, compra el conjunto armado.",
+    "Cambia los amortiguadores de a pares."
+  ],
+  "torques": [
+    {
+      "componente": "Tuercas superiores del amortiguador",
+      "valor": "según manual (en Toyota de este tipo, unos 45 N·m)",
+      "verificar": true
+    },
+    {
+      "componente": "Perno inferior del amortiguador",
+      "valor": "según manual (en Toyota de este tipo, unos 180 N·m)",
+      "verificar": true
+    },
+    {
+      "componente": "Pernos o tuercas de rueda",
+      "valor": "100 a 140 N·m",
+      "verificar": true
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "IH8MUD: desmontaje e instalación de amortiguador delantero en Toyota con suspensión independiente",
+      "url": "https://forum.ih8mud.com/threads/front-shock-coilover-removal-and-install-bp-51.1377689/"
+    }
+  ],
+  "excluyeSi": [
+    {
+      "si": {
+        "vehiculo": {
+          "suspensionDelantera": "mcpherson"
+        }
+      },
+      "motivo": "Este vehículo usa suspensión McPherson: usa la guía de amortiguadores McPherson."
+    },
+    {
+      "si": {
+        "vehiculo": {
+          "suspensionDelantera": "eje-rigido"
+        }
+      },
+      "motivo": "Este vehículo tiene eje rígido delantero: usa la guía de amortiguadores de eje rígido."
+    }
+  ],
+  "alternativas": [
+    "amortiguadores-delanteros",
+    "amortiguadores-eje-rigido"
+  ],
+  "pasos": [
+    {
+      "titulo": "Suelta los pernos, levanta por el chasis y saca la rueda",
+      "detalle": [
+        "Afloja los pernos de rueda en el suelo.",
+        "Levanta y apoya caballetes en el chasis o en los puntos del manual, dejando la suspensión colgando.",
+        "Saca la rueda."
+      ],
+      "estadoEscena": 0
+    },
+    {
+      "titulo": "Suelta la bieleta de la barra estabilizadora",
+      "detalle": [
+        "Saca la tuerca de la bieleta del lado de la bandeja para que la barra no frene la bandeja al bajar.",
+        "Suelta de sus soportes la manguera de freno y el cable del sensor ABS que vayan sujetos cerca del amortiguador."
+      ],
+      "estadoEscena": 1
+    },
+    {
+      "titulo": "Saca el perno inferior del amortiguador",
+      "detalle": [
+        "Afloja la tuerca del perno que une el amortiguador a la bandeja inferior.",
+        "Saca la tuerca pero deja el perno puesto por ahora."
+      ],
+      "estadoEscena": 2
+    },
+    {
+      "titulo": "Suelta las tuercas superiores en la torre",
+      "detalle": [
+        "Desde el vano del motor, suelta las tuercas que sujetan la parte de arriba del amortiguador.",
+        "Deja dos tuercas flojas puestas para que el conjunto no caiga."
+      ],
+      "estadoEscena": 3
+    },
+    {
+      "titulo": "Baja la bandeja inferior para liberar el amortiguador",
+      "detalle": [
+        "Suelta la rótula que corresponda según tu modelo (en muchas camionetas Toyota, la rótula de la mangueta; en otras, los pernos de la rótula inferior) para que la bandeja baje.",
+        "Empuja la bandeja hacia abajo con una barra, saca el perno inferior y luego las tuercas superiores restantes.",
+        "Saca el conjunto por el espacio entre las bandejas."
+      ],
+      "estadoEscena": 4,
+      "advertencia": "Sostén la mangueta: no dejes que cuelgue de la manguera de freno ni del cable ABS."
+    },
+    {
+      "titulo": "Prepara el conjunto nuevo",
+      "detalle": [
+        "Lo más seguro es montar un conjunto completo ya armado (amortiguador, espiral y base).",
+        "Si traspasas el espiral, comprímelo con un compresor profesional, saca la tuerca del vástago y pasa base, tope, fuelle y espiral al amortiguador nuevo en el mismo orden."
+      ],
+      "estadoEscena": 5,
+      "advertencia": "Un espiral que se escapa del compresor puede causar lesiones graves."
+    },
+    {
+      "titulo": "Monta el conjunto: primero arriba, después abajo",
+      "detalle": [
+        "Mete la parte de arriba en la torre y pon dos tuercas a mano.",
+        "Baja la bandeja, calza el ojo inferior y mete el perno.",
+        "Pon el resto de las tuercas superiores, sin apretar aún."
+      ],
+      "estadoEscena": 6
+    },
+    {
+      "titulo": "Reconecta rótula, bieleta y soportes",
+      "detalle": [
+        "Monta la rótula y aprieta al torque; si la tuerca es almenada, usa chaveta nueva.",
+        "Reconecta la bieleta, la manguera de freno y el cable ABS en sus soportes."
+      ],
+      "estadoEscena": 7
+    },
+    {
+      "titulo": "Rueda, torque final con peso y repite al otro lado",
+      "detalle": [
+        "Monta la rueda y baja el auto.",
+        "Con el peso del vehículo sobre la suspensión, da el torque final al perno inferior y a las tuercas superiores en cruz.",
+        "Repite el trabajo al otro lado."
+      ],
+      "estadoEscena": 8
+    },
+    {
+      "titulo": "Revisa la alineación",
+      "detalle": [
+        "Si soltaste levas de alineación o la rótula de la mangueta, la geometría cambió: lleva el vehículo a alinear.",
+        "Haz una prueba de manejo y revisa ruidos."
+      ],
+      "estadoEscena": 9
+    }
+  ],
+  "variantes": [
+    {
+      "si": {
+        "vehiculo": {
+          "suspensionDelantera": "multibrazo"
+        }
+      },
+      "nota": "Suspensión multibrazo (por ejemplo Audi y Mercedes-Benz): el conjunto suele salir por arriba entre los brazos y a veces hay que soltar el brazo superior en vez de la rótula inferior. Revisa el orden en el manual de servicio antes de partir."
+    },
+    {
+      "si": {
+        "vehiculos": [
+          "toyota-land-cruiser-prado-2010"
+        ]
+      },
+      "nota": "Prado con KDSS (barra estabilizadora hidráulica): antes de soltar la bieleta, abre las válvulas del KDSS unas tres vueltas y ciérralas al terminar con el vehículo en el suelo."
+    },
+    {
+      "si": {
+        "vehiculo": {
+          "carroceria": "pickup"
+        }
+      },
+      "nota": "Camioneta: el conjunto es pesado. Usa caballetes de 3 t o más y pide ayuda para sostenerlo al sacarlo."
+    }
+  ]
+}

@@ -365,7 +365,8 @@
     "fabricante": "GM",
     "combustible": "bencina",
     "cilindros": 3,
-    "cilindradaCc": 999
+    "cilindradaCc": 999,
+    "distribucion": "correa bañada en aceite"
   },
   {
     "id": "chevrolet-12",
@@ -373,7 +374,8 @@
     "fabricante": "GM",
     "combustible": "bencina",
     "cilindros": 3,
-    "cilindradaCc": 1199
+    "cilindradaCc": 1199,
+    "distribucion": "correa bañada en aceite"
   },
   {
     "id": "chevrolet-12t",
@@ -381,7 +383,8 @@
     "fabricante": "GM",
     "combustible": "bencina",
     "cilindros": 3,
-    "cilindradaCc": 1199
+    "cilindradaCc": 1199,
+    "distribucion": "correa bañada en aceite"
   },
   {
     "id": "chevrolet-b12d",
@@ -389,7 +392,8 @@
     "fabricante": "GM",
     "combustible": "bencina",
     "cilindros": 4,
-    "cilindradaCc": 1206
+    "cilindradaCc": 1206,
+    "distribucion": "cadena"
   },
   {
     "id": "chevrolet-28-duramax",
@@ -405,7 +409,8 @@
     "fabricante": "GM",
     "combustible": "bencina",
     "cilindros": 8,
-    "cilindradaCc": 5328
+    "cilindradaCc": 5328,
+    "distribucion": "cadena"
   },
   {
     "id": "chevrolet-15t",
@@ -797,7 +802,8 @@
     "fabricante": "Ford",
     "combustible": "bencina",
     "cilindros": 3,
-    "cilindradaCc": 1497
+    "cilindradaCc": 1497,
+    "distribucion": "correa bañada en aceite"
   },
   {
     "id": "ford-16-sigma",
@@ -886,7 +892,8 @@
     "fabricante": "PSA",
     "combustible": "diesel",
     "cilindros": 4,
-    "cilindradaCc": 1499
+    "cilindradaCc": 1499,
+    "distribucion": "correa"
   },
   {
     "id": "psa-16-vti",
@@ -894,7 +901,8 @@
     "fabricante": "PSA",
     "combustible": "bencina",
     "cilindros": 4,
-    "cilindradaCc": 1587
+    "cilindradaCc": 1587,
+    "distribucion": "cadena"
   },
   {
     "id": "renault-h4m",
@@ -911,7 +919,8 @@
     "fabricante": "Renault",
     "combustible": "bencina",
     "cilindros": 3,
-    "cilindradaCc": 999
+    "cilindradaCc": 999,
+    "distribucion": "cadena"
   },
   {
     "id": "renault-k4m",
@@ -1496,7 +1505,8 @@
     "fabricante": "Ford",
     "combustible": "diesel",
     "cilindros": 4,
-    "cilindradaCc": 1996
+    "cilindradaCc": 1996,
+    "distribucion": "correa bañada en aceite"
   },
   {
     "id": "vw-20-tfsi-evo",
@@ -1521,7 +1531,8 @@
     "fabricante": "Cummins",
     "combustible": "diesel",
     "cilindros": 4,
-    "cilindradaCc": 3760
+    "cilindradaCc": 3760,
+    "distribucion": "engranajes"
   },
   {
     "id": "cummins-isb-67",
@@ -1529,7 +1540,8 @@
     "fabricante": "Cummins",
     "combustible": "diesel",
     "cilindros": 6,
-    "cilindradaCc": 6690
+    "cilindradaCc": 6690,
+    "distribucion": "engranajes"
   },
   {
     "id": "cummins-isl-89",
@@ -1537,7 +1549,8 @@
     "fabricante": "Cummins",
     "combustible": "diesel",
     "cilindros": 6,
-    "cilindradaCc": 8900
+    "cilindradaCc": 8900,
+    "distribucion": "engranajes"
   },
   {
     "id": "cummins-isx-15",
@@ -1545,7 +1558,8 @@
     "fabricante": "Cummins",
     "combustible": "diesel",
     "cilindros": 6,
-    "cilindradaCc": 14950
+    "cilindradaCc": 14950,
+    "distribucion": "engranajes"
   },
   {
     "id": "isuzu-4jj1",
@@ -1561,7 +1575,8 @@
     "fabricante": "Isuzu",
     "combustible": "diesel",
     "cilindros": 4,
-    "cilindradaCc": 5193
+    "cilindradaCc": 5193,
+    "distribucion": "engranajes"
   },
   {
     "id": "isuzu-6hk1",
@@ -1569,7 +1584,8 @@
     "fabricante": "Isuzu",
     "combustible": "diesel",
     "cilindros": 6,
-    "cilindradaCc": 7790
+    "cilindradaCc": 7790,
+    "distribucion": "engranajes"
   },
   {
     "id": "hino-n04c",
@@ -1577,7 +1593,8 @@
     "fabricante": "Hino",
     "combustible": "diesel",
     "cilindros": 4,
-    "cilindradaCc": 4009
+    "cilindradaCc": 4009,
+    "distribucion": "engranajes"
   },
   {
     "id": "hino-j05e",
@@ -1585,7 +1602,8 @@
     "fabricante": "Hino",
     "combustible": "diesel",
     "cilindros": 4,
-    "cilindradaCc": 5123
+    "cilindradaCc": 5123,
+    "distribucion": "engranajes"
   },
   {
     "id": "hino-j08e",
@@ -1593,7 +1611,8 @@
     "fabricante": "Hino",
     "combustible": "diesel",
     "cilindros": 6,
-    "cilindradaCc": 7684
+    "cilindradaCc": 7684,
+    "distribucion": "engranajes"
   },
   {
     "id": "fuso-4p10",
@@ -1617,7 +1636,8 @@
     "fabricante": "Mercedes-Benz",
     "combustible": "diesel",
     "cilindros": 4,
-    "cilindradaCc": 4800
+    "cilindradaCc": 4800,
+    "distribucion": "engranajes"
   },
   {
     "id": "mb-om926",
@@ -1625,7 +1645,8 @@
     "fabricante": "Mercedes-Benz",
     "combustible": "diesel",
     "cilindros": 6,
-    "cilindradaCc": 7200
+    "cilindradaCc": 7200,
+    "distribucion": "engranajes"
   },
   {
     "id": "mb-om457",
@@ -1633,7 +1654,8 @@
     "fabricante": "Mercedes-Benz",
     "combustible": "diesel",
     "cilindros": 6,
-    "cilindradaCc": 11967
+    "cilindradaCc": 11967,
+    "distribucion": "engranajes"
   },
   {
     "id": "mb-om471",
@@ -1641,7 +1663,8 @@
     "fabricante": "Mercedes-Benz",
     "combustible": "diesel",
     "cilindros": 6,
-    "cilindradaCc": 12809
+    "cilindradaCc": 12809,
+    "distribucion": "engranajes"
   },
   {
     "id": "volvo-d13",
@@ -1649,7 +1672,8 @@
     "fabricante": "Volvo",
     "combustible": "diesel",
     "cilindros": 6,
-    "cilindradaCc": 12777
+    "cilindradaCc": 12777,
+    "distribucion": "engranajes"
   },
   {
     "id": "volvo-d11",
@@ -1657,7 +1681,8 @@
     "fabricante": "Volvo",
     "combustible": "diesel",
     "cilindros": 6,
-    "cilindradaCc": 10837
+    "cilindradaCc": 10837,
+    "distribucion": "engranajes"
   },
   {
     "id": "scania-dc13",
@@ -1665,7 +1690,8 @@
     "fabricante": "Scania",
     "combustible": "diesel",
     "cilindros": 6,
-    "cilindradaCc": 12740
+    "cilindradaCc": 12740,
+    "distribucion": "engranajes"
   },
   {
     "id": "detroit-dd15",
@@ -1673,7 +1699,8 @@
     "fabricante": "Detroit Diesel",
     "combustible": "diesel",
     "cilindros": 6,
-    "cilindradaCc": 14800
+    "cilindradaCc": 14800,
+    "distribucion": "engranajes"
   },
   {
     "id": "paccar-mx13",
@@ -1681,7 +1708,8 @@
     "fabricante": "PACCAR",
     "combustible": "diesel",
     "cilindros": 6,
-    "cilindradaCc": 12900
+    "cilindradaCc": 12900,
+    "distribucion": "engranajes"
   },
   {
     "id": "iveco-cursor13",
@@ -1689,7 +1717,8 @@
     "fabricante": "FPT Iveco",
     "combustible": "diesel",
     "cilindros": 6,
-    "cilindradaCc": 12880
+    "cilindradaCc": 12880,
+    "distribucion": "engranajes"
   },
   {
     "id": "man-d08",
@@ -1697,7 +1726,8 @@
     "fabricante": "MAN",
     "combustible": "diesel",
     "cilindros": 6,
-    "cilindradaCc": 6871
+    "cilindradaCc": 6871,
+    "distribucion": "engranajes"
   },
   {
     "id": "weichai-wd615",
@@ -1705,7 +1735,8 @@
     "fabricante": "Weichai",
     "combustible": "diesel",
     "cilindros": 6,
-    "cilindradaCc": 9726
+    "cilindradaCc": 9726,
+    "distribucion": "engranajes"
   },
   {
     "id": "weichai-wp12",
@@ -1713,7 +1744,8 @@
     "fabricante": "Weichai",
     "combustible": "diesel",
     "cilindros": 6,
-    "cilindradaCc": 11596
+    "cilindradaCc": 11596,
+    "distribucion": "engranajes"
   },
   {
     "id": "toyota-2kd-ftv",
@@ -1943,7 +1975,8 @@
     "fabricante": "Mitsubishi",
     "combustible": "diesel",
     "cilindros": 4,
-    "cilindradaCc": 3200
+    "cilindradaCc": 3200,
+    "distribucion": "engranajes"
   },
   {
     "id": "psa-14-tu3",
@@ -1978,7 +2011,8 @@
     "fabricante": "PSA",
     "combustible": "diesel",
     "cilindros": 4,
-    "cilindradaCc": 2179
+    "cilindradaCc": 2179,
+    "distribucion": "cadena"
   },
   {
     "id": "changan-19-diesel",
@@ -2100,7 +2134,8 @@
     "fabricante": "Scania",
     "combustible": "diesel",
     "cilindros": 5,
-    "cilindradaCc": 9290
+    "cilindradaCc": 9290,
+    "distribucion": "engranajes"
   },
   {
     "id": "iveco-f1c-30",
@@ -2116,7 +2151,8 @@
     "fabricante": "FPT Iveco",
     "combustible": "diesel",
     "cilindros": 6,
-    "cilindradaCc": 6728
+    "cilindradaCc": 6728,
+    "distribucion": "engranajes"
   },
   {
     "id": "man-d2676",
@@ -2124,7 +2160,8 @@
     "fabricante": "MAN",
     "combustible": "diesel",
     "cilindros": 6,
-    "cilindradaCc": 12419
+    "cilindradaCc": 12419,
+    "distribucion": "engranajes"
   },
   {
     "id": "paccar-mx11",
@@ -2132,7 +2169,8 @@
     "fabricante": "PACCAR",
     "combustible": "diesel",
     "cilindros": 6,
-    "cilindradaCc": 10837
+    "cilindradaCc": 10837,
+    "distribucion": "engranajes"
   },
   {
     "id": "renault-dti13",
@@ -2140,7 +2178,8 @@
     "fabricante": "Renault Trucks",
     "combustible": "diesel",
     "cilindros": 6,
-    "cilindradaCc": 12777
+    "cilindradaCc": 12777,
+    "distribucion": "engranajes"
   },
   {
     "id": "hino-e13c",
@@ -2148,7 +2187,8 @@
     "fabricante": "Hino",
     "combustible": "diesel",
     "cilindros": 6,
-    "cilindradaCc": 12913
+    "cilindradaCc": 12913,
+    "distribucion": "engranajes"
   },
   {
     "id": "faw-ca6dm",
@@ -2156,7 +2196,8 @@
     "fabricante": "FAW",
     "combustible": "diesel",
     "cilindros": 6,
-    "cilindradaCc": 11040
+    "cilindradaCc": 11040,
+    "distribucion": "engranajes"
   },
   {
     "id": "mack-mp8",
@@ -2164,7 +2205,8 @@
     "fabricante": "Mack",
     "combustible": "diesel",
     "cilindros": 6,
-    "cilindradaCc": 12777
+    "cilindradaCc": 12777,
+    "distribucion": "engranajes"
   },
   {
     "id": "toyota-wa-ve",
@@ -2172,7 +2214,8 @@
     "fabricante": "Toyota",
     "combustible": "bencina",
     "cilindros": 3,
-    "cilindradaCc": 1198
+    "cilindradaCc": 1198,
+    "distribucion": "cadena"
   },
   {
     "id": "changan-14t",
@@ -2269,7 +2312,8 @@
     "fabricante": "Toyota",
     "combustible": "bencina",
     "cilindros": 3,
-    "cilindradaCc": 1618
+    "cilindradaCc": 1618,
+    "distribucion": "cadena"
   },
   {
     "id": "toyota-2nr-fbe",

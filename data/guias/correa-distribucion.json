@@ -24,6 +24,12 @@
         "distribucion": "cadena"
       },
       "motivo": "El {{motor|motor}} tiene cadena de distribución, no correa. Revisa la guía del kit de cadena."
+    },
+    {
+      "si": {
+        "distribucion": "engranajes"
+      },
+      "motivo": "El {{motor|motor}} mueve la distribución con engranajes: no tiene correa ni cadena de distribución que cambiar por mantenimiento."
     }
   ],
   "alternativas": [
@@ -185,9 +191,21 @@
         "combustible": "diesel"
       },
       "nota": "Diésel: además de las levas, la correa puede mover la bomba de inyección. Su piñón también tiene marca o pasador de calado, y un error deja el motor sin arrancar o humeando."
+    },
+    {
+      "si": {
+        "distribucion": "correa bañada en aceite"
+      },
+      "nota": "El {{motor|motor}} usa correa de distribución bañada en aceite. Va dentro del motor, se revisa y cambia según los kilómetros o el desgaste que indica el fabricante, y necesita las herramientas de calado específicas del motor. Usa solo el aceite con la norma exacta del manual: un aceite equivocado degrada la correa."
     }
   ],
   "para": [
     "auto"
+  ],
+  "avisoSiFalta": [
+    {
+      "motor": "distribucion",
+      "nota": "Todavía no tenemos confirmado si el {{motor|motor}} usa correa o cadena de distribución. Antes de comprar repuestos, revisa el manual o mira la tapa de distribución: la correa va tras una tapa plástica y la cadena tras una tapa metálica con aceite."
+    }
   ]
 }

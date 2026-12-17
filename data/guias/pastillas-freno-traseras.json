@@ -189,5 +189,11 @@
   ],
   "para": [
     "auto"
+  ],
+  "avisoSiFalta": [
+    {
+      "vehiculo": "frenoTrasero",
+      "nota": "Según la versión, este modelo puede traer frenos traseros de disco o de tambor. Saca la rueda trasera y confirma cuál tiene antes de comprar repuestos."
+    }
   ]
 }

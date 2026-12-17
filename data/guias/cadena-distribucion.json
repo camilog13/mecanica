@@ -24,6 +24,18 @@
         "distribucion": "correa"
       },
       "motivo": "El {{motor|motor}} tiene correa de distribución, no cadena. Revisa la guía de correa de distribución."
+    },
+    {
+      "si": {
+        "distribucion": "engranajes"
+      },
+      "motivo": "El {{motor|motor}} mueve la distribución con engranajes: no tiene correa ni cadena de distribución que cambiar por mantenimiento."
+    },
+    {
+      "si": {
+        "distribucion": "correa bañada en aceite"
+      },
+      "motivo": "El {{motor|motor}} usa correa de distribución bañada en aceite, no cadena. Revisa la guía de correa de distribución."
     }
   ],
   "alternativas": [
@@ -179,5 +191,11 @@
   ],
   "para": [
     "auto"
+  ],
+  "avisoSiFalta": [
+    {
+      "motor": "distribucion",
+      "nota": "Todavía no tenemos confirmado si el {{motor|motor}} usa correa o cadena de distribución. Antes de comprar repuestos, revisa el manual o mira la tapa de distribución: la correa va tras una tapa plástica y la cadena tras una tapa metálica con aceite."
+    }
   ]
 }

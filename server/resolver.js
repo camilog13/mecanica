@@ -140,6 +140,18 @@ function notasAltaTension(ctx) {
   return ['Vehículo con sistema de alto voltaje: no toques cables ni conectores naranjos. Ante cualquier duda, el trabajo eléctrico de alto voltaje se hace solo con capacitación y equipo de protección para vehículos eléctricos.'];
 }
 
+/**
+ * Avisos cuando falta un dato que cambia el trabajo (por ejemplo, si el motor usa correa o cadena).
+ * avisoSiFalta: [{ motor: 'distribucion', nota }] o [{ vehiculo: 'frenoTrasero', nota }]
+ */
+function avisosPorFalta(g, ctx) {
+  return (g.avisoSiFalta || []).filter((a) => {
+    if (a.motor) return !!ctx.motor && (ctx.motor[a.motor] === undefined || ctx.motor[a.motor] === null);
+    if (a.vehiculo) return !!ctx.vehiculo && (ctx.vehiculo[a.vehiculo] === undefined || ctx.vehiculo[a.vehiculo] === null);
+    return false;
+  }).map((a) => a.nota);
+}
+
 function resolverGuia(g, ctx) {
   const variantes = [...(g.variantes || [])];
   // Compatibilidad: las notas simples por vehículo se tratan como variantes sin cambios de pasos.
@@ -167,7 +179,7 @@ function resolverGuia(g, ctx) {
   const { ficha, fuentes: fuentesFicha } = fichaDe(ctx);
   const datos = { ...ficha, motor: ctx.motor?.nombre, cilindros: ctx.motor?.cilindros, combustible: ctx.motor?.combustible, caja: ctx.caja?.nombre };
 
-  const { variantes: _v, notasVehiculo: _n, ...resto } = g;
+  const { variantes: _v, notasVehiculo: _n, avisoSiFalta: _a, ...resto } = g;
   return completarProfundo(
     {
       ...resto,
@@ -175,7 +187,7 @@ function resolverGuia(g, ctx) {
       torques: (torques || []).map((x) => torqueConDato(x, datos)),
       ficha: Object.keys(ficha).length ? ficha : null,
       fuentesFicha,
-      notas: [...notasAltaTension(ctx), ...aplicadas.filter((v) => v.nota).map((v) => v.nota)],
+      notas: [...notasAltaTension(ctx), ...avisosPorFalta(g, ctx), ...aplicadas.filter((v) => v.nota).map((v) => v.nota)],
       noAplica: motivoNoAplica(g, ctx),
       necesitaMotor: !ctx.motor && (ctx.motoresVehiculo?.length ?? 0) > 1,
       motor: ctx.motor ? { ...ctx.motor } : null,

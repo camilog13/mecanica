@@ -3756,7 +3756,8 @@
         "tipo": "automatica",
         "nombre": "Automática de 5 velocidades"
       }
-    ]
+    ],
+    "suspensionDelantera": "mcpherson"
   },
   {
     "id": "audi-a3-2013",

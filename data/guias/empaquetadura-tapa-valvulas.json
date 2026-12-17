@@ -153,7 +153,24 @@
       "si": {
         "combustible": "diesel"
       },
-      "nota": "Diésel: en muchos motores los inyectores pasan a través de la tapa. Revisa los sellos de los inyectores y no los golpees al sacar la tapa."
+      "pasos": {
+        "reemplazar": {
+          "1": {
+            "titulo": "Saca conectores, cañerías y respiradero",
+            "detalle": [
+              "Desconecta los conectores de inyectores y bujías de precalentamiento que pasen sobre la tapa, y la manguera del respiradero del cárter.",
+              "Si los inyectores o sus cañerías atraviesan la tapa, tapa cada conexión abierta para que no entre suciedad al sistema de inyección.",
+              "Marca lo que pueda confundirse."
+            ]
+          },
+          "8": {
+            "titulo": "Conecta todo y revisa",
+            "detalle": [
+              "Monta conectores, cañerías y la manguera del respiradero. Arranca y deja calentar: revisa que no haya filtraciones por el borde de la tapa."
+            ]
+          }
+        }
+      }
     }
   ],
   "para": [

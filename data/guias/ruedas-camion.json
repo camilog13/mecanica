@@ -104,7 +104,7 @@
       ],
       "torque": {
         "componente": "Tuercas de rueda",
-        "valor": "según el fabricante",
+        "valor": "según el fabricante. En ruedas centradas por maza con tuercas M22x1,5, Accuride indica 450 a 500 lb·pie (unos 610 a 680 N·m)",
         "verificar": true,
         "dato": "ruedas.pernosRuedaNm"
       },

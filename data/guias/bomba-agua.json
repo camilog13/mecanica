@@ -127,7 +127,46 @@
       "si": {
         "distribucion": "cadena"
       },
-      "nota": "El {{motor|motor}} tiene cadena de distribución: la bomba suele ir por fuera, movida por la correa de accesorios o eléctrica. Confirma en el manual antes de desarmar."
+      "nota": "El {{motor|motor}} tiene cadena de distribución: la bomba suele ir por fuera, movida por la correa de accesorios o eléctrica. Confirma en el manual antes de desarmar.",
+      "pasos": {
+        "reemplazar": {
+          "1": {
+            "titulo": "Llega a la bomba",
+            "detalle": [
+              "En el {{motor|motor}} la distribución va por cadena, así que la bomba suele estar por fuera: saca la correa de accesorios y la polea de la bomba.",
+              "Si en este motor la bomba va detrás de la tapa de la cadena o es eléctrica, sigue el procedimiento del manual de servicio."
+            ]
+          },
+          "5": {
+            "titulo": "Vuelve a armar la correa",
+            "detalle": [
+              "Monta la correa de accesorios siguiendo el diagrama de recorrido y verifica que quede centrada en cada polea."
+            ]
+          }
+        }
+      }
+    },
+    {
+      "si": {
+        "distribucion": "engranajes"
+      },
+      "nota": "El {{motor|motor}} mueve la distribución con engranajes: la bomba de agua va movida por la correa de accesorios o por un engranaje. Confirma en el manual antes de desarmar.",
+      "pasos": {
+        "reemplazar": {
+          "1": {
+            "titulo": "Llega a la bomba",
+            "detalle": [
+              "Saca la correa de accesorios y la polea de la bomba. Si la bomba va movida por engranaje, sigue el procedimiento del manual de servicio."
+            ]
+          },
+          "5": {
+            "titulo": "Vuelve a armar la correa",
+            "detalle": [
+              "Monta la correa de accesorios siguiendo el diagrama de recorrido y verifica que quede centrada en cada polea."
+            ]
+          }
+        }
+      }
     }
   ],
   "para": [

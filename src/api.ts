@@ -28,7 +28,7 @@ export const tiempo = (m: number) => (m < 60 ? `${m} min` : `${Math.floor(m / 60
 export const nombreVehiculo = (v: { marca: string; modelo: string }) => `${v.marca} ${v.modelo}`;
 export const rangoAnios = (a: [number, number?]) => `${a[0]} a ${a[1] ?? 'hoy'}`;
 export const COMBUSTIBLE = { bencina: 'Bencina', diesel: 'Diésel', hibrido: 'Híbrido', electrico: 'Eléctrico' } as const;
-export const CARROCERIA: Record<string, string> = { hatchback: 'Hatchback', sedan: 'Sedán', suv: 'SUV', pickup: 'Camioneta', van: 'Furgón o van', descapotable: 'Descapotable', camion: 'Camión' };
+export const CARROCERIA: Record<string, string> = { hatchback: 'Hatchback', sedan: 'Sedán', suv: 'SUV', pickup: 'Camioneta', van: 'Furgón o van', descapotable: 'Descapotable', camion: 'Camión', coupe: 'Coupé' };
 export const CLASE_CAMION: Record<string, string> = { liviano: 'Camión liviano', mediano: 'Camión mediano', pesado: 'Camión pesado' };
 export const SUSPENSION: Record<string, string> = { mcpherson: 'McPherson', 'doble-horquilla': 'doble horquilla', 'eje-rigido': 'eje rígido', multibrazo: 'multibrazo' };
 export const TIPO_CAJA: Record<string, string> = {

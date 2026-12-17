@@ -7491,5 +7491,3124 @@
     ],
     "frenos": "aire",
     "voltaje": 24
+  },
+  {
+    "id": "toyota-hilux-2005",
+    "marca": "Toyota",
+    "modelo": "Hilux",
+    "generacion": "Sexta y séptima generación (AN10 / AN20)",
+    "anios": [
+      2005,
+      2015
+    ],
+    "motores": [
+      "toyota-2kd-ftv",
+      "toyota-1kd-ftv",
+      "toyota-2tr-fe"
+    ],
+    "traccion": "Trasera o 4x4",
+    "carroceria": "pickup",
+    "suspensionDelantera": "doble-horquilla",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      },
+      {
+        "id": "a4",
+        "tipo": "automatica",
+        "nombre": "Automática de 4 velocidades",
+        "motores": [
+          "toyota-1kd-ftv",
+          "toyota-2tr-fe"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "toyota-yaris-2006",
+    "marca": "Toyota",
+    "modelo": "Yaris",
+    "generacion": "XP90",
+    "anios": [
+      2006,
+      2013
+    ],
+    "motores": [
+      "toyota-1nz-fe",
+      "toyota-2nz-fe"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "sedan",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      },
+      {
+        "id": "a4",
+        "tipo": "automatica",
+        "nombre": "Automática de 4 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "toyota-yaris-cross-2024",
+    "marca": "Toyota",
+    "modelo": "Yaris Cross",
+    "generacion": "Primera generación",
+    "anios": [
+      2024
+    ],
+    "motores": [
+      "toyota-2nr-ve"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "cajas": [
+      {
+        "id": "cvt",
+        "tipo": "cvt",
+        "nombre": "Automática CVT"
+      }
+    ]
+  },
+  {
+    "id": "toyota-raize-2021",
+    "marca": "Toyota",
+    "modelo": "Raize",
+    "generacion": "Primera generación",
+    "anios": [
+      2021
+    ],
+    "motores": [
+      "toyota-1kr-vet"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      },
+      {
+        "id": "cvt",
+        "tipo": "cvt",
+        "nombre": "Automática CVT"
+      }
+    ]
+  },
+  {
+    "id": "toyota-land-cruiser-70-2007",
+    "marca": "Toyota",
+    "modelo": "Land Cruiser 70",
+    "generacion": "Serie 70",
+    "anios": [
+      2007
+    ],
+    "motores": [
+      "toyota-1vd-ftv",
+      "toyota-1hz"
+    ],
+    "traccion": "Trasera o 4x4",
+    "carroceria": "pickup",
+    "suspensionDelantera": "eje-rigido",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "toyota-land-cruiser-300-2022",
+    "marca": "Toyota",
+    "modelo": "Land Cruiser 300",
+    "generacion": "J300",
+    "anios": [
+      2022
+    ],
+    "motores": [
+      "toyota-f33a-ftv",
+      "toyota-v35a-fts"
+    ],
+    "traccion": "Trasera o 4x4",
+    "carroceria": "suv",
+    "suspensionDelantera": "doble-horquilla",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "a10",
+        "tipo": "automatica",
+        "nombre": "Automática de 10 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "toyota-corolla-2002",
+    "marca": "Toyota",
+    "modelo": "Corolla",
+    "generacion": "E120",
+    "anios": [
+      2002,
+      2008
+    ],
+    "motores": [
+      "toyota-1zz-fe",
+      "toyota-3zz-fe"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "sedan",
+    "suspensionDelantera": "mcpherson",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      },
+      {
+        "id": "a4",
+        "tipo": "automatica",
+        "nombre": "Automática de 4 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "toyota-tundra-2022",
+    "marca": "Toyota",
+    "modelo": "Tundra",
+    "generacion": "Tercera generación",
+    "anios": [
+      2022
+    ],
+    "motores": [
+      "toyota-v35a-fts"
+    ],
+    "traccion": "Trasera o 4x4",
+    "carroceria": "pickup",
+    "suspensionDelantera": "doble-horquilla",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "a10",
+        "tipo": "automatica",
+        "nombre": "Automática de 10 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "toyota-highlander-2020",
+    "marca": "Toyota",
+    "modelo": "Highlander",
+    "generacion": "XU70",
+    "anios": [
+      2020
+    ],
+    "motores": [
+      "toyota-2gr-fks",
+      "toyota-a25a-fxs"
+    ],
+    "traccion": "Integral",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "a8",
+        "tipo": "automatica",
+        "nombre": "Automática de 8 velocidades",
+        "motores": [
+          "toyota-2gr-fks"
+        ]
+      },
+      {
+        "id": "hibrida",
+        "tipo": "hibrida",
+        "nombre": "Transmisión híbrida e-CVT",
+        "motores": [
+          "toyota-a25a-fxs"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "toyota-sienna-2021",
+    "marca": "Toyota",
+    "modelo": "Sienna",
+    "generacion": "XL40",
+    "anios": [
+      2021
+    ],
+    "motores": [
+      "toyota-a25a-fxs"
+    ],
+    "traccion": "Trasera o integral",
+    "carroceria": "van",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "hibrida",
+        "tipo": "hibrida",
+        "nombre": "Transmisión híbrida e-CVT"
+      }
+    ]
+  },
+  {
+    "id": "toyota-rav4-2006",
+    "marca": "Toyota",
+    "modelo": "RAV4",
+    "generacion": "XA30",
+    "anios": [
+      2006,
+      2012
+    ],
+    "motores": [
+      "toyota-2az-fe"
+    ],
+    "traccion": "Integral",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      },
+      {
+        "id": "a4",
+        "tipo": "automatica",
+        "nombre": "Automática de 4 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "hyundai-accent-2006",
+    "marca": "Hyundai",
+    "modelo": "Accent",
+    "generacion": "MC",
+    "anios": [
+      2006,
+      2011
+    ],
+    "motores": [
+      "hyundai-alpha-14",
+      "hyundai-alpha-16"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "sedan",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      },
+      {
+        "id": "a4",
+        "tipo": "automatica",
+        "nombre": "Automática de 4 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "hyundai-getz-2002",
+    "marca": "Hyundai",
+    "modelo": "Getz",
+    "generacion": "TB",
+    "anios": [
+      2002,
+      2011
+    ],
+    "motores": [
+      "hyundai-epsilon-11",
+      "hyundai-alpha-14"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "hatchback",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      },
+      {
+        "id": "a4",
+        "tipo": "automatica",
+        "nombre": "Automática de 4 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "hyundai-tucson-2005",
+    "marca": "Hyundai",
+    "modelo": "Tucson",
+    "generacion": "JM",
+    "anios": [
+      2005,
+      2010
+    ],
+    "motores": [
+      "hyundai-beta-20"
+    ],
+    "traccion": "Integral",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      },
+      {
+        "id": "a4",
+        "tipo": "automatica",
+        "nombre": "Automática de 4 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "hyundai-elantra-2007",
+    "marca": "Hyundai",
+    "modelo": "Elantra",
+    "generacion": "HD",
+    "anios": [
+      2007,
+      2011
+    ],
+    "motores": [
+      "hyundai-gamma-16"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "sedan",
+    "suspensionDelantera": "mcpherson",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      },
+      {
+        "id": "a4",
+        "tipo": "automatica",
+        "nombre": "Automática de 4 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "hyundai-palisade-2020",
+    "marca": "Hyundai",
+    "modelo": "Palisade",
+    "generacion": "LX2",
+    "anios": [
+      2020
+    ],
+    "motores": [
+      "hyundai-38-lambda",
+      "hyundai-22-crdi"
+    ],
+    "traccion": "Integral",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "a8",
+        "tipo": "automatica",
+        "nombre": "Automática de 8 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "hyundai-i10-2008",
+    "marca": "Hyundai",
+    "modelo": "i10",
+    "generacion": "PA",
+    "anios": [
+      2008,
+      2013
+    ],
+    "motores": [
+      "hyundai-epsilon-11",
+      "hyundai-kappa-12"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "hatchback",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      },
+      {
+        "id": "a4",
+        "tipo": "automatica",
+        "nombre": "Automática de 4 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "kia-rio-2006",
+    "marca": "Kia",
+    "modelo": "Rio",
+    "generacion": "JB",
+    "anios": [
+      2006,
+      2011
+    ],
+    "motores": [
+      "hyundai-alpha-14",
+      "hyundai-alpha-16"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "sedan",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      },
+      {
+        "id": "a4",
+        "tipo": "automatica",
+        "nombre": "Automática de 4 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "kia-cerato-2009",
+    "marca": "Kia",
+    "modelo": "Cerato",
+    "generacion": "TD",
+    "anios": [
+      2009,
+      2013
+    ],
+    "motores": [
+      "hyundai-gamma-16"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "sedan",
+    "suspensionDelantera": "mcpherson",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      },
+      {
+        "id": "a4",
+        "tipo": "automatica",
+        "nombre": "Automática de 4 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "kia-sportage-2005",
+    "marca": "Kia",
+    "modelo": "Sportage",
+    "generacion": "JE",
+    "anios": [
+      2005,
+      2010
+    ],
+    "motores": [
+      "hyundai-beta-20"
+    ],
+    "traccion": "Integral",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      },
+      {
+        "id": "a4",
+        "tipo": "automatica",
+        "nombre": "Automática de 4 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "kia-stonic-2018",
+    "marca": "Kia",
+    "modelo": "Stonic",
+    "generacion": "YB",
+    "anios": [
+      2018
+    ],
+    "motores": [
+      "kia-kappa-14"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      },
+      {
+        "id": "a6",
+        "tipo": "automatica",
+        "nombre": "Automática de 6 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "kia-telluride-2020",
+    "marca": "Kia",
+    "modelo": "Telluride",
+    "generacion": "ON",
+    "anios": [
+      2020
+    ],
+    "motores": [
+      "hyundai-38-lambda"
+    ],
+    "traccion": "Integral",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "a8",
+        "tipo": "automatica",
+        "nombre": "Automática de 8 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-aveo-2006",
+    "marca": "Chevrolet",
+    "modelo": "Aveo",
+    "generacion": "T250",
+    "anios": [
+      2006,
+      2018
+    ],
+    "motores": [
+      "chevrolet-f14d3",
+      "chevrolet-f16d3"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "sedan",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      },
+      {
+        "id": "a4",
+        "tipo": "automatica",
+        "nombre": "Automática de 4 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-optra-2004",
+    "marca": "Chevrolet",
+    "modelo": "Optra",
+    "generacion": "J200",
+    "anios": [
+      2004,
+      2012
+    ],
+    "motores": [
+      "chevrolet-f16d3",
+      "chevrolet-t18sed"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "sedan",
+    "suspensionDelantera": "mcpherson",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      },
+      {
+        "id": "a4",
+        "tipo": "automatica",
+        "nombre": "Automática de 4 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-spark-2010",
+    "marca": "Chevrolet",
+    "modelo": "Spark",
+    "generacion": "M300",
+    "anios": [
+      2010,
+      2015
+    ],
+    "motores": [
+      "chevrolet-b10d",
+      "chevrolet-b12d"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "hatchback",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-captiva-2019",
+    "marca": "Chevrolet",
+    "modelo": "Captiva",
+    "generacion": "Segunda generación",
+    "anios": [
+      2019,
+      2023
+    ],
+    "motores": [
+      "chevrolet-15t"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      },
+      {
+        "id": "cvt",
+        "tipo": "cvt",
+        "nombre": "Automática CVT"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-n400-max-2021",
+    "marca": "Chevrolet",
+    "modelo": "N400 Max",
+    "generacion": "Primera generación",
+    "anios": [
+      2021
+    ],
+    "motores": [
+      "chevrolet-n400-15"
+    ],
+    "traccion": "Trasera",
+    "carroceria": "van",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-d-max-2006",
+    "marca": "Chevrolet",
+    "modelo": "D-Max",
+    "generacion": "Segunda generación",
+    "anios": [
+      2006,
+      2015
+    ],
+    "motores": [
+      "isuzu-4jj1"
+    ],
+    "traccion": "Trasera o 4x4",
+    "carroceria": "pickup",
+    "suspensionDelantera": "doble-horquilla",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-malibu-2016",
+    "marca": "Chevrolet",
+    "modelo": "Malibu",
+    "generacion": "Novena generación",
+    "anios": [
+      2016,
+      2024
+    ],
+    "motores": [
+      "chevrolet-15t"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "sedan",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "a6",
+        "tipo": "automatica",
+        "nombre": "Automática de 6 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "nissan-v16-1990",
+    "marca": "Nissan",
+    "modelo": "V16",
+    "generacion": "B13",
+    "anios": [
+      1990,
+      2013
+    ],
+    "motores": [
+      "nissan-ga16de"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "sedan",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "nissan-altima-2013",
+    "marca": "Nissan",
+    "modelo": "Altima",
+    "generacion": "L33",
+    "anios": [
+      2013,
+      2018
+    ],
+    "motores": [
+      "nissan-qr25de"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "sedan",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "cvt",
+        "tipo": "cvt",
+        "nombre": "Automática CVT"
+      }
+    ]
+  },
+  {
+    "id": "nissan-terrano-2008",
+    "marca": "Nissan",
+    "modelo": "Terrano",
+    "generacion": "D22",
+    "anios": [
+      2008,
+      2015
+    ],
+    "motores": [
+      "nissan-yd25"
+    ],
+    "traccion": "Trasera o 4x4",
+    "carroceria": "pickup",
+    "suspensionDelantera": "doble-horquilla",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "mitsubishi-l200-2006",
+    "marca": "Mitsubishi",
+    "modelo": "L200",
+    "generacion": "Cuarta generación (Katana)",
+    "anios": [
+      2006,
+      2015
+    ],
+    "motores": [
+      "mitsubishi-4d56"
+    ],
+    "traccion": "Trasera o 4x4",
+    "carroceria": "pickup",
+    "suspensionDelantera": "doble-horquilla",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      },
+      {
+        "id": "a4",
+        "tipo": "automatica",
+        "nombre": "Automática de 4 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "mitsubishi-lancer-2004",
+    "marca": "Mitsubishi",
+    "modelo": "Lancer",
+    "generacion": "CS",
+    "anios": [
+      2004,
+      2012
+    ],
+    "motores": [
+      "mitsubishi-4g18"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "sedan",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      },
+      {
+        "id": "a4",
+        "tipo": "automatica",
+        "nombre": "Automática de 4 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "mitsubishi-lancer-2008",
+    "marca": "Mitsubishi",
+    "modelo": "Lancer",
+    "generacion": "CY",
+    "anios": [
+      2008,
+      2017
+    ],
+    "motores": [
+      "mitsubishi-4b11"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "sedan",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      },
+      {
+        "id": "cvt",
+        "tipo": "cvt",
+        "nombre": "Automática CVT"
+      }
+    ]
+  },
+  {
+    "id": "mitsubishi-montero-2007",
+    "marca": "Mitsubishi",
+    "modelo": "Montero",
+    "generacion": "V80",
+    "anios": [
+      2007,
+      2021
+    ],
+    "motores": [
+      "mitsubishi-4m41"
+    ],
+    "traccion": "Integral",
+    "carroceria": "suv",
+    "suspensionDelantera": "doble-horquilla",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      },
+      {
+        "id": "a5",
+        "tipo": "automatica",
+        "nombre": "Automática de 5 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "suzuki-alto-2010",
+    "marca": "Suzuki",
+    "modelo": "Alto",
+    "generacion": "K10",
+    "anios": [
+      2010
+    ],
+    "motores": [
+      "suzuki-k10b"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "hatchback",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "suzuki-xl7-2020",
+    "marca": "Suzuki",
+    "modelo": "XL7",
+    "generacion": "Primera generación",
+    "anios": [
+      2020
+    ],
+    "motores": [
+      "suzuki-k15b"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      },
+      {
+        "id": "a4",
+        "tipo": "automatica",
+        "nombre": "Automática de 4 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "suzuki-s-cross-2014",
+    "marca": "Suzuki",
+    "modelo": "S-Cross",
+    "generacion": "Primera generación",
+    "anios": [
+      2014,
+      2021
+    ],
+    "motores": [
+      "suzuki-m16a",
+      "suzuki-k14c"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      },
+      {
+        "id": "at",
+        "tipo": "automatica",
+        "nombre": "Automática"
+      }
+    ]
+  },
+  {
+    "id": "peugeot-206-1999",
+    "marca": "Peugeot",
+    "modelo": "206",
+    "generacion": "206",
+    "anios": [
+      1999,
+      2012
+    ],
+    "motores": [
+      "psa-14-tu3",
+      "psa-16-tu5"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "hatchback",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      },
+      {
+        "id": "a4",
+        "tipo": "automatica",
+        "nombre": "Automática de 4 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "peugeot-207-compact-2008",
+    "marca": "Peugeot",
+    "modelo": "207 Compact",
+    "generacion": "207 Compact",
+    "anios": [
+      2008,
+      2014
+    ],
+    "motores": [
+      "psa-14-tu3",
+      "psa-16-tu5"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "hatchback",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "peugeot-landtrek-2021",
+    "marca": "Peugeot",
+    "modelo": "Landtrek",
+    "generacion": "Primera generación",
+    "anios": [
+      2021
+    ],
+    "motores": [
+      "peugeot-19-turbodiesel"
+    ],
+    "traccion": "Trasera o 4x4",
+    "carroceria": "pickup",
+    "suspensionDelantera": "doble-horquilla",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      },
+      {
+        "id": "a6",
+        "tipo": "automatica",
+        "nombre": "Automática de 6 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "peugeot-expert-2017",
+    "marca": "Peugeot",
+    "modelo": "Expert",
+    "generacion": "Tercera generación",
+    "anios": [
+      2017
+    ],
+    "motores": [
+      "psa-15-bluehdi",
+      "psa-20-bluehdi"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "van",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "peugeot-boxer-2014",
+    "marca": "Peugeot",
+    "modelo": "Boxer",
+    "generacion": "Tercera generación",
+    "anios": [
+      2014
+    ],
+    "motores": [
+      "psa-22-bluehdi"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "van",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "peugeot-rifter-2019",
+    "marca": "Peugeot",
+    "modelo": "Rifter",
+    "generacion": "Primera generación",
+    "anios": [
+      2019
+    ],
+    "motores": [
+      "psa-15-bluehdi"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "van",
+    "suspensionDelantera": "mcpherson",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "citroen-jumpy-2017",
+    "marca": "Citroën",
+    "modelo": "Jumpy",
+    "generacion": "Tercera generación",
+    "anios": [
+      2017
+    ],
+    "motores": [
+      "psa-15-bluehdi",
+      "psa-20-bluehdi"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "van",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "citroen-jumper-2014",
+    "marca": "Citroën",
+    "modelo": "Jumper",
+    "generacion": "Tercera generación",
+    "anios": [
+      2014
+    ],
+    "motores": [
+      "psa-22-bluehdi"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "van",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "renault-kangoo-2008",
+    "marca": "Renault",
+    "modelo": "Kangoo",
+    "generacion": "Segunda generación",
+    "anios": [
+      2008,
+      2021
+    ],
+    "motores": [
+      "renault-k4m",
+      "renault-k9k"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "van",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "renault-symbol-2000",
+    "marca": "Renault",
+    "modelo": "Symbol",
+    "generacion": "Clio II Symbol",
+    "anios": [
+      2000,
+      2012
+    ],
+    "motores": [
+      "renault-k7j"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "sedan",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "fiat-palio-2004",
+    "marca": "Fiat",
+    "modelo": "Palio",
+    "generacion": "Segunda generación",
+    "anios": [
+      2004,
+      2017
+    ],
+    "motores": [
+      "fiat-14-fire"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "hatchback",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "fiat-siena-2004",
+    "marca": "Fiat",
+    "modelo": "Siena",
+    "generacion": "Segunda generación",
+    "anios": [
+      2004,
+      2017
+    ],
+    "motores": [
+      "fiat-14-fire"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "sedan",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "fiat-uno-2011",
+    "marca": "Fiat",
+    "modelo": "Uno",
+    "generacion": "Uno Way",
+    "anios": [
+      2011,
+      2016
+    ],
+    "motores": [
+      "fiat-14-fire"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "hatchback",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "fiat-ducato-2008",
+    "marca": "Fiat",
+    "modelo": "Ducato",
+    "generacion": "Tercera generación",
+    "anios": [
+      2008
+    ],
+    "motores": [
+      "fiat-23-multijet"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "van",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "fiat-doblo-2001",
+    "marca": "Fiat",
+    "modelo": "Doblo",
+    "generacion": "Primera generación",
+    "anios": [
+      2001,
+      2021
+    ],
+    "motores": [
+      "fiat-14-fire",
+      "fca-18-etorq"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "van",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "ford-transit-2014",
+    "marca": "Ford",
+    "modelo": "Transit",
+    "generacion": "Cuarta generación",
+    "anios": [
+      2014
+    ],
+    "motores": [
+      "ford-22-tdci"
+    ],
+    "traccion": "Trasera",
+    "carroceria": "van",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "ford-fiesta-2011",
+    "marca": "Ford",
+    "modelo": "Fiesta",
+    "generacion": "Sexta generación",
+    "anios": [
+      2011,
+      2019
+    ],
+    "motores": [
+      "ford-16-sigma"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "hatchback",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      },
+      {
+        "id": "dct6",
+        "tipo": "doble-embrague",
+        "nombre": "Automática de doble embrague, 6 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "ford-mustang-2015",
+    "marca": "Ford",
+    "modelo": "Mustang",
+    "generacion": "S550",
+    "anios": [
+      2015,
+      2023
+    ],
+    "motores": [
+      "ford-50-v8",
+      "ford-23-ecoboost"
+    ],
+    "traccion": "Trasera",
+    "carroceria": "coupe",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      },
+      {
+        "id": "a10",
+        "tipo": "automatica",
+        "nombre": "Automática de 10 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "ford-bronco-2021",
+    "marca": "Ford",
+    "modelo": "Bronco",
+    "generacion": "Sexta generación",
+    "anios": [
+      2021
+    ],
+    "motores": [
+      "ford-23-ecoboost"
+    ],
+    "traccion": "Trasera o 4x4",
+    "carroceria": "suv",
+    "suspensionDelantera": "doble-horquilla",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "a10",
+        "tipo": "automatica",
+        "nombre": "Automática de 10 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "ford-territory-2021",
+    "marca": "Ford",
+    "modelo": "Territory",
+    "generacion": "Segunda generación",
+    "anios": [
+      2021
+    ],
+    "motores": [
+      "ford-15-ecoboost"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "dct7",
+        "tipo": "doble-embrague",
+        "nombre": "Automática de doble embrague, 7 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "volkswagen-voyage-2009",
+    "marca": "Volkswagen",
+    "modelo": "Voyage",
+    "generacion": "Segunda generación",
+    "anios": [
+      2009,
+      2022
+    ],
+    "motores": [
+      "vw-16-ea111",
+      "vw-16-msi"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "sedan",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "volkswagen-crafter-2017",
+    "marca": "Volkswagen",
+    "modelo": "Crafter",
+    "generacion": "Segunda generación",
+    "anios": [
+      2017
+    ],
+    "motores": [
+      "vw-20-tdi"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "van",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      },
+      {
+        "id": "a8",
+        "tipo": "automatica",
+        "nombre": "Automática de 8 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "volkswagen-passat-2015",
+    "marca": "Volkswagen",
+    "modelo": "Passat",
+    "generacion": "B8",
+    "anios": [
+      2015,
+      2022
+    ],
+    "motores": [
+      "vw-20-tsi"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "sedan",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "dct7",
+        "tipo": "doble-embrague",
+        "nombre": "Automática de doble embrague, 7 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "volkswagen-id-4-2021",
+    "marca": "Volkswagen",
+    "modelo": "ID.4",
+    "generacion": "Primera generación",
+    "anios": [
+      2021
+    ],
+    "motores": [
+      "vw-id4-ev"
+    ],
+    "traccion": "Trasera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "reductor",
+        "tipo": "reductor",
+        "nombre": "Reductor de una velocidad"
+      }
+    ]
+  },
+  {
+    "id": "mercedes-benz-vito-2015",
+    "marca": "Mercedes-Benz",
+    "modelo": "Vito",
+    "generacion": "W447",
+    "anios": [
+      2015
+    ],
+    "motores": [
+      "mb-om651"
+    ],
+    "traccion": "Trasera",
+    "carroceria": "van",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      },
+      {
+        "id": "a7",
+        "tipo": "automatica",
+        "nombre": "Automática de 7 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "mercedes-benz-glc-2016",
+    "marca": "Mercedes-Benz",
+    "modelo": "GLC",
+    "generacion": "X253",
+    "anios": [
+      2016,
+      2022
+    ],
+    "motores": [
+      "mb-m274"
+    ],
+    "traccion": "Trasera o integral",
+    "carroceria": "suv",
+    "suspensionDelantera": "multibrazo",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "a9",
+        "tipo": "automatica",
+        "nombre": "Automática de 9 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "bmw-serie-5-2017",
+    "marca": "BMW",
+    "modelo": "Serie 5",
+    "generacion": "G30",
+    "anios": [
+      2017,
+      2023
+    ],
+    "motores": [
+      "bmw-b48",
+      "bmw-b47"
+    ],
+    "traccion": "Trasera",
+    "carroceria": "sedan",
+    "suspensionDelantera": "doble-horquilla",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "a8",
+        "tipo": "automatica",
+        "nombre": "Automática de 8 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "mazda-mazda6-2013",
+    "marca": "Mazda",
+    "modelo": "Mazda6",
+    "generacion": "GJ",
+    "anios": [
+      2013,
+      2021
+    ],
+    "motores": [
+      "mazda-skyg-25"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "sedan",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      },
+      {
+        "id": "a6",
+        "tipo": "automatica",
+        "nombre": "Automática de 6 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "mazda-cx-50-2022",
+    "marca": "Mazda",
+    "modelo": "CX-50",
+    "generacion": "Primera generación",
+    "anios": [
+      2022
+    ],
+    "motores": [
+      "mazda-skyg-25"
+    ],
+    "traccion": "Integral",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "a6",
+        "tipo": "automatica",
+        "nombre": "Automática de 6 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "honda-accord-2018",
+    "marca": "Honda",
+    "modelo": "Accord",
+    "generacion": "Décima generación",
+    "anios": [
+      2018,
+      2022
+    ],
+    "motores": [
+      "honda-l15b7"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "sedan",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "cvt",
+        "tipo": "cvt",
+        "nombre": "Automática CVT"
+      }
+    ]
+  },
+  {
+    "id": "honda-pilot-2016",
+    "marca": "Honda",
+    "modelo": "Pilot",
+    "generacion": "Tercera generación",
+    "anios": [
+      2016,
+      2022
+    ],
+    "motores": [
+      "honda-j35"
+    ],
+    "traccion": "Integral",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "a9",
+        "tipo": "automatica",
+        "nombre": "Automática de 9 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "subaru-crosstrek-2023",
+    "marca": "Subaru",
+    "modelo": "Crosstrek",
+    "generacion": "Primera generación",
+    "anios": [
+      2023
+    ],
+    "motores": [
+      "subaru-fb20"
+    ],
+    "traccion": "Integral",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "cvt",
+        "tipo": "cvt",
+        "nombre": "Automática CVT"
+      }
+    ]
+  },
+  {
+    "id": "opel-mokka-2021",
+    "marca": "Opel",
+    "modelo": "Mokka",
+    "generacion": "Segunda generación",
+    "anios": [
+      2021
+    ],
+    "motores": [
+      "psa-12-puretech-t"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      },
+      {
+        "id": "a8",
+        "tipo": "automatica",
+        "nombre": "Automática de 8 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "opel-crossland-2018",
+    "marca": "Opel",
+    "modelo": "Crossland",
+    "generacion": "Primera generación",
+    "anios": [
+      2018,
+      2024
+    ],
+    "motores": [
+      "psa-12-puretech-t"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      },
+      {
+        "id": "a6",
+        "tipo": "automatica",
+        "nombre": "Automática de 6 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "great-wall-wingle-5-2011",
+    "marca": "Great Wall",
+    "modelo": "Wingle 5",
+    "generacion": "Wingle 5",
+    "anios": [
+      2011,
+      2021
+    ],
+    "motores": [
+      "gwm-20-diesel"
+    ],
+    "traccion": "Trasera o 4x4",
+    "carroceria": "pickup",
+    "suspensionDelantera": "doble-horquilla",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "haval-h2-2015",
+    "marca": "Haval",
+    "modelo": "H2",
+    "generacion": "Primera generación",
+    "anios": [
+      2015,
+      2021
+    ],
+    "motores": [
+      "gwm-15t"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      },
+      {
+        "id": "a6",
+        "tipo": "automatica",
+        "nombre": "Automática de 6 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "gwm-tank-300-2022",
+    "marca": "GWM",
+    "modelo": "Tank 300",
+    "generacion": "Primera generación",
+    "anios": [
+      2022
+    ],
+    "motores": [
+      "gwm-20t"
+    ],
+    "traccion": "Trasera o 4x4",
+    "carroceria": "suv",
+    "suspensionDelantera": "doble-horquilla",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "a8",
+        "tipo": "automatica",
+        "nombre": "Automática de 8 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "chery-tiggo-4-pro-2021",
+    "marca": "Chery",
+    "modelo": "Tiggo 4 Pro",
+    "generacion": "Primera generación",
+    "anios": [
+      2021
+    ],
+    "motores": [
+      "chery-15",
+      "chery-15t"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      },
+      {
+        "id": "cvt",
+        "tipo": "cvt",
+        "nombre": "Automática CVT"
+      }
+    ]
+  },
+  {
+    "id": "chery-tiggo-3-2014",
+    "marca": "Chery",
+    "modelo": "Tiggo 3",
+    "generacion": "Primera generación",
+    "anios": [
+      2014,
+      2020
+    ],
+    "motores": [
+      "chery-16"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "changan-cs35-plus-2019",
+    "marca": "Changan",
+    "modelo": "CS35 Plus",
+    "generacion": "Primera generación",
+    "anios": [
+      2019
+    ],
+    "motores": [
+      "changan-16"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      },
+      {
+        "id": "a6",
+        "tipo": "automatica",
+        "nombre": "Automática de 6 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "changan-cs55-plus-2020",
+    "marca": "Changan",
+    "modelo": "CS55 Plus",
+    "generacion": "Primera generación",
+    "anios": [
+      2020
+    ],
+    "motores": [
+      "changan-15t"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "dct7",
+        "tipo": "doble-embrague",
+        "nombre": "Automática de doble embrague, 7 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "changan-alsvin-2019",
+    "marca": "Changan",
+    "modelo": "Alsvin",
+    "generacion": "Segunda generación",
+    "anios": [
+      2019
+    ],
+    "motores": [
+      "changan-14"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "sedan",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      },
+      {
+        "id": "dct7",
+        "tipo": "doble-embrague",
+        "nombre": "Automática de doble embrague, 7 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "changan-hunter-2021",
+    "marca": "Changan",
+    "modelo": "Hunter",
+    "generacion": "Primera generación",
+    "anios": [
+      2021
+    ],
+    "motores": [
+      "changan-20t"
+    ],
+    "traccion": "Trasera o 4x4",
+    "carroceria": "pickup",
+    "suspensionDelantera": "doble-horquilla",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      },
+      {
+        "id": "a6",
+        "tipo": "automatica",
+        "nombre": "Automática de 6 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "jac-js2-2020",
+    "marca": "JAC",
+    "modelo": "JS2",
+    "generacion": "Primera generación",
+    "anios": [
+      2020
+    ],
+    "motores": [
+      "jac-15"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      },
+      {
+        "id": "cvt",
+        "tipo": "cvt",
+        "nombre": "Automática CVT"
+      }
+    ]
+  },
+  {
+    "id": "jac-t6-2016",
+    "marca": "JAC",
+    "modelo": "T6",
+    "generacion": "Primera generación",
+    "anios": [
+      2016
+    ],
+    "motores": [
+      "jac-20-diesel"
+    ],
+    "traccion": "Trasera o 4x4",
+    "carroceria": "pickup",
+    "suspensionDelantera": "doble-horquilla",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "geely-okavango-2021",
+    "marca": "Geely",
+    "modelo": "Okavango",
+    "generacion": "Primera generación",
+    "anios": [
+      2021
+    ],
+    "motores": [
+      "geely-15t"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "dct7",
+        "tipo": "doble-embrague",
+        "nombre": "Automática de doble embrague, 7 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "geely-gx3-pro-2020",
+    "marca": "Geely",
+    "modelo": "GX3 Pro",
+    "generacion": "Primera generación",
+    "anios": [
+      2020
+    ],
+    "motores": [
+      "geely-15"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "baic-x35-2017",
+    "marca": "BAIC",
+    "modelo": "X35",
+    "generacion": "Primera generación",
+    "anios": [
+      2017
+    ],
+    "motores": [
+      "baic-15"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      },
+      {
+        "id": "cvt",
+        "tipo": "cvt",
+        "nombre": "Automática CVT"
+      }
+    ]
+  },
+  {
+    "id": "foton-tunland-2013",
+    "marca": "Foton",
+    "modelo": "Tunland",
+    "generacion": "Primera generación",
+    "anios": [
+      2013
+    ],
+    "motores": [
+      "cummins-isf-28"
+    ],
+    "traccion": "Trasera o 4x4",
+    "carroceria": "pickup",
+    "suspensionDelantera": "doble-horquilla",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "dfsk-c35-2015",
+    "marca": "DFSK",
+    "modelo": "C35",
+    "generacion": "Primera generación",
+    "anios": [
+      2015
+    ],
+    "motores": [
+      "dfsk-15"
+    ],
+    "traccion": "Trasera",
+    "carroceria": "van",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "kaiyi-x3-pro-2022",
+    "marca": "Kaiyi",
+    "modelo": "X3 Pro",
+    "generacion": "Primera generación",
+    "anios": [
+      2022
+    ],
+    "motores": [
+      "kaiyi-15"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      },
+      {
+        "id": "cvt",
+        "tipo": "cvt",
+        "nombre": "Automática CVT"
+      }
+    ]
+  },
+  {
+    "id": "jetour-dashing-2023",
+    "marca": "Jetour",
+    "modelo": "Dashing",
+    "generacion": "Primera generación",
+    "anios": [
+      2023
+    ],
+    "motores": [
+      "chery-16t"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "dct7",
+        "tipo": "doble-embrague",
+        "nombre": "Automática de doble embrague, 7 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "ram-2500-2019",
+    "marca": "RAM",
+    "modelo": "2500",
+    "generacion": "Quinta generación",
+    "anios": [
+      2019
+    ],
+    "motores": [
+      "cummins-isb-67"
+    ],
+    "traccion": "Trasera o 4x4",
+    "carroceria": "pickup",
+    "suspensionDelantera": "eje-rigido",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "a6",
+        "tipo": "automatica",
+        "nombre": "Automática de 6 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-nkr-2010",
+    "marca": "Chevrolet",
+    "modelo": "NKR",
+    "generacion": "Serie N",
+    "anios": [
+      2010,
+      2023
+    ],
+    "motores": [
+      "isuzu-4jj1"
+    ],
+    "tipo": "camion",
+    "clase": "liviano",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "frenos": "hidraulico",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-npr-2010",
+    "marca": "Chevrolet",
+    "modelo": "NPR",
+    "generacion": "Serie N",
+    "anios": [
+      2010
+    ],
+    "motores": [
+      "isuzu-4hk1"
+    ],
+    "tipo": "camion",
+    "clase": "liviano",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "frenos": "hidraulico",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-frr-2010",
+    "marca": "Chevrolet",
+    "modelo": "FRR",
+    "generacion": "Serie F",
+    "anios": [
+      2010
+    ],
+    "motores": [
+      "isuzu-4hk1"
+    ],
+    "tipo": "camion",
+    "clase": "mediano",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-fvr-2010",
+    "marca": "Chevrolet",
+    "modelo": "FVR",
+    "generacion": "Serie F",
+    "anios": [
+      2010
+    ],
+    "motores": [
+      "isuzu-6hk1"
+    ],
+    "tipo": "camion",
+    "clase": "mediano",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      },
+      {
+        "id": "m9",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 9 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "kia-k2700-2004",
+    "marca": "Kia",
+    "modelo": "K2700",
+    "generacion": "Frontier",
+    "anios": [
+      2004,
+      2019
+    ],
+    "motores": [
+      "kia-j2-27"
+    ],
+    "tipo": "camion",
+    "clase": "liviano",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "frenos": "hidraulico",
+    "frenoTrasero": "tambor",
+    "voltaje": 12,
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "mercedes-benz-accelo-2015",
+    "marca": "Mercedes-Benz",
+    "modelo": "Accelo",
+    "generacion": "Accelo",
+    "anios": [
+      2015
+    ],
+    "motores": [
+      "mb-om924"
+    ],
+    "tipo": "camion",
+    "clase": "liviano",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "frenos": "hidraulico",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "mercedes-benz-arocs-2014",
+    "marca": "Mercedes-Benz",
+    "modelo": "Arocs",
+    "generacion": "Arocs",
+    "anios": [
+      2014
+    ],
+    "motores": [
+      "mb-om471"
+    ],
+    "tipo": "camion",
+    "clase": "pesado",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "frenos": "aire",
+    "voltaje": 24,
+    "cajas": [
+      {
+        "id": "amt12",
+        "tipo": "amt",
+        "nombre": "Mecánica automatizada de 12 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "volvo-vm-2011",
+    "marca": "Volvo",
+    "modelo": "VM",
+    "generacion": "VM",
+    "anios": [
+      2011
+    ],
+    "motores": [
+      "volvo-d11"
+    ],
+    "tipo": "camion",
+    "clase": "pesado",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "frenos": "aire",
+    "voltaje": 24,
+    "cajas": [
+      {
+        "id": "amt12",
+        "tipo": "amt",
+        "nombre": "Mecánica automatizada de 12 velocidades"
+      },
+      {
+        "id": "m9",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 9 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "scania-serie-p-2017",
+    "marca": "Scania",
+    "modelo": "Serie P",
+    "generacion": "Nueva generación",
+    "anios": [
+      2017
+    ],
+    "motores": [
+      "scania-dc09",
+      "scania-dc13"
+    ],
+    "tipo": "camion",
+    "clase": "pesado",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "frenos": "aire",
+    "voltaje": 24,
+    "cajas": [
+      {
+        "id": "amt12",
+        "tipo": "amt",
+        "nombre": "Mecánica automatizada de 12 velocidades"
+      },
+      {
+        "id": "m12",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 12 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "iveco-daily-2014",
+    "marca": "Iveco",
+    "modelo": "Daily",
+    "generacion": "Sexta generación",
+    "anios": [
+      2014
+    ],
+    "motores": [
+      "iveco-f1c-30"
+    ],
+    "tipo": "camion",
+    "clase": "liviano",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "frenos": "hidraulico",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "iveco-tector-2008",
+    "marca": "Iveco",
+    "modelo": "Tector",
+    "generacion": "Tector",
+    "anios": [
+      2008
+    ],
+    "motores": [
+      "fpt-n67"
+    ],
+    "tipo": "camion",
+    "clase": "mediano",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      },
+      {
+        "id": "m9",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 9 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "iveco-trakker-2005",
+    "marca": "Iveco",
+    "modelo": "Trakker",
+    "generacion": "Trakker",
+    "anios": [
+      2005,
+      2019
+    ],
+    "motores": [
+      "iveco-cursor13"
+    ],
+    "tipo": "camion",
+    "clase": "pesado",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "frenos": "aire",
+    "voltaje": 24,
+    "cajas": [
+      {
+        "id": "m16",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 16 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "man-tgx-2007",
+    "marca": "MAN",
+    "modelo": "TGX",
+    "generacion": "Primera generación",
+    "anios": [
+      2007,
+      2020
+    ],
+    "motores": [
+      "man-d2676"
+    ],
+    "tipo": "camion",
+    "clase": "pesado",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "frenos": "aire",
+    "voltaje": 24,
+    "cajas": [
+      {
+        "id": "amt12",
+        "tipo": "amt",
+        "nombre": "Mecánica automatizada de 12 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "man-tgs-2007",
+    "marca": "MAN",
+    "modelo": "TGS",
+    "generacion": "Primera generación",
+    "anios": [
+      2007,
+      2020
+    ],
+    "motores": [
+      "man-d2676"
+    ],
+    "tipo": "camion",
+    "clase": "pesado",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "frenos": "aire",
+    "voltaje": 24,
+    "cajas": [
+      {
+        "id": "amt12",
+        "tipo": "amt",
+        "nombre": "Mecánica automatizada de 12 velocidades"
+      },
+      {
+        "id": "m16",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 16 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "volkswagen-meteor-2021",
+    "marca": "Volkswagen",
+    "modelo": "Meteor",
+    "generacion": "Meteor",
+    "anios": [
+      2021
+    ],
+    "motores": [
+      "man-d2676"
+    ],
+    "tipo": "camion",
+    "clase": "pesado",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "frenos": "aire",
+    "voltaje": 24,
+    "cajas": [
+      {
+        "id": "amt12",
+        "tipo": "amt",
+        "nombre": "Mecánica automatizada de 12 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "daf-xf-2013",
+    "marca": "DAF",
+    "modelo": "XF",
+    "generacion": "XF 106",
+    "anios": [
+      2013,
+      2021
+    ],
+    "motores": [
+      "paccar-mx13"
+    ],
+    "tipo": "camion",
+    "clase": "pesado",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "frenos": "aire",
+    "voltaje": 24,
+    "cajas": [
+      {
+        "id": "amt12",
+        "tipo": "amt",
+        "nombre": "Mecánica automatizada de 12 velocidades"
+      },
+      {
+        "id": "m16",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 16 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "daf-cf-2013",
+    "marca": "DAF",
+    "modelo": "CF",
+    "generacion": "CF Euro 6",
+    "anios": [
+      2013
+    ],
+    "motores": [
+      "paccar-mx11"
+    ],
+    "tipo": "camion",
+    "clase": "pesado",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "frenos": "aire",
+    "voltaje": 24,
+    "cajas": [
+      {
+        "id": "amt12",
+        "tipo": "amt",
+        "nombre": "Mecánica automatizada de 12 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "renault-trucks-t-2013",
+    "marca": "Renault Trucks",
+    "modelo": "T",
+    "generacion": "Gama T",
+    "anios": [
+      2013
+    ],
+    "motores": [
+      "renault-dti13"
+    ],
+    "tipo": "camion",
+    "clase": "pesado",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "frenos": "aire",
+    "voltaje": 24,
+    "cajas": [
+      {
+        "id": "amt12",
+        "tipo": "amt",
+        "nombre": "Mecánica automatizada de 12 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "hino-serie-700-2003",
+    "marca": "Hino",
+    "modelo": "Serie 700",
+    "generacion": "Profia",
+    "anios": [
+      2003
+    ],
+    "motores": [
+      "hino-e13c"
+    ],
+    "tipo": "camion",
+    "clase": "pesado",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "frenos": "aire",
+    "voltaje": 24,
+    "cajas": [
+      {
+        "id": "m16",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 16 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "faw-j6p-2008",
+    "marca": "FAW",
+    "modelo": "J6P",
+    "generacion": "J6P",
+    "anios": [
+      2008
+    ],
+    "motores": [
+      "faw-ca6dm"
+    ],
+    "tipo": "camion",
+    "clase": "pesado",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "frenos": "aire",
+    "voltaje": 24,
+    "cajas": [
+      {
+        "id": "m12",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 12 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "kenworth-t680-2013",
+    "marca": "Kenworth",
+    "modelo": "T680",
+    "generacion": "T680",
+    "anios": [
+      2013
+    ],
+    "motores": [
+      "paccar-mx13",
+      "cummins-isx-15"
+    ],
+    "tipo": "camion",
+    "clase": "pesado",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "frenos": "aire",
+    "voltaje": 24,
+    "cajas": [
+      {
+        "id": "amt12",
+        "tipo": "amt",
+        "nombre": "Mecánica automatizada de 12 velocidades"
+      },
+      {
+        "id": "m18",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 18 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "peterbilt-579-2013",
+    "marca": "Peterbilt",
+    "modelo": "579",
+    "generacion": "579",
+    "anios": [
+      2013
+    ],
+    "motores": [
+      "paccar-mx13",
+      "cummins-isx-15"
+    ],
+    "tipo": "camion",
+    "clase": "pesado",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "frenos": "aire",
+    "voltaje": 24,
+    "cajas": [
+      {
+        "id": "amt12",
+        "tipo": "amt",
+        "nombre": "Mecánica automatizada de 12 velocidades"
+      },
+      {
+        "id": "m18",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 18 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "mack-anthem-2018",
+    "marca": "Mack",
+    "modelo": "Anthem",
+    "generacion": "Anthem",
+    "anios": [
+      2018
+    ],
+    "motores": [
+      "mack-mp8"
+    ],
+    "tipo": "camion",
+    "clase": "pesado",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "frenos": "aire",
+    "voltaje": 24,
+    "cajas": [
+      {
+        "id": "amt12",
+        "tipo": "amt",
+        "nombre": "Mecánica automatizada de 12 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "western-star-4900-2008",
+    "marca": "Western Star",
+    "modelo": "4900",
+    "generacion": "4900",
+    "anios": [
+      2008
+    ],
+    "motores": [
+      "detroit-dd15",
+      "cummins-isx-15"
+    ],
+    "tipo": "camion",
+    "clase": "pesado",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "frenos": "aire",
+    "voltaje": 24,
+    "cajas": [
+      {
+        "id": "m18",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 18 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "freightliner-m2-106-2003",
+    "marca": "Freightliner",
+    "modelo": "M2 106",
+    "generacion": "M2",
+    "anios": [
+      2003
+    ],
+    "motores": [
+      "cummins-isb-67",
+      "cummins-isl-89"
+    ],
+    "tipo": "camion",
+    "clase": "mediano",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      },
+      {
+        "id": "m9",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 9 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "freightliner-cascadia-2018",
+    "marca": "Freightliner",
+    "modelo": "Cascadia",
+    "generacion": "Segunda generación",
+    "anios": [
+      2018
+    ],
+    "motores": [
+      "detroit-dd15"
+    ],
+    "tipo": "camion",
+    "clase": "pesado",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "frenos": "aire",
+    "voltaje": 24,
+    "cajas": [
+      {
+        "id": "amt12",
+        "tipo": "amt",
+        "nombre": "Mecánica automatizada de 12 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "international-durastar-4300-2017",
+    "marca": "International",
+    "modelo": "DuraStar 4300",
+    "generacion": "DuraStar",
+    "anios": [
+      2017
+    ],
+    "motores": [
+      "cummins-isb-67"
+    ],
+    "tipo": "camion",
+    "clase": "mediano",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      }
+    ]
   }
 ]

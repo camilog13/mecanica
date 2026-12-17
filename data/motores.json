@@ -1714,5 +1714,473 @@
     "combustible": "diesel",
     "cilindros": 6,
     "cilindradaCc": 11596
+  },
+  {
+    "id": "toyota-2kd-ftv",
+    "nombre": "2.5 2KD-FTV",
+    "fabricante": "Toyota",
+    "combustible": "diesel",
+    "cilindros": 4,
+    "cilindradaCc": 2494,
+    "distribucion": "correa"
+  },
+  {
+    "id": "toyota-1kd-ftv",
+    "nombre": "3.0 1KD-FTV",
+    "fabricante": "Toyota",
+    "combustible": "diesel",
+    "cilindros": 4,
+    "cilindradaCc": 2982,
+    "distribucion": "correa"
+  },
+  {
+    "id": "toyota-1nz-fe",
+    "nombre": "1.5 1NZ-FE",
+    "fabricante": "Toyota",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1497,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "toyota-2nz-fe",
+    "nombre": "1.3 2NZ-FE",
+    "fabricante": "Toyota",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1298,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "toyota-1kr-vet",
+    "nombre": "1.0 Turbo 1KR-VET",
+    "fabricante": "Toyota",
+    "combustible": "bencina",
+    "cilindros": 3,
+    "cilindradaCc": 998,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "toyota-1vd-ftv",
+    "nombre": "4.5 V8 1VD-FTV",
+    "fabricante": "Toyota",
+    "combustible": "diesel",
+    "cilindros": 8,
+    "cilindradaCc": 4461
+  },
+  {
+    "id": "toyota-1hz",
+    "nombre": "4.2 1HZ",
+    "fabricante": "Toyota",
+    "combustible": "diesel",
+    "cilindros": 6,
+    "cilindradaCc": 4164,
+    "distribucion": "correa"
+  },
+  {
+    "id": "toyota-f33a-ftv",
+    "nombre": "3.3 V6 F33A-FTV",
+    "fabricante": "Toyota",
+    "combustible": "diesel",
+    "cilindros": 6,
+    "cilindradaCc": 3345
+  },
+  {
+    "id": "toyota-v35a-fts",
+    "nombre": "3.5 V6 Twin Turbo V35A-FTS",
+    "fabricante": "Toyota",
+    "combustible": "bencina",
+    "cilindros": 6,
+    "cilindradaCc": 3445,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "toyota-1zz-fe",
+    "nombre": "1.8 1ZZ-FE",
+    "fabricante": "Toyota",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1794,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "toyota-3zz-fe",
+    "nombre": "1.6 3ZZ-FE",
+    "fabricante": "Toyota",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1598,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "toyota-2az-fe",
+    "nombre": "2.4 2AZ-FE",
+    "fabricante": "Toyota",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 2362,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "hyundai-alpha-14",
+    "nombre": "1.4 Alpha II G4EE",
+    "fabricante": "Hyundai",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1399,
+    "distribucion": "correa"
+  },
+  {
+    "id": "hyundai-alpha-16",
+    "nombre": "1.6 Alpha II G4ED",
+    "fabricante": "Hyundai",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1599,
+    "distribucion": "correa"
+  },
+  {
+    "id": "hyundai-epsilon-11",
+    "nombre": "1.1 Epsilon G4HG",
+    "fabricante": "Hyundai",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1086,
+    "distribucion": "correa"
+  },
+  {
+    "id": "hyundai-beta-20",
+    "nombre": "2.0 Beta II G4GC",
+    "fabricante": "Hyundai",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1975,
+    "distribucion": "correa"
+  },
+  {
+    "id": "hyundai-38-lambda",
+    "nombre": "3.8 V6 Lambda II",
+    "fabricante": "Hyundai",
+    "combustible": "bencina",
+    "cilindros": 6,
+    "cilindradaCc": 3778,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "kia-j2-27",
+    "nombre": "2.7 J2 diésel",
+    "fabricante": "Kia",
+    "combustible": "diesel",
+    "cilindros": 4,
+    "cilindradaCc": 2665,
+    "distribucion": "correa"
+  },
+  {
+    "id": "chevrolet-f14d3",
+    "nombre": "1.4 F14D3",
+    "fabricante": "Chevrolet",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1399,
+    "distribucion": "correa"
+  },
+  {
+    "id": "chevrolet-f16d3",
+    "nombre": "1.6 F16D3",
+    "fabricante": "Chevrolet",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1598,
+    "distribucion": "correa"
+  },
+  {
+    "id": "chevrolet-t18sed",
+    "nombre": "1.8 T18SED",
+    "fabricante": "Chevrolet",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1796,
+    "distribucion": "correa"
+  },
+  {
+    "id": "chevrolet-b10d",
+    "nombre": "1.0 B10D",
+    "fabricante": "Chevrolet",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 995,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "chevrolet-n400-15",
+    "nombre": "1.5",
+    "fabricante": "Chevrolet",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1485
+  },
+  {
+    "id": "nissan-ga16de",
+    "nombre": "1.6 GA16DE",
+    "fabricante": "Nissan",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1597,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "mitsubishi-4d56",
+    "nombre": "2.5 4D56",
+    "fabricante": "Mitsubishi",
+    "combustible": "diesel",
+    "cilindros": 4,
+    "cilindradaCc": 2477,
+    "distribucion": "correa"
+  },
+  {
+    "id": "mitsubishi-4g18",
+    "nombre": "1.6 4G18",
+    "fabricante": "Mitsubishi",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1584,
+    "distribucion": "correa"
+  },
+  {
+    "id": "mitsubishi-4m41",
+    "nombre": "3.2 4M41 DI-D",
+    "fabricante": "Mitsubishi",
+    "combustible": "diesel",
+    "cilindros": 4,
+    "cilindradaCc": 3200
+  },
+  {
+    "id": "psa-14-tu3",
+    "nombre": "1.4 TU3",
+    "fabricante": "PSA",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1360,
+    "distribucion": "correa"
+  },
+  {
+    "id": "psa-16-tu5",
+    "nombre": "1.6 TU5",
+    "fabricante": "PSA",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1587,
+    "distribucion": "correa"
+  },
+  {
+    "id": "psa-20-bluehdi",
+    "nombre": "2.0 BlueHDi",
+    "fabricante": "PSA",
+    "combustible": "diesel",
+    "cilindros": 4,
+    "cilindradaCc": 1997,
+    "distribucion": "correa"
+  },
+  {
+    "id": "psa-22-bluehdi",
+    "nombre": "2.2 BlueHDi",
+    "fabricante": "PSA",
+    "combustible": "diesel",
+    "cilindros": 4,
+    "cilindradaCc": 2179
+  },
+  {
+    "id": "peugeot-19-turbodiesel",
+    "nombre": "1.9 Turbo diésel",
+    "fabricante": "Peugeot",
+    "combustible": "diesel",
+    "cilindros": 4,
+    "cilindradaCc": 1897
+  },
+  {
+    "id": "renault-k9k",
+    "nombre": "1.5 dCi K9K",
+    "fabricante": "Renault",
+    "combustible": "diesel",
+    "cilindros": 4,
+    "cilindradaCc": 1461,
+    "distribucion": "correa"
+  },
+  {
+    "id": "renault-k7j",
+    "nombre": "1.4 K7J",
+    "fabricante": "Renault",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1390,
+    "distribucion": "correa"
+  },
+  {
+    "id": "fiat-23-multijet",
+    "nombre": "2.3 Multijet F1A",
+    "fabricante": "FPT",
+    "combustible": "diesel",
+    "cilindros": 4,
+    "cilindradaCc": 2287,
+    "distribucion": "correa"
+  },
+  {
+    "id": "vw-id4-ev",
+    "nombre": "Eléctrico ID.4",
+    "fabricante": "Volkswagen",
+    "combustible": "electrico"
+  },
+  {
+    "id": "honda-j35",
+    "nombre": "3.5 V6 J35",
+    "fabricante": "Honda",
+    "combustible": "bencina",
+    "cilindros": 6,
+    "cilindradaCc": 3471,
+    "distribucion": "correa"
+  },
+  {
+    "id": "chery-16",
+    "nombre": "1.6",
+    "fabricante": "Chery",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1597
+  },
+  {
+    "id": "changan-14",
+    "nombre": "1.4",
+    "fabricante": "Changan",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1399
+  },
+  {
+    "id": "changan-16",
+    "nombre": "1.6",
+    "fabricante": "Changan",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1598
+  },
+  {
+    "id": "changan-15t",
+    "nombre": "1.5 Turbo",
+    "fabricante": "Changan",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1494
+  },
+  {
+    "id": "changan-20t",
+    "nombre": "2.0 Turbo",
+    "fabricante": "Changan",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1998
+  },
+  {
+    "id": "jac-15",
+    "nombre": "1.5",
+    "fabricante": "JAC",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1499
+  },
+  {
+    "id": "baic-15",
+    "nombre": "1.5",
+    "fabricante": "BAIC",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1499
+  },
+  {
+    "id": "dfsk-15",
+    "nombre": "1.5",
+    "fabricante": "DFSK",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1498
+  },
+  {
+    "id": "kaiyi-15",
+    "nombre": "1.5",
+    "fabricante": "Kaiyi",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1498
+  },
+  {
+    "id": "scania-dc09",
+    "nombre": "9.3 DC09",
+    "fabricante": "Scania",
+    "combustible": "diesel",
+    "cilindros": 5,
+    "cilindradaCc": 9290
+  },
+  {
+    "id": "iveco-f1c-30",
+    "nombre": "3.0 F1C",
+    "fabricante": "FPT Iveco",
+    "combustible": "diesel",
+    "cilindros": 4,
+    "cilindradaCc": 2998
+  },
+  {
+    "id": "fpt-n67",
+    "nombre": "6.7 NEF N67",
+    "fabricante": "FPT Iveco",
+    "combustible": "diesel",
+    "cilindros": 6,
+    "cilindradaCc": 6728
+  },
+  {
+    "id": "man-d2676",
+    "nombre": "12.4 D2676",
+    "fabricante": "MAN",
+    "combustible": "diesel",
+    "cilindros": 6,
+    "cilindradaCc": 12419
+  },
+  {
+    "id": "paccar-mx11",
+    "nombre": "10.8 MX-11",
+    "fabricante": "PACCAR",
+    "combustible": "diesel",
+    "cilindros": 6,
+    "cilindradaCc": 10837
+  },
+  {
+    "id": "renault-dti13",
+    "nombre": "12.8 DTI 13",
+    "fabricante": "Renault Trucks",
+    "combustible": "diesel",
+    "cilindros": 6,
+    "cilindradaCc": 12777
+  },
+  {
+    "id": "hino-e13c",
+    "nombre": "12.9 E13C",
+    "fabricante": "Hino",
+    "combustible": "diesel",
+    "cilindros": 6,
+    "cilindradaCc": 12913
+  },
+  {
+    "id": "faw-ca6dm",
+    "nombre": "11.0 CA6DM",
+    "fabricante": "FAW",
+    "combustible": "diesel",
+    "cilindros": 6,
+    "cilindradaCc": 11040
+  },
+  {
+    "id": "mack-mp8",
+    "nombre": "12.8 MP8",
+    "fabricante": "Mack",
+    "combustible": "diesel",
+    "cilindros": 6,
+    "cilindradaCc": 12777
   }
 ]

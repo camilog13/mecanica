@@ -73,6 +73,7 @@ function paraRuta(ruta, consulta, origen, ayuda) {
     }
   }
   if (/^\/guias\/?$/.test(ruta)) return etiquetas({ titulo: 'Todas las guías de mecánica', descripcion: 'Catálogo completo de guías de mecánica paso a paso para autos, camionetas y camiones.', url });
+  if (/^\/privacidad\/?$/.test(ruta)) return etiquetas({ titulo: 'Política de privacidad', descripcion: `Qué datos usa ${marca.nombre} y cuáles no.`, url });
   if (/^\/metodo\/?$/.test(ruta)) return etiquetas({ titulo: 'Cómo hacemos las guías', descripcion: `De dónde salen los datos de ${marca.nombre}, cómo se adapta cada guía a su vehículo y cómo se revisa.`, url });
   return etiquetas({
     url: ruta === '/' ? url : undefined,
@@ -94,7 +95,7 @@ function robots(origen) {
 }
 
 function sitemap(origen, datos) {
-  const urls = ['/', '/guias', '/metodo', ...datos.vehiculos.map((v) => `/v/${v.id}`), ...datos.guias.map((g) => `/guia/${g.id}`)];
+  const urls = ['/', '/guias', '/metodo', '/privacidad', ...datos.vehiculos.map((v) => `/v/${v.id}`), ...datos.guias.map((g) => `/guia/${g.id}`)];
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${esc(origen + u)}</loc></url>`).join('\n')}\n</urlset>\n`;
 }
 

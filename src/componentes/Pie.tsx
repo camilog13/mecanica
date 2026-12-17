@@ -19,6 +19,7 @@ export default function Pie() {
           <Link to="/?tipo=camion">Camiones</Link>
           <Link to="/guias">Todas las guías</Link>
           <Link to="/metodo">Cómo hacemos las guías</Link>
+          <Link to="/privacidad">Privacidad</Link>
         </nav>
         <p className="pie-sitio__aviso">
           Las guías son material de apoyo para el taller. Antes de apretar un perno o cargar un fluido, confirma el valor en el manual de servicio

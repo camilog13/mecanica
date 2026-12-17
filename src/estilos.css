@@ -436,3 +436,4 @@ button, select, input { font: inherit; color: inherit; }
 @media (max-width: 760px) { .pie-sitio__dentro { grid-template-columns: 1fr; } .pie-sitio__nav { justify-content: flex-start; } }
 .boton--claro { background: transparent; color: var(--tinta); box-shadow: inset 0 0 0 2px var(--tinta); }
 .boton--claro:hover:not(:disabled) { background: var(--lamina); }
+.metodo__fecha { color: var(--acero); font-size: 0.9rem; }

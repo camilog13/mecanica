@@ -2,6 +2,15 @@ import { useEffect, useState } from 'react';
 
 const cache = new Map<string, unknown>();
 
+/** En la app nativa (VITE_NATIVA=1) los datos van adentro; en la web se piden al servidor. */
+const pedir = (ruta: string): Promise<unknown> =>
+  import.meta.env.VITE_NATIVA
+    ? import('./apiLocal').then((m) => m.consultar(ruta))
+    : fetch(`/api${ruta}`).then(async (r) => {
+        if (!r.ok) throw new Error((await r.json().catch(() => ({}))).error ?? `Error ${r.status}`);
+        return r.json();
+      });
+
 export function useApi<T>(ruta: string | null) {
   const [estado, setEstado] = useState<{ datos?: T; error?: string; cargando: boolean }>(() =>
     ruta && cache.has(ruta) ? { datos: cache.get(ruta) as T, cargando: false } : { cargando: !!ruta },
@@ -11,12 +20,8 @@ export function useApi<T>(ruta: string | null) {
     if (cache.has(ruta)) { setEstado({ datos: cache.get(ruta) as T, cargando: false }); return; }
     let vivo = true;
     setEstado({ cargando: true });
-    fetch(`/api${ruta}`)
-      .then(async (r) => {
-        if (!r.ok) throw new Error((await r.json().catch(() => ({}))).error ?? `Error ${r.status}`);
-        return r.json();
-      })
-      .then((d) => { cache.set(ruta, d); if (vivo) setEstado({ datos: d, cargando: false }); })
+    pedir(ruta)
+      .then((d) => { cache.set(ruta, d); if (vivo) setEstado({ datos: d as T, cargando: false }); })
       .catch((e: Error) => vivo && setEstado({ error: e.message, cargando: false }));
     return () => { vivo = false; };
   }, [ruta]);

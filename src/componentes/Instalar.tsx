@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 
 interface EventoInstalar extends Event { prompt: () => Promise<void>; userChoice: Promise<{ outcome: string }> }
 
-const instalada = () => window.matchMedia('(display-mode: standalone)').matches || (navigator as Navigator & { standalone?: boolean }).standalone === true;
+const instalada = () => !!import.meta.env.VITE_NATIVA || window.matchMedia('(display-mode: standalone)').matches || (navigator as Navigator & { standalone?: boolean }).standalone === true;
 const esIOS = () => /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 
 /** Ofrece instalar la app: botón nativo en Android y Chrome, instrucciones en iPhone y iPad. */

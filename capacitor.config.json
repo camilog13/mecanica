@@ -1,0 +1,12 @@
+{
+  "appId": "cl.appriete.app",
+  "appName": "Appriete",
+  "webDir": "dist-app",
+  "backgroundColor": "#17262f",
+  "ios": { "contentInset": "never", "backgroundColor": "#17262f" },
+  "android": { "backgroundColor": "#17262f" },
+  "plugins": {
+    "SplashScreen": { "launchShowDuration": 600, "launchAutoHide": true, "backgroundColor": "#17262f", "showSpinner": false },
+    "StatusBar": { "style": "DARK", "backgroundColor": "#17262f", "overlaysWebView": false }
+  }
+}

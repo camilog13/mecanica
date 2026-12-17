@@ -8,6 +8,7 @@ import Marca from './componentes/Marca';
 import { BotonInstalar } from './componentes/Instalar';
 import Pie from './componentes/Pie';
 import Metodo from './paginas/Metodo';
+import Privacidad from './paginas/Privacidad';
 import { MARCA } from './marca';
 
 export default function App() {
@@ -36,6 +37,7 @@ export default function App() {
           <Route path="/v/:vid/guia/:gid" element={<VisorGuia />} />
           <Route path="/guia/:gid" element={<VisorGuia />} />
           <Route path="/metodo" element={<Metodo />} />
+          <Route path="/privacidad" element={<Privacidad />} />
           <Route path="*" element={<div className="vacio"><p>Esta página no existe.</p><Link className="boton" to="/">Elegir vehículo</Link></div>} />
         </Routes>
       </main>

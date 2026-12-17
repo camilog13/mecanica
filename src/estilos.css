@@ -51,7 +51,7 @@ button, select, input { font: inherit; color: inherit; }
 .logo__texto { font-stretch: 125%; font-weight: 850; font-size: 1.2rem; letter-spacing: -0.01em; white-space: nowrap; }
 .logo__descriptor { color: #8fa1ad; font-stretch: 85%; font-weight: 600; font-size: 0.82rem; padding-left: 0.65rem; border-left: 1px solid #3a4f5c; white-space: nowrap; }
 @media (max-width: 560px) { .logo__descriptor, .nav__metodo { display: none; } }
-@media (max-width: 360px) { .logo__texto { display: none; } }
+@media (max-width: 340px) { .logo__texto { display: none; } }
 .barra__nav { display: flex; align-items: center; gap: 0.25rem; }
 .barra__nav a { color: #b9c6cf; text-decoration: none; font-weight: 600; padding: 0.45rem 0.7rem; border-radius: 8px; }
 .barra__nav a:hover { color: var(--lamina); }

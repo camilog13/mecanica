@@ -7588,7 +7588,7 @@
       2021
     ],
     "motores": [
-      "toyota-1kr-vet"
+      "toyota-wa-ve"
     ],
     "traccion": "Delantera",
     "carroceria": "suv",
@@ -8620,7 +8620,7 @@
       2021
     ],
     "motores": [
-      "peugeot-19-turbodiesel"
+      "changan-19-diesel"
     ],
     "traccion": "Trasera o 4x4",
     "carroceria": "pickup",
@@ -9546,7 +9546,7 @@
       2019
     ],
     "motores": [
-      "changan-16"
+      "changan-14t"
     ],
     "traccion": "Delantera",
     "carroceria": "suv",
@@ -9554,14 +9554,9 @@
     "frenoTrasero": "tambor",
     "cajas": [
       {
-        "id": "m5",
-        "tipo": "mecanica",
-        "nombre": "Mecánica de 5 velocidades"
-      },
-      {
-        "id": "a6",
+        "id": "a7",
         "tipo": "automatica",
-        "nombre": "Automática de 6 velocidades"
+        "nombre": "Automática de 7 velocidades"
       }
     ]
   },
@@ -9625,7 +9620,7 @@
       2021
     ],
     "motores": [
-      "changan-20t"
+      "changan-19-diesel"
     ],
     "traccion": "Trasera o 4x4",
     "carroceria": "pickup",
@@ -9636,11 +9631,6 @@
         "id": "m6",
         "tipo": "mecanica",
         "nombre": "Mecánica de 6 velocidades"
-      },
-      {
-        "id": "a6",
-        "tipo": "automatica",
-        "nombre": "Automática de 6 velocidades"
       }
     ]
   },
@@ -10608,6 +10598,1883 @@
         "id": "m6",
         "tipo": "mecanica",
         "nombre": "Mecánica de 6 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "kia-k3-2024",
+    "marca": "Kia",
+    "modelo": "K3",
+    "generacion": "BL7",
+    "anios": [
+      2024
+    ],
+    "motores": [
+      "kia-kappa-14",
+      "hyundai-gamma-16"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "sedan",
+    "suspensionDelantera": "mcpherson",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      },
+      {
+        "id": "a6",
+        "tipo": "automatica",
+        "nombre": "Automática de 6 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "kia-k3-cross-2024",
+    "marca": "Kia",
+    "modelo": "K3 Cross",
+    "generacion": "BL7",
+    "anios": [
+      2024
+    ],
+    "motores": [
+      "kia-kappa-14",
+      "hyundai-gamma-16"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "hatchback",
+    "suspensionDelantera": "mcpherson",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      },
+      {
+        "id": "a6",
+        "tipo": "automatica",
+        "nombre": "Automática de 6 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "kia-carens-2023",
+    "marca": "Kia",
+    "modelo": "Carens",
+    "generacion": "KY",
+    "anios": [
+      2023
+    ],
+    "motores": [
+      "kia-carens-15",
+      "hyundai-15-tgdi"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "van",
+    "suspensionDelantera": "mcpherson",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades",
+        "motores": [
+          "kia-carens-15"
+        ]
+      },
+      {
+        "id": "cvt",
+        "tipo": "cvt",
+        "nombre": "Automática CVT",
+        "motores": [
+          "kia-carens-15"
+        ]
+      },
+      {
+        "id": "dct7",
+        "tipo": "doble-embrague",
+        "nombre": "Automática de doble embrague, 7 velocidades",
+        "motores": [
+          "hyundai-15-tgdi"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kia-niro-2023",
+    "marca": "Kia",
+    "modelo": "Niro",
+    "generacion": "SG2",
+    "anios": [
+      2023
+    ],
+    "motores": [
+      "hyundai-16-hev"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "dct6",
+        "tipo": "doble-embrague",
+        "nombre": "Automática de doble embrague, 6 velocidades (híbrida)"
+      }
+    ]
+  },
+  {
+    "id": "kia-ev5-2024",
+    "marca": "Kia",
+    "modelo": "EV5",
+    "generacion": "OV",
+    "anios": [
+      2024
+    ],
+    "motores": [
+      "kia-ev5-ev"
+    ],
+    "traccion": "Trasera o integral",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "reductor",
+        "tipo": "reductor",
+        "nombre": "Reductor de una velocidad"
+      }
+    ]
+  },
+  {
+    "id": "kia-ev9-2024",
+    "marca": "Kia",
+    "modelo": "EV9",
+    "generacion": "MV",
+    "anios": [
+      2024
+    ],
+    "motores": [
+      "kia-ev9-ev"
+    ],
+    "traccion": "Integral",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "reductor",
+        "tipo": "reductor",
+        "nombre": "Reductor de una velocidad"
+      }
+    ]
+  },
+  {
+    "id": "kia-morning-2011",
+    "marca": "Kia",
+    "modelo": "Morning",
+    "generacion": "TA",
+    "anios": [
+      2011,
+      2016
+    ],
+    "motores": [
+      "kia-kappa-10"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "hatchback",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      },
+      {
+        "id": "a4",
+        "tipo": "automatica",
+        "nombre": "Automática de 4 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "kia-rio-2011",
+    "marca": "Kia",
+    "modelo": "Rio",
+    "generacion": "UB",
+    "anios": [
+      2011,
+      2017
+    ],
+    "motores": [
+      "hyundai-gamma-14",
+      "hyundai-gamma-16"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "sedan",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      },
+      {
+        "id": "a4",
+        "tipo": "automatica",
+        "nombre": "Automática de 4 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "kia-cerato-2013",
+    "marca": "Kia",
+    "modelo": "Cerato",
+    "generacion": "YD",
+    "anios": [
+      2013,
+      2018
+    ],
+    "motores": [
+      "hyundai-gamma-16"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "sedan",
+    "suspensionDelantera": "mcpherson",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      },
+      {
+        "id": "a6",
+        "tipo": "automatica",
+        "nombre": "Automática de 6 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "kia-sportage-2010",
+    "marca": "Kia",
+    "modelo": "Sportage",
+    "generacion": "SL",
+    "anios": [
+      2010,
+      2015
+    ],
+    "motores": [
+      "hyundai-20-theta"
+    ],
+    "traccion": "Integral",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      },
+      {
+        "id": "a6",
+        "tipo": "automatica",
+        "nombre": "Automática de 6 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "hyundai-accent-2023",
+    "marca": "Hyundai",
+    "modelo": "Accent",
+    "generacion": "BN7",
+    "anios": [
+      2023
+    ],
+    "motores": [
+      "hyundai-15-mpi"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "sedan",
+    "suspensionDelantera": "mcpherson",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      },
+      {
+        "id": "cvt",
+        "tipo": "cvt",
+        "nombre": "Automática CVT"
+      }
+    ]
+  },
+  {
+    "id": "hyundai-accent-2011",
+    "marca": "Hyundai",
+    "modelo": "Accent",
+    "generacion": "RB",
+    "anios": [
+      2011,
+      2017
+    ],
+    "motores": [
+      "hyundai-gamma-14",
+      "hyundai-gamma-16"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "sedan",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      },
+      {
+        "id": "a4",
+        "tipo": "automatica",
+        "nombre": "Automática de 4 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "hyundai-i20-2021",
+    "marca": "Hyundai",
+    "modelo": "i20",
+    "generacion": "BC3",
+    "anios": [
+      2021
+    ],
+    "motores": [
+      "hyundai-gamma-14",
+      "hyundai-10-tgdi"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "hatchback",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      },
+      {
+        "id": "a6",
+        "tipo": "automatica",
+        "nombre": "Automática de 6 velocidades",
+        "motores": [
+          "hyundai-gamma-14"
+        ]
+      },
+      {
+        "id": "dct7",
+        "tipo": "doble-embrague",
+        "nombre": "Automática de doble embrague, 7 velocidades",
+        "motores": [
+          "hyundai-10-tgdi"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hyundai-creta-grand-2022",
+    "marca": "Hyundai",
+    "modelo": "Creta Grand",
+    "generacion": "Primera generación",
+    "anios": [
+      2022
+    ],
+    "motores": [
+      "hyundai-20-mpi"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      },
+      {
+        "id": "a6",
+        "tipo": "automatica",
+        "nombre": "Automática de 6 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "hyundai-santa-fe-2024",
+    "marca": "Hyundai",
+    "modelo": "Santa Fe",
+    "generacion": "MX5",
+    "anios": [
+      2024
+    ],
+    "motores": [
+      "hyundai-25-smartstream"
+    ],
+    "traccion": "Integral",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "a8",
+        "tipo": "automatica",
+        "nombre": "Automática de 8 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "hyundai-inster-2025",
+    "marca": "Hyundai",
+    "modelo": "Inster",
+    "generacion": "AX1",
+    "anios": [
+      2025
+    ],
+    "motores": [
+      "hyundai-inster-ev"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "hatchback",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "reductor",
+        "tipo": "reductor",
+        "nombre": "Reductor de una velocidad"
+      }
+    ]
+  },
+  {
+    "id": "hyundai-tucson-2010",
+    "marca": "Hyundai",
+    "modelo": "Tucson",
+    "generacion": "LM (ix35)",
+    "anios": [
+      2010,
+      2015
+    ],
+    "motores": [
+      "hyundai-20-theta"
+    ],
+    "traccion": "Integral",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      },
+      {
+        "id": "a6",
+        "tipo": "automatica",
+        "nombre": "Automática de 6 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "hyundai-elantra-2011",
+    "marca": "Hyundai",
+    "modelo": "Elantra",
+    "generacion": "MD",
+    "anios": [
+      2011,
+      2015
+    ],
+    "motores": [
+      "hyundai-gamma-16"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "sedan",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      },
+      {
+        "id": "a6",
+        "tipo": "automatica",
+        "nombre": "Automática de 6 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "hyundai-santa-fe-2006",
+    "marca": "Hyundai",
+    "modelo": "Santa Fe",
+    "generacion": "CM",
+    "anios": [
+      2006,
+      2012
+    ],
+    "motores": [
+      "hyundai-22-crdi"
+    ],
+    "traccion": "Integral",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      },
+      {
+        "id": "a5",
+        "tipo": "automatica",
+        "nombre": "Automática de 5 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "toyota-yaris-2023",
+    "marca": "Toyota",
+    "modelo": "Yaris",
+    "generacion": "Yaris sedán y Sport (2023)",
+    "anios": [
+      2023
+    ],
+    "motores": [
+      "toyota-2nr-fbe"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "sedan",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      },
+      {
+        "id": "cvt",
+        "tipo": "cvt",
+        "nombre": "Automática CVT"
+      }
+    ]
+  },
+  {
+    "id": "toyota-gr-yaris-2021",
+    "marca": "Toyota",
+    "modelo": "GR Yaris",
+    "generacion": "Primera generación",
+    "anios": [
+      2021
+    ],
+    "motores": [
+      "toyota-g16e-gts"
+    ],
+    "traccion": "Integral",
+    "carroceria": "hatchback",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-spin-2013",
+    "marca": "Chevrolet",
+    "modelo": "Spin",
+    "generacion": "Primera generación",
+    "anios": [
+      2013
+    ],
+    "motores": [
+      "chevrolet-18-spin"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "van",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-traverse-2018",
+    "marca": "Chevrolet",
+    "modelo": "Traverse",
+    "generacion": "Tercera generación",
+    "anios": [
+      2018,
+      2023
+    ],
+    "motores": [
+      "chevrolet-36-v6"
+    ],
+    "traccion": "Integral",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "a9",
+        "tipo": "automatica",
+        "nombre": "Automática de 9 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-blazer-2019",
+    "marca": "Chevrolet",
+    "modelo": "Blazer",
+    "generacion": "Tercera generación",
+    "anios": [
+      2019
+    ],
+    "motores": [
+      "chevrolet-36-v6"
+    ],
+    "traccion": "Integral",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "a9",
+        "tipo": "automatica",
+        "nombre": "Automática de 9 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-suburban-2021",
+    "marca": "Chevrolet",
+    "modelo": "Suburban",
+    "generacion": "Duodécima generación",
+    "anios": [
+      2021
+    ],
+    "motores": [
+      "chevrolet-53-v8"
+    ],
+    "traccion": "Trasera o 4x4",
+    "carroceria": "suv",
+    "suspensionDelantera": "doble-horquilla",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "a10",
+        "tipo": "automatica",
+        "nombre": "Automática de 10 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-bolt-euv-2022",
+    "marca": "Chevrolet",
+    "modelo": "Bolt EUV",
+    "generacion": "Primera generación",
+    "anios": [
+      2022,
+      2023
+    ],
+    "motores": [
+      "chevrolet-bolt-ev"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "reductor",
+        "tipo": "reductor",
+        "nombre": "Reductor de una velocidad"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-corsa-1995",
+    "marca": "Chevrolet",
+    "modelo": "Corsa",
+    "generacion": "Corsa B / Classic",
+    "anios": [
+      1995,
+      2010
+    ],
+    "motores": [
+      "chevrolet-16-corsa"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "sedan",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "suzuki-grand-vitara-2023",
+    "marca": "Suzuki",
+    "modelo": "Grand Vitara",
+    "generacion": "Hybrid (2023)",
+    "anios": [
+      2023
+    ],
+    "motores": [
+      "suzuki-k15c"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      },
+      {
+        "id": "a6",
+        "tipo": "automatica",
+        "nombre": "Automática de 6 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "suzuki-swift-sport-2018",
+    "marca": "Suzuki",
+    "modelo": "Swift Sport",
+    "generacion": "ZC33S",
+    "anios": [
+      2018,
+      2024
+    ],
+    "motores": [
+      "suzuki-k14c"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "hatchback",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      },
+      {
+        "id": "a6",
+        "tipo": "automatica",
+        "nombre": "Automática de 6 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "nissan-pathfinder-2022",
+    "marca": "Nissan",
+    "modelo": "Pathfinder",
+    "generacion": "R53",
+    "anios": [
+      2022
+    ],
+    "motores": [
+      "nissan-vq35dd"
+    ],
+    "traccion": "Integral",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "a9",
+        "tipo": "automatica",
+        "nombre": "Automática de 9 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "renault-arkana-2021",
+    "marca": "Renault",
+    "modelo": "Arkana",
+    "generacion": "Primera generación",
+    "anios": [
+      2021
+    ],
+    "motores": [
+      "renault-h5h"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "dct7",
+        "tipo": "doble-embrague",
+        "nombre": "Automática de doble embrague, 7 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "ford-bronco-sport-2021",
+    "marca": "Ford",
+    "modelo": "Bronco Sport",
+    "generacion": "Primera generación",
+    "anios": [
+      2021
+    ],
+    "motores": [
+      "ford-15-ecoboost",
+      "ford-20-ecoboost"
+    ],
+    "traccion": "Integral",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "a8",
+        "tipo": "automatica",
+        "nombre": "Automática de 8 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "ford-expedition-2018",
+    "marca": "Ford",
+    "modelo": "Expedition",
+    "generacion": "Cuarta generación",
+    "anios": [
+      2018
+    ],
+    "motores": [
+      "ford-35-ecoboost"
+    ],
+    "traccion": "Trasera o 4x4",
+    "carroceria": "suv",
+    "suspensionDelantera": "doble-horquilla",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "a10",
+        "tipo": "automatica",
+        "nombre": "Automática de 10 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "honda-zr-v-2023",
+    "marca": "Honda",
+    "modelo": "ZR-V",
+    "generacion": "Primera generación",
+    "anios": [
+      2023
+    ],
+    "motores": [
+      "honda-20-zrv"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "cvt",
+        "tipo": "cvt",
+        "nombre": "Automática CVT"
+      }
+    ]
+  },
+  {
+    "id": "mazda-cx-60-2023",
+    "marca": "Mazda",
+    "modelo": "CX-60",
+    "generacion": "Primera generación",
+    "anios": [
+      2023
+    ],
+    "motores": [
+      "mazda-skyd-33"
+    ],
+    "traccion": "Integral",
+    "carroceria": "suv",
+    "suspensionDelantera": "doble-horquilla",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "a8",
+        "tipo": "automatica",
+        "nombre": "Automática de 8 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "jeep-gladiator-2020",
+    "marca": "Jeep",
+    "modelo": "Gladiator",
+    "generacion": "JT",
+    "anios": [
+      2020
+    ],
+    "motores": [
+      "fca-36-pentastar"
+    ],
+    "traccion": "Trasera o 4x4",
+    "carroceria": "pickup",
+    "suspensionDelantera": "eje-rigido",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "a8",
+        "tipo": "automatica",
+        "nombre": "Automática de 8 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "ram-700-2021",
+    "marca": "RAM",
+    "modelo": "700",
+    "generacion": "Segunda generación",
+    "anios": [
+      2021
+    ],
+    "motores": [
+      "fiat-13-firefly"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "pickup",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      },
+      {
+        "id": "cvt",
+        "tipo": "cvt",
+        "nombre": "Automática CVT"
+      }
+    ]
+  },
+  {
+    "id": "fiat-fastback-2023",
+    "marca": "Fiat",
+    "modelo": "Fastback",
+    "generacion": "Primera generación",
+    "anios": [
+      2023
+    ],
+    "motores": [
+      "fca-13t"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "a6",
+        "tipo": "automatica",
+        "nombre": "Automática de 6 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "fiat-titano-2024",
+    "marca": "Fiat",
+    "modelo": "Titano",
+    "generacion": "Primera generación",
+    "anios": [
+      2024
+    ],
+    "motores": [
+      "fiat-22-multijet"
+    ],
+    "traccion": "Trasera o 4x4",
+    "carroceria": "pickup",
+    "suspensionDelantera": "doble-horquilla",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      },
+      {
+        "id": "a6",
+        "tipo": "automatica",
+        "nombre": "Automática de 6 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "byd-dolphin-mini-2024",
+    "marca": "BYD",
+    "modelo": "Dolphin Mini",
+    "generacion": "Primera generación",
+    "anios": [
+      2024
+    ],
+    "motores": [
+      "byd-dolphin-mini-ev"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "hatchback",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "reductor",
+        "tipo": "reductor",
+        "nombre": "Reductor de una velocidad"
+      }
+    ]
+  },
+  {
+    "id": "byd-han-2022",
+    "marca": "BYD",
+    "modelo": "Han",
+    "generacion": "Primera generación",
+    "anios": [
+      2022
+    ],
+    "motores": [
+      "byd-han-ev"
+    ],
+    "traccion": "Trasera o integral",
+    "carroceria": "sedan",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "reductor",
+        "tipo": "reductor",
+        "nombre": "Reductor de una velocidad"
+      }
+    ]
+  },
+  {
+    "id": "byd-shark-2025",
+    "marca": "BYD",
+    "modelo": "Shark",
+    "generacion": "Primera generación",
+    "anios": [
+      2025
+    ],
+    "motores": [
+      "byd-15t-dmo"
+    ],
+    "traccion": "Integral",
+    "carroceria": "pickup",
+    "suspensionDelantera": "doble-horquilla",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "hibrida",
+        "tipo": "hibrida",
+        "nombre": "Transmisión híbrida DHT"
+      }
+    ]
+  },
+  {
+    "id": "mg-mg5-2021",
+    "marca": "MG",
+    "modelo": "MG5",
+    "generacion": "Segunda generación",
+    "anios": [
+      2021
+    ],
+    "motores": [
+      "mg-15"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "sedan",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      },
+      {
+        "id": "cvt",
+        "tipo": "cvt",
+        "nombre": "Automática CVT"
+      }
+    ]
+  },
+  {
+    "id": "mg-zx-2022",
+    "marca": "MG",
+    "modelo": "ZX",
+    "generacion": "Primera generación",
+    "anios": [
+      2022
+    ],
+    "motores": [
+      "mg-15",
+      "mg-13t"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades",
+        "motores": [
+          "mg-15"
+        ]
+      },
+      {
+        "id": "cvt",
+        "tipo": "cvt",
+        "nombre": "Automática CVT",
+        "motores": [
+          "mg-15"
+        ]
+      },
+      {
+        "id": "a6",
+        "tipo": "automatica",
+        "nombre": "Automática de 6 velocidades",
+        "motores": [
+          "mg-13t"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mg-rx5-2018",
+    "marca": "MG",
+    "modelo": "RX5",
+    "generacion": "Primera generación",
+    "anios": [
+      2018
+    ],
+    "motores": [
+      "mg-15t",
+      "mg-20t"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades",
+        "motores": [
+          "mg-15t"
+        ]
+      },
+      {
+        "id": "dct7",
+        "tipo": "doble-embrague",
+        "nombre": "Automática de doble embrague, 7 velocidades",
+        "motores": [
+          "mg-15t"
+        ]
+      },
+      {
+        "id": "a6",
+        "tipo": "automatica",
+        "nombre": "Automática de 6 velocidades",
+        "motores": [
+          "mg-20t"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mg-one-2022",
+    "marca": "MG",
+    "modelo": "ONE",
+    "generacion": "Primera generación",
+    "anios": [
+      2022
+    ],
+    "motores": [
+      "mg-15t"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "cvt",
+        "tipo": "cvt",
+        "nombre": "Automática CVT"
+      }
+    ]
+  },
+  {
+    "id": "changan-uni-t-2021",
+    "marca": "Changan",
+    "modelo": "UNI-T",
+    "generacion": "Primera generación",
+    "anios": [
+      2021
+    ],
+    "motores": [
+      "changan-15t"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "dct7",
+        "tipo": "doble-embrague",
+        "nombre": "Automática de doble embrague, 7 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "changan-uni-k-2022",
+    "marca": "Changan",
+    "modelo": "UNI-K",
+    "generacion": "Primera generación",
+    "anios": [
+      2022
+    ],
+    "motores": [
+      "changan-20t"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "a8",
+        "tipo": "automatica",
+        "nombre": "Automática de 8 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "changan-cs55-2018",
+    "marca": "Changan",
+    "modelo": "CS55",
+    "generacion": "Primera generación",
+    "anios": [
+      2018,
+      2021
+    ],
+    "motores": [
+      "changan-15t"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      },
+      {
+        "id": "a6",
+        "tipo": "automatica",
+        "nombre": "Automática de 6 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "changan-x7-plus-2021",
+    "marca": "Changan",
+    "modelo": "X7 Plus",
+    "generacion": "Primera generación",
+    "anios": [
+      2021
+    ],
+    "motores": [
+      "changan-15t"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      },
+      {
+        "id": "dct7",
+        "tipo": "doble-embrague",
+        "nombre": "Automática de doble embrague, 7 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "chery-tiggo-2-pro-2022",
+    "marca": "Chery",
+    "modelo": "Tiggo 2 Pro",
+    "generacion": "Primera generación",
+    "anios": [
+      2022
+    ],
+    "motores": [
+      "chery-15",
+      "chery-10t"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      },
+      {
+        "id": "cvt",
+        "tipo": "cvt",
+        "nombre": "Automática CVT"
+      }
+    ]
+  },
+  {
+    "id": "chery-tiggo-3-pro-2023",
+    "marca": "Chery",
+    "modelo": "Tiggo 3 Pro",
+    "generacion": "Primera generación",
+    "anios": [
+      2023
+    ],
+    "motores": [
+      "chery-15",
+      "chery-15t"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades",
+        "motores": [
+          "chery-15"
+        ]
+      },
+      {
+        "id": "cvt",
+        "tipo": "cvt",
+        "nombre": "Automática CVT"
+      }
+    ]
+  },
+  {
+    "id": "chery-tiggo-8-2020",
+    "marca": "Chery",
+    "modelo": "Tiggo 8",
+    "generacion": "Primera generación",
+    "anios": [
+      2020
+    ],
+    "motores": [
+      "chery-15t"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      },
+      {
+        "id": "dct6",
+        "tipo": "doble-embrague",
+        "nombre": "Automática de doble embrague, 6 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "omoda-e5-2024",
+    "marca": "Omoda",
+    "modelo": "E5",
+    "generacion": "Primera generación",
+    "anios": [
+      2024
+    ],
+    "motores": [
+      "omoda-e5-ev"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "reductor",
+        "tipo": "reductor",
+        "nombre": "Reductor de una velocidad"
+      }
+    ]
+  },
+  {
+    "id": "jetour-x90-plus-2022",
+    "marca": "Jetour",
+    "modelo": "X90 Plus",
+    "generacion": "Primera generación",
+    "anios": [
+      2022
+    ],
+    "motores": [
+      "chery-16t",
+      "chery-20t"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "dct7",
+        "tipo": "doble-embrague",
+        "nombre": "Automática de doble embrague, 7 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "jac-js3-2017",
+    "marca": "JAC",
+    "modelo": "JS3",
+    "generacion": "Primera generación",
+    "anios": [
+      2017
+    ],
+    "motores": [
+      "jac-16"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      },
+      {
+        "id": "cvt",
+        "tipo": "cvt",
+        "nombre": "Automática CVT"
+      }
+    ]
+  },
+  {
+    "id": "jac-js6-2022",
+    "marca": "JAC",
+    "modelo": "JS6",
+    "generacion": "Primera generación",
+    "anios": [
+      2022
+    ],
+    "motores": [
+      "jac-15t"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      },
+      {
+        "id": "dct6",
+        "tipo": "doble-embrague",
+        "nombre": "Automática de doble embrague, 6 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "maxus-t90-2022",
+    "marca": "Maxus",
+    "modelo": "T90",
+    "generacion": "Primera generación",
+    "anios": [
+      2022
+    ],
+    "motores": [
+      "maxus-20-diesel"
+    ],
+    "traccion": "Trasera o 4x4",
+    "carroceria": "pickup",
+    "suspensionDelantera": "doble-horquilla",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      },
+      {
+        "id": "a8",
+        "tipo": "automatica",
+        "nombre": "Automática de 8 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "maxus-deliver-9-2021",
+    "marca": "Maxus",
+    "modelo": "Deliver 9",
+    "generacion": "Primera generación",
+    "anios": [
+      2021
+    ],
+    "motores": [
+      "maxus-20-diesel"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "van",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "maxus-d60-2020",
+    "marca": "Maxus",
+    "modelo": "D60",
+    "generacion": "Primera generación",
+    "anios": [
+      2020
+    ],
+    "motores": [
+      "maxus-15t"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      },
+      {
+        "id": "dct7",
+        "tipo": "doble-embrague",
+        "nombre": "Automática de doble embrague, 7 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "dfsk-500-2019",
+    "marca": "DFSK",
+    "modelo": "500",
+    "generacion": "Primera generación",
+    "anios": [
+      2019
+    ],
+    "motores": [
+      "dfsk-15"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "dfsk-560-2017",
+    "marca": "DFSK",
+    "modelo": "560",
+    "generacion": "Primera generación",
+    "anios": [
+      2017
+    ],
+    "motores": [
+      "dfsk-18"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "tambor",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "baic-x55-2019",
+    "marca": "BAIC",
+    "modelo": "X55",
+    "generacion": "Primera generación",
+    "anios": [
+      2019
+    ],
+    "motores": [
+      "baic-15t"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      },
+      {
+        "id": "dct7",
+        "tipo": "doble-embrague",
+        "nombre": "Automática de doble embrague, 7 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "baic-bj40-2020",
+    "marca": "BAIC",
+    "modelo": "BJ40",
+    "generacion": "BJ40 Plus",
+    "anios": [
+      2020
+    ],
+    "motores": [
+      "baic-20t"
+    ],
+    "traccion": "Trasera o 4x4",
+    "carroceria": "suv",
+    "suspensionDelantera": "eje-rigido",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "a8",
+        "tipo": "automatica",
+        "nombre": "Automática de 8 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "gac-gs3-2023",
+    "marca": "GAC",
+    "modelo": "GS3",
+    "generacion": "GS3 Power",
+    "anios": [
+      2023
+    ],
+    "motores": [
+      "gac-15t"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "dct7",
+        "tipo": "doble-embrague",
+        "nombre": "Automática de doble embrague, 7 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "gac-gs4-2021",
+    "marca": "GAC",
+    "modelo": "GS4",
+    "generacion": "Segunda generación",
+    "anios": [
+      2021
+    ],
+    "motores": [
+      "gac-15t"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      },
+      {
+        "id": "dct7",
+        "tipo": "doble-embrague",
+        "nombre": "Automática de doble embrague, 7 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "dongfeng-t5-evo-2021",
+    "marca": "Dongfeng",
+    "modelo": "T5 EVO",
+    "generacion": "Primera generación",
+    "anios": [
+      2021
+    ],
+    "motores": [
+      "dongfeng-15t"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "dct7",
+        "tipo": "doble-embrague",
+        "nombre": "Automática de doble embrague, 7 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "kgm-torres-2023",
+    "marca": "KGM",
+    "modelo": "Torres",
+    "generacion": "Primera generación",
+    "anios": [
+      2023
+    ],
+    "motores": [
+      "kgm-15t"
+    ],
+    "traccion": "Delantera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "a6",
+        "tipo": "automatica",
+        "nombre": "Automática de 6 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "volvo-ex30-2024",
+    "marca": "Volvo",
+    "modelo": "EX30",
+    "generacion": "Primera generación",
+    "anios": [
+      2024
+    ],
+    "motores": [
+      "volvo-ex30-ev"
+    ],
+    "traccion": "Trasera",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "reductor",
+        "tipo": "reductor",
+        "nombre": "Reductor de una velocidad"
+      }
+    ]
+  },
+  {
+    "id": "lexus-nx-2022",
+    "marca": "Lexus",
+    "modelo": "NX",
+    "generacion": "AZ20",
+    "anios": [
+      2022
+    ],
+    "motores": [
+      "toyota-a25a-fxs"
+    ],
+    "traccion": "Integral",
+    "carroceria": "suv",
+    "suspensionDelantera": "mcpherson",
+    "frenoTrasero": "disco",
+    "cajas": [
+      {
+        "id": "hibrida",
+        "tipo": "hibrida",
+        "nombre": "Transmisión híbrida e-CVT"
+      }
+    ]
+  },
+  {
+    "id": "dfsk-c31-2015",
+    "marca": "DFSK",
+    "modelo": "C31",
+    "generacion": "Truck CS",
+    "anios": [
+      2015
+    ],
+    "motores": [
+      "dfsk-15"
+    ],
+    "tipo": "camion",
+    "clase": "liviano",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "frenos": "hidraulico",
+    "frenoTrasero": "tambor",
+    "voltaje": 12,
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
       }
     ]
   }

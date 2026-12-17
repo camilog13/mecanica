@@ -1752,15 +1752,6 @@
     "distribucion": "cadena"
   },
   {
-    "id": "toyota-1kr-vet",
-    "nombre": "1.0 Turbo 1KR-VET",
-    "fabricante": "Toyota",
-    "combustible": "bencina",
-    "cilindros": 3,
-    "cilindradaCc": 998,
-    "distribucion": "cadena"
-  },
-  {
     "id": "toyota-1vd-ftv",
     "nombre": "4.5 V8 1VD-FTV",
     "fabricante": "Toyota",
@@ -1990,12 +1981,12 @@
     "cilindradaCc": 2179
   },
   {
-    "id": "peugeot-19-turbodiesel",
+    "id": "changan-19-diesel",
     "nombre": "1.9 Turbo diésel",
-    "fabricante": "Peugeot",
+    "fabricante": "Changan",
     "combustible": "diesel",
     "cilindros": 4,
-    "cilindradaCc": 1897
+    "cilindradaCc": 1910
   },
   {
     "id": "renault-k9k",
@@ -2054,14 +2045,6 @@
     "combustible": "bencina",
     "cilindros": 4,
     "cilindradaCc": 1399
-  },
-  {
-    "id": "changan-16",
-    "nombre": "1.6",
-    "fabricante": "Changan",
-    "combustible": "bencina",
-    "cilindros": 4,
-    "cilindradaCc": 1598
   },
   {
     "id": "changan-15t",
@@ -2182,5 +2165,342 @@
     "combustible": "diesel",
     "cilindros": 6,
     "cilindradaCc": 12777
+  },
+  {
+    "id": "toyota-wa-ve",
+    "nombre": "1.2 WA-VE",
+    "fabricante": "Toyota",
+    "combustible": "bencina",
+    "cilindros": 3,
+    "cilindradaCc": 1198
+  },
+  {
+    "id": "changan-14t",
+    "nombre": "1.4 Turbo BlueCore",
+    "fabricante": "Changan",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1395
+  },
+  {
+    "id": "kia-carens-15",
+    "nombre": "1.5 MPi Smartstream",
+    "fabricante": "Kia",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1497,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "hyundai-15-tgdi",
+    "nombre": "1.5 T-GDi Smartstream",
+    "fabricante": "Hyundai",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1482,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "hyundai-16-hev",
+    "nombre": "1.6 GDi híbrido",
+    "fabricante": "Hyundai",
+    "combustible": "hibrido",
+    "cilindros": 4,
+    "cilindradaCc": 1580,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "kia-ev5-ev",
+    "nombre": "Eléctrico EV5",
+    "fabricante": "Kia",
+    "combustible": "electrico"
+  },
+  {
+    "id": "kia-ev9-ev",
+    "nombre": "Eléctrico EV9",
+    "fabricante": "Kia",
+    "combustible": "electrico"
+  },
+  {
+    "id": "hyundai-inster-ev",
+    "nombre": "Eléctrico Inster",
+    "fabricante": "Hyundai",
+    "combustible": "electrico"
+  },
+  {
+    "id": "hyundai-gamma-14",
+    "nombre": "1.4 Gamma MPI",
+    "fabricante": "Hyundai",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1396,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "hyundai-10-tgdi",
+    "nombre": "1.0 T-GDi Kappa",
+    "fabricante": "Hyundai",
+    "combustible": "bencina",
+    "cilindros": 3,
+    "cilindradaCc": 998,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "hyundai-20-theta",
+    "nombre": "2.0 Theta II",
+    "fabricante": "Hyundai",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1998,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "hyundai-25-smartstream",
+    "nombre": "2.5 Smartstream",
+    "fabricante": "Hyundai",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 2497,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "toyota-g16e-gts",
+    "nombre": "1.6 Turbo G16E-GTS",
+    "fabricante": "Toyota",
+    "combustible": "bencina",
+    "cilindros": 3,
+    "cilindradaCc": 1618
+  },
+  {
+    "id": "toyota-2nr-fbe",
+    "nombre": "1.5 2NR-FBE",
+    "fabricante": "Toyota",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1496,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "chevrolet-18-spin",
+    "nombre": "1.8 SPE/4",
+    "fabricante": "Chevrolet",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1796,
+    "distribucion": "correa"
+  },
+  {
+    "id": "chevrolet-36-v6",
+    "nombre": "3.6 V6 LFY",
+    "fabricante": "Chevrolet",
+    "combustible": "bencina",
+    "cilindros": 6,
+    "cilindradaCc": 3564,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "chevrolet-bolt-ev",
+    "nombre": "Eléctrico Bolt",
+    "fabricante": "Chevrolet",
+    "combustible": "electrico"
+  },
+  {
+    "id": "chevrolet-16-corsa",
+    "nombre": "1.6 8V",
+    "fabricante": "Chevrolet",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1598,
+    "distribucion": "correa"
+  },
+  {
+    "id": "suzuki-k15c",
+    "nombre": "1.5 K15C mild hybrid",
+    "fabricante": "Suzuki",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1462,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "nissan-vq35dd",
+    "nombre": "3.5 V6 VQ35DD",
+    "fabricante": "Nissan",
+    "combustible": "bencina",
+    "cilindros": 6,
+    "cilindradaCc": 3498,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "renault-h5h",
+    "nombre": "1.3 TCe H5H",
+    "fabricante": "Renault",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1332,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "honda-20-zrv",
+    "nombre": "2.0 i-VTEC",
+    "fabricante": "Honda",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1996,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "mazda-skyd-33",
+    "nombre": "3.3 e-Skyactiv D",
+    "fabricante": "Mazda",
+    "combustible": "diesel",
+    "cilindros": 6,
+    "cilindradaCc": 3283,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "fiat-22-multijet",
+    "nombre": "2.2 Multijet",
+    "fabricante": "FPT",
+    "combustible": "diesel",
+    "cilindros": 4,
+    "cilindradaCc": 2184
+  },
+  {
+    "id": "byd-dolphin-mini-ev",
+    "nombre": "Eléctrico Dolphin Mini",
+    "fabricante": "BYD",
+    "combustible": "electrico"
+  },
+  {
+    "id": "byd-han-ev",
+    "nombre": "Eléctrico Han",
+    "fabricante": "BYD",
+    "combustible": "electrico"
+  },
+  {
+    "id": "byd-15t-dmo",
+    "nombre": "1.5 Turbo DM-O híbrido enchufable",
+    "fabricante": "BYD",
+    "combustible": "hibrido",
+    "cilindros": 4,
+    "cilindradaCc": 1497
+  },
+  {
+    "id": "mg-13t",
+    "nombre": "1.3 Turbo",
+    "fabricante": "MG",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1349
+  },
+  {
+    "id": "mg-20t",
+    "nombre": "2.0 Turbo",
+    "fabricante": "MG",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1997
+  },
+  {
+    "id": "chery-10t",
+    "nombre": "1.0 Turbo",
+    "fabricante": "Chery",
+    "combustible": "bencina",
+    "cilindros": 3,
+    "cilindradaCc": 998
+  },
+  {
+    "id": "chery-20t",
+    "nombre": "2.0 Turbo",
+    "fabricante": "Chery",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1998
+  },
+  {
+    "id": "jac-16",
+    "nombre": "1.6",
+    "fabricante": "JAC",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1590
+  },
+  {
+    "id": "maxus-20-diesel",
+    "nombre": "2.0 diésel",
+    "fabricante": "Maxus",
+    "combustible": "diesel",
+    "cilindros": 4,
+    "cilindradaCc": 1996
+  },
+  {
+    "id": "maxus-15t",
+    "nombre": "1.5 Turbo",
+    "fabricante": "Maxus",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1490
+  },
+  {
+    "id": "dfsk-18",
+    "nombre": "1.8",
+    "fabricante": "DFSK",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1798
+  },
+  {
+    "id": "baic-15t",
+    "nombre": "1.5 Turbo",
+    "fabricante": "BAIC",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1499
+  },
+  {
+    "id": "baic-20t",
+    "nombre": "2.0 Turbo",
+    "fabricante": "BAIC",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1998
+  },
+  {
+    "id": "gac-15t",
+    "nombre": "1.5 Turbo",
+    "fabricante": "GAC",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1490
+  },
+  {
+    "id": "dongfeng-15t",
+    "nombre": "1.5 Turbo",
+    "fabricante": "Dongfeng",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1499
+  },
+  {
+    "id": "kgm-15t",
+    "nombre": "1.5 Turbo e-XGi",
+    "fabricante": "KGM",
+    "combustible": "bencina",
+    "cilindros": 4,
+    "cilindradaCc": 1497,
+    "distribucion": "cadena"
+  },
+  {
+    "id": "volvo-ex30-ev",
+    "nombre": "Eléctrico EX30",
+    "fabricante": "Volvo",
+    "combustible": "electrico"
+  },
+  {
+    "id": "omoda-e5-ev",
+    "nombre": "Eléctrico E5",
+    "fabricante": "Omoda",
+    "combustible": "electrico"
   }
 ]

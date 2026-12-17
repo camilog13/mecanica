@@ -9,11 +9,19 @@
   "estado": "revision",
   "aplicaA": "todos",
   "requiere": {
-    "combustible": ["bencina", "diesel", "hibrido"],
+    "combustible": [
+      "bencina",
+      "diesel",
+      "hibrido"
+    ],
     "motivos": {
       "electrico": "Los vehículos 100 % eléctricos no tienen caja automática: tienen un reductor de una velocidad con su propio aceite, que se revisa o cambia según el procedimiento del fabricante."
     },
-    "caja": ["automatica", "cvt", "doble-embrague"],
+    "caja": [
+      "automatica",
+      "cvt",
+      "doble-embrague"
+    ],
     "motivosCaja": {
       "mecanica": "Esta versión tiene caja mecánica. Usa la guía de aceite de caja manual.",
       "amt": "La caja automatizada (AMT) es una caja mecánica con un actuador que hace los cambios. Su aceite se cambia como el de una caja manual.",
@@ -21,7 +29,9 @@
       "reductor": "Los vehículos eléctricos tienen un reductor de una velocidad, no una caja automática."
     }
   },
-  "alternativas": ["aceite-caja-manual"],
+  "alternativas": [
+    "aceite-caja-manual"
+  ],
   "resumen": "Las cajas automáticas, CVT y de doble embrague trabajan con un aceite hidráulico muy específico que lubrica, enfría y además mueve los embragues y válvulas internas. Por eso el tipo exacto de aceite y el nivel final importan más que en una caja manual. En la mayoría de las cajas el vaciado saca solo una parte del aceite (una parte queda en el convertidor y en los conductos), así que un cambio completo puede necesitar dos o tres vaciados.",
   "cuandoCambiar": [
     "Según el plan del fabricante: muchas cajas entre 40.000 y 100.000 km. Algunas se venden como «de por vida», pero en uso exigente (ciudad, calor, remolque) conviene cambiarlo igual.",
@@ -50,16 +60,28 @@
     "Si el aceite viene con limaduras metálicas o trozos de material de embrague, no sigas: la caja necesita diagnóstico."
   ],
   "torques": [
-    { "componente": "Tapón de vaciado", "valor": "según manual (muchos entre 20 y 50 N·m)", "verificar": true },
-    { "componente": "Tapón de nivel o llenado", "valor": "según manual", "verificar": true },
-    { "componente": "Pernos del cárter de la caja (si se baja)", "valor": "muy bajo, según manual (a menudo menos de 12 N·m)", "verificar": true }
+    {
+      "componente": "Tapón de vaciado",
+      "valor": "según manual (muchos entre 20 y 50 N·m)",
+      "verificar": true
+    },
+    {
+      "componente": "Tapón de nivel o llenado",
+      "valor": "según manual",
+      "verificar": true
+    },
+    {
+      "componente": "Pernos del cárter de la caja (si se baja)",
+      "valor": "muy bajo, según manual (a menudo menos de 12 N·m)",
+      "verificar": true
+    }
   ],
   "pasos": [
     {
       "titulo": "Identifica la caja y el aceite exacto",
       "detalle": [
         "Confirma qué caja tiene el auto: {{caja|automática, CVT o de doble embrague}}. Mira la placa de la caja, el manual o la ficha del vehículo.",
-        "Busca el tipo de aceite exacto en el manual, en la tapa de la varilla o en la etiqueta del motor. Anota también la capacidad de un vaciado y la total.",
+        "Aceite para esta caja: {{transmision.aceite|búscalo en el manual, en la tapa de la varilla o en la etiqueta del motor}}. Capacidad: {{transmision.litros|anota la de un vaciado y la total según el manual}}.",
         "Averigua cómo se revisa el nivel en esta caja: con varilla, o sin varilla por un tapón de nivel con tubo rebalse (cajas «selladas»)."
       ],
       "consejo": "Si la caja no tiene varilla, el nivel se revisa a una temperatura precisa. Sin escáner o termómetro no se puede dejar bien."
@@ -125,7 +147,9 @@
   ],
   "variantes": [
     {
-      "si": { "caja": "cvt" },
+      "si": {
+        "caja": "cvt"
+      },
       "nota": "Caja CVT: usa SOLO el aceite CVT que pide el fabricante (por ejemplo NS-2 o NS-3 en Nissan, HCF-2 en Honda, CVTF FE en Toyota). Un ATF común daña la correa o cadena metálica. Muchas CVT (Nissan, Renault) piden reiniciar con escáner el contador de deterioro del aceite al terminar.",
       "pasos": {
         "reemplazar": {
@@ -142,18 +166,41 @@
       }
     },
     {
-      "si": { "caja": "doble-embrague" },
+      "si": {
+        "caja": "doble-embrague"
+      },
       "nota": "Caja de doble embrague: hay dos tipos. Las de embragues en aceite (por ejemplo DSG de 6 marchas y DSG de 7 marchas para motores grandes) llevan aceite y filtro que se cambian cada 60.000 km aprox. Las de embragues en seco (muchas de 7 marchas para motores chicos) solo llevan aceite de engranajes, con cambio poco frecuente. Confirma cuál tienes antes de comprar repuestos."
     },
     {
-      "si": { "vehiculo": { "traccion": ["Trasera o 4x4", "Trasera", "Trasera o integral", "Integral"] } },
+      "si": {
+        "vehiculo": {
+          "traccion": [
+            "Trasera o 4x4",
+            "Trasera",
+            "Trasera o integral",
+            "Integral"
+          ]
+        }
+      },
       "nota": "Tracción trasera, 4x4 o integral: los diferenciales y la caja de transferencia tienen su propio aceite, distinto del de la caja automática. Se cambian por separado."
     }
   ],
   "fuentes": [
-    { "titulo": "AAA: servicio de aceite de caja automática", "url": "https://www.aaa.com/autorepair/articles/automatic-transmission-fluid-service" },
-    { "titulo": "Jalopnik: cómo se hace el servicio de cajas selladas", "url": "https://jalopnik.com/2205225/how-mechanics-service-sealed-transmissions/" },
-    { "titulo": "Valvoline: por qué una CVT usa un aceite distinto", "url": "https://shop.valvolineglobal.com/blog/cvt-fluid-101-why-a-cvt-transmission-uses-different-fluid" },
-    { "titulo": "Motor1: diferencias entre cajas de doble embrague en seco y en aceite", "url": "https://www.motor1.com/news/813847/dry-clutch-vs-wet-clutch-dct-differences/" }
+    {
+      "titulo": "AAA: servicio de aceite de caja automática",
+      "url": "https://www.aaa.com/autorepair/articles/automatic-transmission-fluid-service"
+    },
+    {
+      "titulo": "Jalopnik: cómo se hace el servicio de cajas selladas",
+      "url": "https://jalopnik.com/2205225/how-mechanics-service-sealed-transmissions/"
+    },
+    {
+      "titulo": "Valvoline: por qué una CVT usa un aceite distinto",
+      "url": "https://shop.valvolineglobal.com/blog/cvt-fluid-101-why-a-cvt-transmission-uses-different-fluid"
+    },
+    {
+      "titulo": "Motor1: diferencias entre cajas de doble embrague en seco y en aceite",
+      "url": "https://www.motor1.com/news/813847/dry-clutch-vs-wet-clutch-dct-differences/"
+    }
   ]
 }

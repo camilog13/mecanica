@@ -1,5 +1,6 @@
 export interface Sistema { id: string; nombre: string; icono: string; piezas: string[] }
 export interface Fuente { titulo: string; url?: string }
+export type Ficha = Record<string, Record<string, string>>;
 export interface Motor {
   id: string; nombre: string; fabricante?: string; combustible: 'bencina' | 'diesel' | 'hibrido' | 'electrico';
   cilindros: number; cilindradaCc?: number; distribucion?: string;
@@ -16,7 +17,7 @@ export interface Vehiculo {
   carroceria?: string; suspensionDelantera?: string; frenoTrasero?: 'tambor' | 'disco';
   cajas?: Caja[];
 }
-export interface Torque { componente: string; valor: string; verificar: boolean }
+export interface Torque { componente: string; valor: string; verificar: boolean; dato?: string; delVehiculo?: boolean }
 export interface Paso {
   titulo: string; detalle: string[]; herramientas?: string[];
   torque?: Torque; advertencia?: string; consejo?: string;
@@ -30,11 +31,12 @@ export interface Guia {
   pasos: Paso[];
   notas?: string[]; noAplica?: string | null; alternativa?: { id: string; titulo: string } | null; necesitaMotor?: boolean; motor?: Motor | null;
   caja?: Caja | null; necesitaCaja?: boolean;
+  ficha?: Ficha | null; fuentesFicha?: Fuente[];
 }
 export interface ResumenGuia {
   id: string; titulo: string; sistema: string; pieza: string; dificultad: 1 | 2 | 3;
   tiempoMin: number; estado: Guia['estado']; nPasos: number; noAplica?: string | null; alternativa?: { id: string; titulo: string } | null; adaptada?: boolean;
 }
-export type VehiculoConGuias = Vehiculo & { guias: ResumenGuia[]; motorElegido: string | null; cajaElegida: string | null };
+export type VehiculoConGuias = Vehiculo & { guias: ResumenGuia[]; motorElegido: string | null; cajaElegida: string | null; fichaElegida?: { ficha: Ficha; fuentes: Fuente[] } };
 /** Cajas que existen para ese motor (todas si aún no se elige motor). */
 export const cajasDe = (v: { cajas?: Caja[] } | undefined, motor?: string | null) => (v?.cajas ?? []).filter((c) => !motor || !c.motores || c.motores.includes(motor));

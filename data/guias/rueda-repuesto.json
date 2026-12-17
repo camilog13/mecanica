@@ -32,7 +32,8 @@
     {
       "componente": "Pernos o tuercas de rueda",
       "valor": "90 a 120 N·m (sin llave de torque: firme con el peso del cuerpo, y reapretar en un servicentro)",
-      "verificar": true
+      "verificar": true,
+      "dato": "ruedas.pernosRuedaNm"
     }
   ],
   "pasos": [
@@ -97,7 +98,8 @@
       "torque": {
         "componente": "Pernos o tuercas de rueda",
         "valor": "90 a 120 N·m",
-        "verificar": true
+        "verificar": true,
+        "dato": "ruedas.pernosRuedaNm"
       }
     }
   ],

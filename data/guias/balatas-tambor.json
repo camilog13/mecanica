@@ -40,7 +40,8 @@
     {
       "componente": "Pernos o tuercas de rueda",
       "valor": "90 a 120 N·m",
-      "verificar": true
+      "verificar": true,
+      "dato": "ruedas.pernosRuedaNm"
     }
   ],
   "pasos": [
@@ -132,7 +133,8 @@
       "torque": {
         "componente": "Pernos o tuercas de rueda",
         "valor": "90 a 120 N·m",
-        "verificar": true
+        "verificar": true,
+        "dato": "ruedas.pernosRuedaNm"
       },
       "advertencia": "Prueba el freno a baja velocidad antes de entregar el auto."
     }

@@ -69,6 +69,34 @@ function motivoNoAplica(g, ctx) {
   return null;
 }
 
+/**
+ * Ficha técnica combinada para el contexto: motor, vehículo, motor dentro de ese vehículo y caja.
+ * Las capas posteriores pisan a las anteriores dentro de cada grupo (aceite, ruedas, transmision...).
+ */
+function fichaDe(ctx) {
+  const ficha = {};
+  const fuentes = [];
+  const capas = [
+    [ctx.motor?.ficha, ctx.motor?.fuentes],
+    [ctx.vehiculo?.ficha, ctx.vehiculo?.fuentes],
+    [ctx.motor ? ctx.vehiculo?.fichaMotor?.[ctx.motor.id] : undefined, null],
+    [ctx.caja?.ficha, null],
+  ];
+  for (const [f, fu] of capas) {
+    for (const [grupo, valores] of Object.entries(f || {})) ficha[grupo] = { ...(ficha[grupo] || {}), ...valores };
+    for (const x of fu || []) if (!fuentes.some((y) => y.titulo === x.titulo)) fuentes.push(x);
+  }
+  return { ficha, fuentes };
+}
+
+/** Si el torque apunta a un dato de la ficha y existe, usa el valor exacto del vehículo. */
+function torqueConDato(t, datos) {
+  if (!t || !t.dato) return t;
+  const v = leerRuta(datos, t.dato);
+  if (v === undefined || v === null || v === '') return t;
+  return { ...t, valor: String(v), verificar: false, delVehiculo: true };
+}
+
 function leerRuta(obj, ruta) {
   return ruta.split('.').reduce((o, k) => (o == null ? undefined : o[k]), obj);
 }
@@ -124,15 +152,17 @@ function resolverGuia(g, ctx) {
   }
   const torques = aplicadas.reduce((t, v) => (v.torques ? v.torques : t), g.torques);
 
-  const ficha = ctx.motor?.ficha || {};
+  const { ficha, fuentes: fuentesFicha } = fichaDe(ctx);
   const datos = { ...ficha, motor: ctx.motor?.nombre, cilindros: ctx.motor?.cilindros, combustible: ctx.motor?.combustible, caja: ctx.caja?.nombre };
 
   const { variantes: _v, notasVehiculo: _n, ...resto } = g;
   return completarProfundo(
     {
       ...resto,
-      pasos: pasos.map(({ origen: _o, ...p }) => p),
-      torques,
+      pasos: pasos.map(({ origen: _o, ...p }) => (p.torque ? { ...p, torque: torqueConDato(p.torque, datos) } : p)),
+      torques: (torques || []).map((x) => torqueConDato(x, datos)),
+      ficha: Object.keys(ficha).length ? ficha : null,
+      fuentesFicha,
       notas: [...notasAltaTension(ctx), ...aplicadas.filter((v) => v.nota).map((v) => v.nota)],
       noAplica: motivoNoAplica(g, ctx),
       necesitaMotor: !ctx.motor && (ctx.motoresVehiculo?.length ?? 0) > 1,
@@ -145,4 +175,4 @@ function resolverGuia(g, ctx) {
   );
 }
 
-module.exports = { resolverGuia, motivoNoAplica, cumple };
+module.exports = { resolverGuia, motivoNoAplica, cumple, fichaDe };

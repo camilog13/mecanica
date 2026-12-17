@@ -43,7 +43,7 @@
     "Recipiente"
   ],
   "repuestos": [
-    "Aceite de caja del tipo exacto del manual (ejemplo: 75W-90 GL-4)",
+    "Aceite de caja: {{transmision.aceite|del tipo exacto del manual (ejemplo: 75W-90 GL-4)}}, {{transmision.litros|en la cantidad del manual}}",
     "Golillas nuevas para los tapones"
   ],
   "seguridad": [

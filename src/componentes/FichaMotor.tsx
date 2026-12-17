@@ -1,16 +1,20 @@
 import { COMBUSTIBLE } from '../api';
-import type { Motor } from '../tipos';
+import type { Ficha, Fuente, Motor } from '../tipos';
 import AprieteCulata from './AprieteCulata';
 
 const ETIQUETAS: Record<string, string> = {
   aceite: 'Aceite', refrigerante: 'Refrigerante', bujias: 'Bujías', frenos: 'Frenos',
   litrosConFiltro: 'Capacidad con filtro', viscosidad: 'Viscosidad', norma: 'Norma', litros: 'Capacidad',
   tipo: 'Tipo', liquido: 'Líquido', separacionMm: 'Separación', torqueNm: 'Torque',
+  ruedas: 'Ruedas', transmision: 'Caja', direccion: 'Dirección', modelo: 'Modelo', neumaticos: 'Neumáticos', presion: 'Presión',
+  pernosRuedaNm: 'Pernos de rueda', capacidad: 'Capacidad', diferencial: 'Diferencial y transferencia',
+  delantero: 'Delantero', trasero: 'Trasero', transferencia: 'Transferencia', taponNm: 'Tapón del cárter',
 };
 
 /** Datos técnicos del motor elegido, con sus fuentes. */
-export default function FichaMotor({ motor, compacta = false }: { motor: Motor; compacta?: boolean }) {
-  const ficha = Object.entries(motor.ficha ?? {});
+export default function FichaMotor({ motor, compacta = false, ficha: fichaVehiculo, fuentes: fuentesVehiculo }: { motor: Motor; compacta?: boolean; ficha?: Ficha | null; fuentes?: Fuente[] }) {
+  const ficha = Object.entries(fichaVehiculo ?? motor.ficha ?? {});
+  const fuentes = fuentesVehiculo && fuentesVehiculo.length ? fuentesVehiculo : motor.fuentes;
   return (
     <div className={`ficha-motor ${compacta ? 'ficha-motor--compacta' : ''}`}>
       <dl className="ficha-motor__base">
@@ -33,9 +37,9 @@ export default function FichaMotor({ motor, compacta = false }: { motor: Motor; 
         <p className="ficha-motor__vacia">Ficha técnica de capacidades en preparación para este motor: por ahora confirma capacidades y especificaciones en el manual.</p>
       )}
       {motor.culata && <AprieteCulata motor={motor} />}
-      {motor.fuentes && motor.fuentes.length > 0 && (
+      {fuentes && fuentes.length > 0 && (
         <p className="ficha-motor__fuentes">
-          Fuente: {motor.fuentes.map((f, i) => <span key={i}>{f.url ? <a href={f.url} target="_blank" rel="noopener noreferrer">{f.titulo}</a> : f.titulo}</span>)}. Confirma con el manual del año exacto.
+          Fuente: {fuentes.map((f, i) => <span key={i}>{f.url ? <a href={f.url} target="_blank" rel="noopener noreferrer">{f.titulo}</a> : f.titulo}</span>)}. Confirma con el manual del año exacto.
         </p>
       )}
     </div>

@@ -38,7 +38,8 @@
     {
       "componente": "Tapón del cárter",
       "valor": "25 a 45 N·m",
-      "verificar": true
+      "verificar": true,
+      "dato": "aceite.taponNm"
     },
     {
       "componente": "Filtro de aceite",
@@ -89,7 +90,8 @@
       "torque": {
         "componente": "Tapón del cárter",
         "valor": "25 a 45 N·m",
-        "verificar": true
+        "verificar": true,
+        "dato": "aceite.taponNm"
       },
       "advertencia": "El cárter suele ser de aluminio: si aprietas de más, se barre el hilo y la reparación es cara."
     },

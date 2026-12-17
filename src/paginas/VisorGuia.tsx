@@ -186,6 +186,7 @@ function CajaTorque({ t }: { t: Torque }) {
         <span className="torque__comp">{t.componente}</span>
         <strong className="torque__valor">{t.valor}</strong>
         {t.verificar && <span className="torque__aviso">Valor típico. Confírmalo en el manual de servicio de este modelo.</span>}
+        {t.delVehiculo && <span className="torque__aviso">Dato del manual de este vehículo (fuente en la ficha técnica).</span>}
       </div>
     </div>
   );
@@ -200,7 +201,7 @@ function AntesDeEmpezar({ g }: { g: Guia }) {
       {g.motor && (
         <details open>
           <summary>Ficha del motor {g.motor.nombre}</summary>
-          <FichaMotor motor={g.motor} />
+          <FichaMotor motor={g.motor} ficha={g.ficha} fuentes={g.fuentesFicha} />
         </details>
       )}
       <details open>

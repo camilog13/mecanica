@@ -4,7 +4,7 @@
 const express = require('express');
 const fs = require('node:fs');
 const path = require('node:path');
-const { resolverGuia, motivoNoAplica, cumple } = require('./resolver');
+const { resolverGuia, motivoNoAplica, cumple, fichaDe } = require('./resolver');
 
 const raiz = path.resolve(__dirname, '..');
 const dirDatos = path.join(raiz, 'data');
@@ -83,6 +83,7 @@ app.get('/api/vehiculos/:id', (req, res) => {
     motorElegido: ctx.motor?.id ?? null,
     cajas: ctx.vehiculo.cajas || [],
     cajaElegida: ctx.caja?.id ?? null,
+    fichaElegida: fichaDe(ctx),
     guias: datos.guias.map((g) => resumenGuia(g, ctx)),
   });
 });

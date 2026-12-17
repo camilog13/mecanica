@@ -60,7 +60,7 @@ export default function PaginaVehiculo() {
             </button>
           ))}
         </div>
-        {motor && <FichaMotor motor={motor} compacta />}
+        {motor && <FichaMotor motor={motor} compacta ficha={v.fichaElegida && Object.keys(v.fichaElegida.ficha).length ? v.fichaElegida.ficha : null} fuentes={v.fichaElegida?.fuentes} />}
         {cajas.length > 0 && (
           <div className="caja-elige">
             <h3 id="caja-titulo" className="motor__titulo">{caja ? 'Caja de cambios' : 'Elige la caja de cambios'}</h3>

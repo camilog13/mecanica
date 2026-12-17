@@ -44,6 +44,12 @@
   ],
   "torques": [
     {
+      "componente": "Bujías de este motor",
+      "valor": "Usa el valor de la caja de la bujía o del manual",
+      "verificar": true,
+      "dato": "bujias.torqueNm"
+    },
+    {
       "componente": "Bujía de asiento plano, rosca 14 mm, culata de aluminio",
       "valor": "24 a 29 N·m",
       "verificar": true

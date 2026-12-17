@@ -1,0 +1,121 @@
+{
+  "estado": "revision",
+  "aplicaA": "todos",
+  "para": [
+    "mediano",
+    "pesado"
+  ],
+  "id": "baterias-camion",
+  "titulo": "Cambio de baterías de camión (24 V en serie)",
+  "sistema": "electrico",
+  "pieza": "Baterías de camión",
+  "escena": "baterias-24",
+  "dificultad": 2,
+  "tiempoMin": 40,
+  "resumen": "La mayoría de los camiones medianos y pesados usan 24 V con dos baterías de 12 V conectadas en serie: el positivo de una va al negativo de la otra. Las dos deben ser iguales y del mismo estado. Si se cambia una sola, la nueva se sobrecarga y la vieja se agota, y las dos fallan antes.",
+  "cuandoCambiar": [
+    "El motor gira lento al partir o no parte.",
+    "Una batería mide menos que la otra al cargar o en reposo.",
+    "Bornes sulfatados o carcasa hinchada."
+  ],
+  "herramientas": [
+    "Multímetro",
+    "Llaves de bornes",
+    "Cepillo de bornes",
+    "Carro o asa para baterías"
+  ],
+  "repuestos": [
+    "Dos baterías iguales (misma capacidad, mismo CCA, misma marca y fecha si se puede)",
+    "Grasa o protector de bornes"
+  ],
+  "seguridad": [
+    "Corta el cortacorriente y apaga todo antes de empezar.",
+    "Las baterías de camión pesan más de 40 kg: levántalas entre dos o con carro.",
+    "Nunca hagas puente entre el positivo de 24 V y el chasis: salta un arco fuerte."
+  ],
+  "torques": [
+    {
+      "componente": "Bornes de batería",
+      "valor": "firme, según el fabricante del borne (sin deformarlo)",
+      "verificar": true
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "Overdrive: mantención de filtración en camiones",
+      "url": "https://www.overdriveonline.com/home/article/14881998/big-rig-basics"
+    }
+  ],
+  "variantes": [
+    {
+      "si": {
+        "vehiculo": {
+          "voltaje": 12
+        }
+      },
+      "nota": "Este camión trabaja con 12 V. Si tiene dos baterías, van en paralelo (positivo con positivo y negativo con negativo), no en serie. Revisa el esquema del fabricante antes de conectar."
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Corta todo",
+      "detalle": [
+        "Apaga el motor, saca la llave y corta el cortacorriente."
+      ],
+      "estadoEscena": 0
+    },
+    {
+      "titulo": "Desconecta primero el negativo al chasis",
+      "detalle": [
+        "Suelta el cable negativo que va al chasis o al cortacorriente."
+      ],
+      "estadoEscena": 1
+    },
+    {
+      "titulo": "Suelta el puente entre baterías",
+      "detalle": [
+        "Suelta el cable corto que une el positivo de una batería con el negativo de la otra."
+      ],
+      "estadoEscena": 2
+    },
+    {
+      "titulo": "Suelta el positivo principal",
+      "detalle": [
+        "Suelta el cable positivo que va al motor de partida y aíslalo."
+      ],
+      "estadoEscena": 3
+    },
+    {
+      "titulo": "Saca las baterías y limpia",
+      "detalle": [
+        "Saca la sujeción y las baterías.",
+        "Limpia la bandeja y los terminales de los cables con cepillo."
+      ],
+      "estadoEscena": 4
+    },
+    {
+      "titulo": "Instala las dos baterías nuevas",
+      "detalle": [
+        "Pon las dos baterías en la misma posición que las viejas y fija la sujeción.",
+        "Mide cada una: deben estar cargadas y con voltajes parecidos."
+      ],
+      "estadoEscena": 6
+    },
+    {
+      "titulo": "Conecta en serie y al final el negativo",
+      "detalle": [
+        "Conecta el puente entre el positivo de una y el negativo de la otra.",
+        "Conecta el positivo principal y, al final, el negativo al chasis. Protege los bornes con grasa."
+      ],
+      "estadoEscena": 8
+    },
+    {
+      "titulo": "Mide",
+      "detalle": [
+        "Con el motor apagado, el conjunto debe marcar unos 25 V o algo más.",
+        "Con el motor en marcha, el alternador debe cargar en torno a 27,5 a 28,5 V."
+      ],
+      "estadoEscena": 10
+    }
+  ]
+}

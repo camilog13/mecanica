@@ -129,5 +129,11 @@
       },
       "nota": "El {{motor|motor}} tiene cadena de distribución: la bomba suele ir por fuera, movida por la correa de accesorios o eléctrica. Confirma en el manual antes de desarmar."
     }
+  ],
+  "para": [
+    "auto",
+    "liviano",
+    "mediano",
+    "pesado"
   ]
 }

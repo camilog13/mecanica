@@ -1,5 +1,5 @@
 import { Link, useParams, useSearchParams } from 'react-router';
-import { CARROCERIA, COMBUSTIBLE, SUSPENSION, TIPO_CAJA, conMotor, rangoAnios, useApi } from '../api';
+import { CARROCERIA, CLASE_CAMION, COMBUSTIBLE, SUSPENSION, TIPO_CAJA, conMotor, rangoAnios, useApi } from '../api';
 import TarjetaGuia from '../componentes/TarjetaGuia';
 import FichaMotor from '../componentes/FichaMotor';
 import { cajasDe, type Sistema, type VehiculoConGuias } from '../tipos';
@@ -28,7 +28,9 @@ export default function PaginaVehiculo() {
     const todas = v.guias.filter((g) => g.sistema === s.id);
     // Si una guía no aplica pero hay otra que sí, se muestra solo la que sirve para este vehículo.
     const guias = todas.filter((g) => !(g.noAplica && g.alternativa)).sort((a, b) => Number(!!a.noAplica) - Number(!!b.noAplica));
-    const pendientes = s.piezas.filter((p) => !todas.some((g) => g.pieza === p));
+    // Un camión tiene su propia lista de trabajos; los de auto no se muestran como pendientes.
+    const lista = v.tipo === 'camion' ? s.piezasCamion ?? [] : s.piezas;
+    const pendientes = lista.filter((p) => !todas.some((g) => g.pieza === p));
     return { s, guias, pendientes };
   }).filter((x) => x.guias.length || x.pendientes.length);
   const disponibles = v.guias.filter((g) => !g.noAplica).length;
@@ -42,7 +44,9 @@ export default function PaginaVehiculo() {
           <p className="placa__gen">{v.generacion}, {rangoAnios(v.anios)}{q.get('anio') && `. Año ${q.get('anio')}`}</p>
         </div>
         <ul className="placa__datos" aria-label="Características">
-          {v.carroceria && <li>{CARROCERIA[v.carroceria] ?? v.carroceria}</li>}
+          {v.tipo === 'camion' && v.clase ? <li>{CLASE_CAMION[v.clase]}</li> : v.carroceria && <li>{CARROCERIA[v.carroceria] ?? v.carroceria}</li>}
+          {v.frenos === 'aire' && <li>Frenos de aire</li>}
+          {v.voltaje === 24 && <li>Sistema de 24 V</li>}
           {v.traccion && <li>Tracción {v.traccion.toLowerCase()}</li>}
           {v.suspensionDelantera && <li>Suspensión delantera {SUSPENSION[v.suspensionDelantera] ?? v.suspensionDelantera}</li>}
           {v.frenoTrasero && <li>Frenos traseros de {v.frenoTrasero}</li>}

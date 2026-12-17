@@ -82,5 +82,11 @@
   "notasVehiculo": {
     "suzuki-swift-2017": "También tiene plumilla trasera: se cambia igual, levantando el brazo trasero.",
     "kia-morning-2017": "Tiene plumilla trasera además de las dos delanteras."
-  }
+  },
+  "para": [
+    "auto",
+    "liviano",
+    "mediano",
+    "pesado"
+  ]
 }

@@ -1,0 +1,118 @@
+{
+  "estado": "revision",
+  "aplicaA": "todos",
+  "para": [
+    "mediano",
+    "pesado"
+  ],
+  "id": "aceite-motor-camion",
+  "titulo": "Cambio de aceite y filtros de motor en camión diésel",
+  "sistema": "motor",
+  "pieza": "Aceite de motor diésel de camión",
+  "escena": "aceite",
+  "dificultad": 2,
+  "tiempoMin": 60,
+  "resumen": "Un motor diésel de camión lleva entre 15 y más de 40 litros de aceite y suele tener más de un filtro: principal, de derivación (bypass) o centrífugo. Usar la norma de aceite correcta es clave, sobre todo en motores con filtro de partículas y AdBlue, que exigen aceites de bajas cenizas.",
+  "cuandoCambiar": [
+    "Según el plan del fabricante del motor, por kilómetros u horas.",
+    "Antes si el camión trabaja en polvo, faena minera, carga pesada o mucho ralentí."
+  ],
+  "herramientas": [
+    "Bandeja de gran capacidad",
+    "Llave del tapón y del filtro",
+    "Embudo",
+    "Frasco limpio para muestra de aceite, si la empresa hace análisis"
+  ],
+  "repuestos": [
+    "Aceite de la norma del fabricante: {{aceite.norma|la que indique el manual (por ejemplo API CK-4, ACEA E11 o la norma propia de la marca)}}",
+    "{{aceite.litrosConFiltro|La cantidad del manual}}",
+    "Filtros de aceite (todos los que tenga el motor)",
+    "Golilla del tapón"
+  ],
+  "seguridad": [
+    "El aceite caliente quema: déjalo entibiar.",
+    "Calza las ruedas y trabaja en foso o con el camión estable."
+  ],
+  "torques": [
+    {
+      "componente": "Tapón del cárter",
+      "valor": "según el fabricante del motor",
+      "verificar": true,
+      "dato": "aceite.taponNm"
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "Overdrive: mantención de filtración en camiones",
+      "url": "https://www.overdriveonline.com/home/article/14881998/big-rig-basics"
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Motor tibio y camión calzado",
+      "detalle": [
+        "Deja el motor tibio: el aceite escurre mejor y arrastra la suciedad.",
+        "Calza las ruedas y apaga el motor."
+      ],
+      "estadoEscena": 0
+    },
+    {
+      "titulo": "Toma muestra si corresponde",
+      "detalle": [
+        "Si la empresa hace análisis de aceite, saca la muestra antes de vaciar, por la válvula de muestreo o a mitad del vaciado."
+      ],
+      "estadoEscena": 1
+    },
+    {
+      "titulo": "Vacía el cárter",
+      "detalle": [
+        "Pon la bandeja grande y saca el tapón. Deja escurrir completo.",
+        "Revisa el aceite que sale: partículas metálicas, olor a diésel o aspecto lechoso son señales de falla."
+      ],
+      "estadoEscena": 3
+    },
+    {
+      "titulo": "Tapón con golilla nueva",
+      "detalle": [
+        "Limpia el tapón, pon golilla nueva y aprieta al torque."
+      ],
+      "torque": {
+        "componente": "Tapón del cárter",
+        "valor": "según el fabricante del motor",
+        "verificar": true,
+        "dato": "aceite.taponNm"
+      },
+      "estadoEscena": 4
+    },
+    {
+      "titulo": "Cambia todos los filtros",
+      "detalle": [
+        "Cambia el filtro principal y el de derivación. Si tiene filtro centrífugo, límpialo y cambia su papel o su sello.",
+        "Lubrica los sellos con aceite limpio. Si el fabricante lo permite, llena el filtro con aceite nuevo antes de montarlo."
+      ],
+      "estadoEscena": 6
+    },
+    {
+      "titulo": "Llena con el aceite correcto",
+      "detalle": [
+        "Pon la cantidad indicada, con aceite de la norma del fabricante."
+      ],
+      "estadoEscena": 7
+    },
+    {
+      "titulo": "Arranca, revisa fugas y nivel",
+      "detalle": [
+        "Arranca y espera que se apague el testigo de presión. Revisa fugas en tapón y filtros.",
+        "Apaga, espera unos minutos y completa el nivel con la varilla."
+      ],
+      "estadoEscena": 9
+    },
+    {
+      "titulo": "Registra",
+      "detalle": [
+        "Anota kilometraje u horas, aceite y filtros usados. Recicla el aceite usado."
+      ],
+      "estadoEscena": 10
+    }
+  ]
+}

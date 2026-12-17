@@ -196,5 +196,11 @@
       },
       "nota": "Motor con cadena de distribución: amarra la cadena para que no caiga al cárter y revisa guías y tensor mientras está abierto."
     }
+  ],
+  "para": [
+    "auto",
+    "liviano",
+    "mediano",
+    "pesado"
   ]
 }

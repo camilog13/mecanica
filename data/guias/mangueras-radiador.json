@@ -91,5 +91,11 @@
       },
       "nota": "Eléctrico: el circuito enfría la batería y el motor eléctrico. Puede tener varias bombas eléctricas, válvulas y un procedimiento de llenado y purga con escáner. Sigue el manual de servicio."
     }
+  ],
+  "para": [
+    "auto",
+    "liviano",
+    "mediano",
+    "pesado"
   ]
 }

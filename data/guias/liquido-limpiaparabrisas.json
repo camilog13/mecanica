@@ -68,5 +68,11 @@
       },
       "nota": "Si tu vehículo tiene limpiaparabrisas trasero, normalmente usa el mismo depósito."
     }
+  ],
+  "para": [
+    "auto",
+    "liviano",
+    "mediano",
+    "pesado"
   ]
 }

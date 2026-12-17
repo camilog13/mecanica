@@ -122,5 +122,9 @@
       },
       "nota": "Camioneta: las tuercas son más grandes y el torque es mayor que en un auto. Confírmalo en el manual."
     }
+  ],
+  "para": [
+    "auto",
+    "liviano"
   ]
 }

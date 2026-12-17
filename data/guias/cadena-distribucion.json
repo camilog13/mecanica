@@ -176,5 +176,8 @@
       },
       "nota": "Motor V6 o V8: suele haber cadena principal y cadenas secundarias por bancada, con más tensores y guías. Es un trabajo de taller con el motor a veces fuera del vehículo."
     }
+  ],
+  "para": [
+    "auto"
   ]
 }

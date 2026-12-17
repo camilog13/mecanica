@@ -144,5 +144,11 @@
       },
       "nota": "Muchos autos europeos tienen batería registrada en el computador y alternador con comunicación LIN: si el alternador no carga, revisa la codificación con escáner."
     }
+  ],
+  "para": [
+    "auto",
+    "liviano",
+    "mediano",
+    "pesado"
   ]
 }

@@ -35,6 +35,12 @@ import EscenaCulata from './Culata';
 import EscenaSensorOxigeno from './SensorOxigeno';
 import EscenaEmbrague from './Embrague';
 import EscenaLimpiaparabrisas from './Limpiaparabrisas';
+import EscenaFrenoAire from './FrenoAire';
+import EscenaRuedaCamion from './RuedaCamion';
+import EscenaSecadorAire from './SecadorAire';
+import EscenaFiltrosDiesel from './FiltrosDiesel';
+import EscenaBaterias24 from './Baterias24';
+import EscenaEngraseCamion from './EngraseCamion';
 
 /** Registro de escenas animadas. Cada guía indica en su campo `escena` cuál usa. */
 export const ESCENAS: Record<string, ComponentType<PropsEscena>> = {
@@ -75,4 +81,11 @@ export const ESCENAS: Record<string, ComponentType<PropsEscena>> = {
   'sensor-oxigeno': EscenaSensorOxigeno,
   embrague: EscenaEmbrague,
   limpiaparabrisas: EscenaLimpiaparabrisas,
+  'freno-aire': EscenaFrenoAire,
+  'rueda-camion': EscenaRuedaCamion,
+  'secador-aire': EscenaSecadorAire,
+  'filtros-diesel': EscenaFiltrosDiesel,
+  adblue: (p: PropsEscena) => <EscenaFiltrosDiesel {...p} adblue />,
+  'baterias-24': EscenaBaterias24,
+  'engrase-camion': EscenaEngraseCamion,
 };

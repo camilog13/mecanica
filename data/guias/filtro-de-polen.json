@@ -93,5 +93,8 @@
     "peugeot-208-2020": "En algunos Peugeot el filtro de polen está bajo el parabrisas, en el lado del motor (bajo la rejilla del torpedo) y no detrás de la guantera. Revisa el manual.",
     "toyota-hilux-2016": "En la Hilux el filtro está detrás de la guantera, como en esta guía.",
     "suzuki-swift-2017": "Detrás de la guantera. Algunas versiones base no traen filtro de fábrica pero tienen el espacio para instalarlo."
-  }
+  },
+  "para": [
+    "auto"
+  ]
 }

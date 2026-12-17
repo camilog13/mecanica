@@ -1,4 +1,4 @@
-export interface Sistema { id: string; nombre: string; icono: string; piezas: string[] }
+export interface Sistema { id: string; nombre: string; icono: string; piezas: string[]; piezasCamion?: string[] }
 export interface Fuente { titulo: string; url?: string }
 export type Ficha = Record<string, Record<string, string>>;
 export interface Motor {
@@ -16,6 +16,8 @@ export interface Vehiculo {
   anios: [number, number?]; motores: Motor[]; traccion?: string;
   carroceria?: string; suspensionDelantera?: string; frenoTrasero?: 'tambor' | 'disco';
   cajas?: Caja[];
+  tipo?: 'auto' | 'camion'; clase?: 'liviano' | 'mediano' | 'pesado';
+  frenos?: 'hidraulico' | 'aire'; voltaje?: 12 | 24;
 }
 export interface Torque { componente: string; valor: string; verificar: boolean; dato?: string; delVehiculo?: boolean }
 export interface Paso {
@@ -36,6 +38,7 @@ export interface Guia {
 export interface ResumenGuia {
   id: string; titulo: string; sistema: string; pieza: string; dificultad: 1 | 2 | 3;
   tiempoMin: number; estado: Guia['estado']; nPasos: number; noAplica?: string | null; alternativa?: { id: string; titulo: string } | null; adaptada?: boolean;
+  para?: string[];
 }
 export type VehiculoConGuias = Vehiculo & { guias: ResumenGuia[]; motorElegido: string | null; cajaElegida: string | null; fichaElegida?: { ficha: Ficha; fuentes: Fuente[] } };
 /** Cajas que existen para ese motor (todas si aún no se elige motor). */

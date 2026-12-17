@@ -4,7 +4,7 @@
 const express = require('express');
 const fs = require('node:fs');
 const path = require('node:path');
-const { resolverGuia, motivoNoAplica, cumple, fichaDe } = require('./resolver');
+const { resolverGuia, motivoNoAplica, cumple, fichaDe, esDeOtroTipo } = require('./resolver');
 
 const raiz = path.resolve(__dirname, '..');
 const dirDatos = path.join(raiz, 'data');
@@ -59,7 +59,7 @@ function alternativaDe(g, ctx) {
 }
 
 const resumenGuia = (g, ctx) => ({
-  id: g.id, titulo: g.titulo, sistema: g.sistema, pieza: g.pieza, dificultad: g.dificultad,
+  id: g.id, titulo: g.titulo, sistema: g.sistema, pieza: g.pieza, dificultad: g.dificultad, para: g.para || ['auto'],
   tiempoMin: g.tiempoMin, estado: g.estado, nPasos: g.pasos.length,
   noAplica: ctx ? motivoNoAplica(g, ctx) : null,
   alternativa: alternativaDe(g, ctx),
@@ -84,7 +84,7 @@ app.get('/api/vehiculos/:id', (req, res) => {
     cajas: ctx.vehiculo.cajas || [],
     cajaElegida: ctx.caja?.id ?? null,
     fichaElegida: fichaDe(ctx),
-    guias: datos.guias.map((g) => resumenGuia(g, ctx)),
+    guias: datos.guias.filter((g) => !esDeOtroTipo(g, ctx)).map((g) => resumenGuia(g, ctx)),
   });
 });
 app.get('/api/guias', (_req, res) => res.json(datos.guias.map((g) => resumenGuia(g))));

@@ -155,5 +155,11 @@
       },
       "nota": "Diésel: en muchos motores los inyectores pasan a través de la tapa. Revisa los sellos de los inyectores y no los golpees al sacar la tapa."
     }
+  ],
+  "para": [
+    "auto",
+    "liviano",
+    "mediano",
+    "pesado"
   ]
 }

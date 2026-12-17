@@ -106,5 +106,11 @@
       },
       "nota": "Camioneta: si usas focos o accesorios extra, revisa también los fusibles en línea que se agregan junto a la batería."
     }
+  ],
+  "para": [
+    "auto",
+    "liviano",
+    "mediano",
+    "pesado"
   ]
 }

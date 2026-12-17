@@ -135,5 +135,11 @@
       },
       "nota": "Diésel: algunos motores tienen dos termostatos o un termostato para el enfriador de gases (EGR). Confirma cuál es el que falla."
     }
+  ],
+  "para": [
+    "auto",
+    "liviano",
+    "mediano",
+    "pesado"
   ]
 }

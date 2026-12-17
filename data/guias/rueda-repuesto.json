@@ -143,5 +143,9 @@
       },
       "nota": "Muchos eléctricos no traen rueda de repuesto sino un kit de sellante y compresor. Revisa bajo el piso del maletero antes de partir con esta guía."
     }
+  ],
+  "para": [
+    "auto",
+    "liviano"
   ]
 }

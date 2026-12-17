@@ -135,5 +135,8 @@
       },
       "nota": "Motor de 3 cilindros: los códigos van de P0301 a P0303."
     }
+  ],
+  "para": [
+    "auto"
   ]
 }

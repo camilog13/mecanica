@@ -199,5 +199,9 @@
   ],
   "alternativas": [
     "pastillas-freno-traseras"
+  ],
+  "para": [
+    "auto",
+    "liviano"
   ]
 }

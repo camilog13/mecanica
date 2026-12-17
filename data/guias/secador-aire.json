@@ -1,0 +1,119 @@
+{
+  "estado": "revision",
+  "aplicaA": "todos",
+  "para": [
+    "mediano",
+    "pesado"
+  ],
+  "id": "secador-aire",
+  "titulo": "Cambio de cartucho del secador de aire y purga de estanques",
+  "sistema": "frenos",
+  "pieza": "Secador de aire",
+  "escena": "secador-aire",
+  "dificultad": 2,
+  "tiempoMin": 45,
+  "excluyeSi": [
+    {
+      "si": {
+        "vehiculo": {
+          "frenos": "hidraulico"
+        }
+      },
+      "motivo": "Este camión tiene frenos hidráulicos y no tiene sistema de aire comprimido."
+    }
+  ],
+  "resumen": "El secador saca el agua y el aceite del aire que manda el compresor antes de que llegue a los estanques. Cuando el cartucho desecante se satura, el agua pasa a las válvulas y a las cámaras, se oxidan y en invierno se congelan. Cambiar el cartucho a tiempo y purgar los estanques protege todo el sistema de frenos.",
+  "cuandoCambiar": [
+    "Según el plan del fabricante (muchos lo indican una vez al año o por kilometraje).",
+    "Sale agua al purgar los estanques.",
+    "Sale aceite por las purgas: revisa también el compresor.",
+    "La válvula de purga del secador no descarga al cortar el gobernador."
+  ],
+  "herramientas": [
+    "Cuñas",
+    "Llave de cadena o de banda para el cartucho",
+    "Gafas de seguridad"
+  ],
+  "repuestos": [
+    "Cartucho desecante del modelo de secador",
+    "Anillos de sello del cartucho"
+  ],
+  "seguridad": [
+    "Calza las ruedas: al vaciar los estanques se aplica el freno de estacionamiento.",
+    "Usa gafas: el aire y el agua salen con fuerza.",
+    "En secadores de cartucho interno, la tapa tiene un resorte cargado: no te pongas frente a ella al soltarla."
+  ],
+  "torques": [
+    {
+      "componente": "Cartucho del secador",
+      "valor": "apretado a mano según el fabricante del secador (normalmente una vuelta después de que asienta el sello)",
+      "verificar": true
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "Bendix: manual de servicio del secador de aire AD-1",
+      "url": "https://www.manualslib.com/manual/2168710/Bendix-Ad-1.html?page=7"
+    },
+    {
+      "titulo": "Haldex: secadores de aire y línea de aire",
+      "url": "https://www.haldex.com/globalassets/north-america/documents/air-dryers-_-air-line/l31263"
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Calza y apaga el motor",
+      "detalle": [
+        "Estaciona en plano, calza las ruedas y apaga el motor."
+      ],
+      "estadoEscena": 0
+    },
+    {
+      "titulo": "Vacía los estanques",
+      "detalle": [
+        "Abre las purgas de todos los estanques, empezando por el estanque húmedo (el primero después del secador), hasta que no quede presión.",
+        "Fíjate qué sale: si sale agua, el secador ya no estaba trabajando; si sale aceite, revisa el compresor."
+      ],
+      "estadoEscena": 1
+    },
+    {
+      "titulo": "Saca el cartucho",
+      "detalle": [
+        "Limpia alrededor del secador.",
+        "Suelta el cartucho girándolo con la llave de cadena. En secadores de cartucho interno, sigue el procedimiento del fabricante para la tapa con resorte."
+      ],
+      "estadoEscena": 2
+    },
+    {
+      "titulo": "Limpia y lubrica los sellos",
+      "detalle": [
+        "Limpia la base donde asienta el cartucho.",
+        "Lubrica los sellos nuevos con la grasa que trae el kit o la que indica el fabricante."
+      ],
+      "estadoEscena": 3
+    },
+    {
+      "titulo": "Monta el cartucho nuevo",
+      "detalle": [
+        "Atornilla el cartucho a mano hasta que asiente el sello y apriétalo lo que indique el fabricante, sin llave de cadena."
+      ],
+      "estadoEscena": 4
+    },
+    {
+      "titulo": "Cierra purgas, carga y verifica la purga del secador",
+      "detalle": [
+        "Cierra las purgas, arranca y deja cargar.",
+        "Al llegar a la presión de corte, el secador debe soltar un soplo corto por su válvula de purga. Si no purga, revisa la válvula y el gobernador."
+      ],
+      "estadoEscena": 5
+    },
+    {
+      "titulo": "Purga diaria de estanques",
+      "detalle": [
+        "Purga los estanques todos los días o como indique el fabricante. Si el camión tiene purgas automáticas, verifica que funcionen.",
+        "El aire debe salir limpio, sin agua ni aceite."
+      ],
+      "estadoEscena": 6
+    }
+  ]
+}

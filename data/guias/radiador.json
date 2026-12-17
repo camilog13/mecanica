@@ -127,5 +127,11 @@
       },
       "nota": "Caja automática o CVT: el radiador puede traer el enfriador del aceite de caja con dos líneas. Desconéctalas con cuidado, tapa los extremos y revisa el nivel de aceite de caja al terminar."
     }
+  ],
+  "para": [
+    "auto",
+    "liviano",
+    "mediano",
+    "pesado"
   ]
 }

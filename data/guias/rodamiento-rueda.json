@@ -139,5 +139,8 @@
       },
       "nota": "Camioneta: atrás el rodamiento va en el palier del eje rígido y se cambia sacando el palier. Adelante, en 4x4, hay que soltar el cubo de rueda libre si tiene."
     }
+  ],
+  "para": [
+    "auto"
   ]
 }

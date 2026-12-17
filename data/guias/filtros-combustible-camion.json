@@ -1,0 +1,104 @@
+{
+  "estado": "revision",
+  "aplicaA": "todos",
+  "para": [
+    "mediano",
+    "pesado"
+  ],
+  "id": "filtros-combustible-camion",
+  "titulo": "Cambio de filtros de combustible y separador de agua en camión",
+  "sistema": "filtros",
+  "pieza": "Filtros de combustible diésel de camión",
+  "escena": "filtros-diesel",
+  "dificultad": 2,
+  "tiempoMin": 45,
+  "resumen": "Los camiones diésel tienen un prefiltro con separador de agua y uno o dos filtros principales antes de la bomba de alta presión. Los inyectores common rail se dañan con muy poca agua o suciedad, así que el cambio debe hacerse limpio y el sistema se ceba sin aire antes de arrancar.",
+  "cuandoCambiar": [
+    "Según el plan del fabricante del motor.",
+    "Se enciende el testigo de agua en el combustible.",
+    "Pérdida de potencia o tironeo a carga alta.",
+    "Después de cargar combustible de dudosa calidad."
+  ],
+  "herramientas": [
+    "Llave de filtro",
+    "Bandeja",
+    "Paños limpios sin pelusa",
+    "Guantes y gafas"
+  ],
+  "repuestos": [
+    "Prefiltro separador de agua",
+    "Filtro principal de combustible",
+    "Sellos o anillos que traen los filtros"
+  ],
+  "seguridad": [
+    "Trabaja con el motor frío y sin llamas cerca.",
+    "El sistema common rail trabaja a presiones altísimas: nunca abras cañerías de alta presión con el motor en marcha.",
+    "Junta el diésel y los filtros usados para reciclaje."
+  ],
+  "torques": [
+    {
+      "componente": "Filtros de combustible",
+      "valor": "a mano, según el fabricante del filtro (normalmente de 3/4 a una vuelta después de que asienta el sello)",
+      "verificar": true
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "Overdrive: mantención de filtración en camiones",
+      "url": "https://www.overdriveonline.com/home/article/14881998/big-rig-basics"
+    },
+    {
+      "titulo": "Overdrive: el diésel y el agua no se mezclan",
+      "url": "https://www.overdriveonline.com/business/article/14879411/diesel-and-water-dont-mix"
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Apaga y limpia la zona",
+      "detalle": [
+        "Apaga el motor y limpia los filtros y su base por fuera para que no entre tierra al abrir."
+      ],
+      "estadoEscena": 0
+    },
+    {
+      "titulo": "Drena el agua del separador",
+      "detalle": [
+        "Abre la purga del vaso del separador y deja salir agua y sedimento hasta que salga diésel limpio."
+      ],
+      "estadoEscena": 1
+    },
+    {
+      "titulo": "Cambia el prefiltro separador",
+      "detalle": [
+        "Desconecta el sensor de agua si tiene, saca el prefiltro y traspasa el vaso o el sensor al filtro nuevo con sus sellos nuevos.",
+        "Lubrica el sello con diésel limpio y aprieta a mano."
+      ],
+      "estadoEscena": 2
+    },
+    {
+      "titulo": "Cambia el filtro principal",
+      "detalle": [
+        "Saca el filtro principal y monta el nuevo con el sello lubricado con diésel limpio.",
+        "Muchos fabricantes piden no llenar con diésel el filtro principal antes de montarlo: el diésel sin filtrar quedaría del lado limpio. Sigue lo que indique el fabricante."
+      ],
+      "advertencia": "Cualquier suciedad que entre al lado limpio del filtro principal va directo a los inyectores.",
+      "estadoEscena": 4
+    },
+    {
+      "titulo": "Ceba el sistema",
+      "detalle": [
+        "Usa la bomba manual de cebado (o la bomba eléctrica si el camión la tiene) hasta que se ponga dura.",
+        "Si el sistema tiene tornillo de purga, ábrelo hasta que salga diésel sin burbujas y ciérralo."
+      ],
+      "estadoEscena": 5
+    },
+    {
+      "titulo": "Arranca y revisa fugas",
+      "detalle": [
+        "Arranca. Si no parte en unos segundos, no insistas con el motor de partida: vuelve a cebar.",
+        "Deja en ralentí unos minutos y revisa que no haya fugas en los filtros."
+      ],
+      "estadoEscena": 6
+    }
+  ]
+}

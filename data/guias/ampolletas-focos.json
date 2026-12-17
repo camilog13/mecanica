@@ -93,5 +93,11 @@
       },
       "nota": "Según la versión, la Hilux puede traer focos halógenos o LED. Revisa por detrás del foco: si no hay tapa de goma ni ampolleta, es LED."
     }
+  ],
+  "para": [
+    "auto",
+    "liviano",
+    "mediano",
+    "pesado"
   ]
 }

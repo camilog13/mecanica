@@ -1,0 +1,98 @@
+{
+  "estado": "revision",
+  "aplicaA": "todos",
+  "para": [
+    "liviano",
+    "mediano",
+    "pesado"
+  ],
+  "id": "engrase-chasis",
+  "titulo": "Engrase de chasis de camión",
+  "sistema": "chasis",
+  "pieza": "Engrase de chasis",
+  "escena": "engrase-camion",
+  "dificultad": 1,
+  "tiempoMin": 60,
+  "resumen": "Un camión tiene decenas de puntos de engrase: crucetas del cardán, pasadores y gemelos de las ballestas, pivotes de dirección, terminales, levas de freno y quinta rueda. El engrase saca la grasa vieja con agua y tierra. Un punto que no recibe grasa se seca y se gasta en pocas semanas.",
+  "cuandoCambiar": [
+    "Según el plan del fabricante (en faena con barro o polvo, mucho más seguido).",
+    "Después de lavar el chasis a presión.",
+    "Ruidos o juego en crucetas, pasadores o terminales."
+  ],
+  "herramientas": [
+    "Engrasadora manual o neumática",
+    "Paños",
+    "Llave para graseras",
+    "Graseras de repuesto"
+  ],
+  "repuestos": [
+    "Grasa del tipo que pide el fabricante para chasis (normalmente grasa de litio o compleja de litio NLGI 2)",
+    "Grasa para la quinta rueda según su fabricante"
+  ],
+  "seguridad": [
+    "Calza las ruedas y apaga el motor.",
+    "No te pongas bajo el camión con el motor en marcha ni con alguien en la cabina."
+  ],
+  "torques": [],
+  "fuentes": [
+    {
+      "titulo": "Overdrive: mantención de filtración en camiones",
+      "url": "https://www.overdriveonline.com/home/article/14881998/big-rig-basics"
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Limpia cada grasera",
+      "detalle": [
+        "Limpia la grasera antes de conectar la engrasadora: la tierra que esté encima entra con la grasa.",
+        "Cambia las graseras que no reciban grasa."
+      ],
+      "estadoEscena": 0
+    },
+    {
+      "titulo": "Crucetas del cardán",
+      "detalle": [
+        "Engrasa cada cruceta hasta que salga grasa limpia por los cuatro sellos.",
+        "Si sale por uno solo, mueve el cardán para cargar los otros."
+      ],
+      "estadoEscena": 1
+    },
+    {
+      "titulo": "Pasadores de ballestas y gemelos",
+      "detalle": [
+        "Engrasa los pasadores delanteros y traseros de cada ballesta y los gemelos. Es más fácil con el eje descargado (levantado) para que entre la grasa."
+      ],
+      "estadoEscena": 2
+    },
+    {
+      "titulo": "Dirección: pivotes y terminales",
+      "detalle": [
+        "Engrasa los pivotes de la mangueta (pasadores de dirección), terminales y barras."
+      ],
+      "estadoEscena": 3
+    },
+    {
+      "titulo": "Levas de freno y ajustadores",
+      "detalle": [
+        "Engrasa los bujes de las levas S y los ajustadores de holgura con la grasa que indique su fabricante, sin exceso para no contaminar las balatas."
+      ],
+      "estadoEscena": 4
+    },
+    {
+      "titulo": "Quinta rueda",
+      "detalle": [
+        "Limpia el plato y aplica la grasa que indica el fabricante en la superficie y en el mecanismo de cierre.",
+        "Revisa que el mecanismo trabe y destrabe bien."
+      ],
+      "estadoEscena": 5
+    },
+    {
+      "titulo": "Limpia el exceso y registra",
+      "detalle": [
+        "Limpia la grasa que sobra para que no junte tierra.",
+        "Anota la fecha y el kilometraje."
+      ],
+      "estadoEscena": 6
+    }
+  ]
+}

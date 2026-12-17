@@ -1,0 +1,85 @@
+{
+  "estado": "revision",
+  "aplicaA": "todos",
+  "para": [
+    "mediano",
+    "pesado"
+  ],
+  "id": "filtro-aire-camion",
+  "titulo": "Cambio de filtro de aire en camión",
+  "sistema": "filtros",
+  "pieza": "Filtro de aire de camión",
+  "escena": "filtro-aire",
+  "dificultad": 1,
+  "tiempoMin": 30,
+  "resumen": "Los camiones tienen filtros de aire grandes, muchas veces con un elemento principal y uno de seguridad, y un indicador de restricción que avisa cuándo cambiarlo. Cambiarlo antes de tiempo no ayuda: el filtro filtra mejor a medida que se carga. Lo importante es cambiarlo cuando el indicador lo pide y no dejar pasar tierra al abrir.",
+  "cuandoCambiar": [
+    "El indicador de restricción llega a la zona roja o enciende el testigo.",
+    "Según el plan del fabricante en faenas con mucho polvo.",
+    "Elemento roto, mojado o con el sello dañado."
+  ],
+  "herramientas": [
+    "Paño húmedo",
+    "Linterna"
+  ],
+  "repuestos": [
+    "Elemento principal",
+    "Elemento de seguridad cuando corresponda (no se cambia en cada cambio del principal, salvo que el fabricante lo indique)"
+  ],
+  "seguridad": [
+    "No sopletees el filtro con aire para reutilizarlo: rompe el papel y deja pasar tierra al motor."
+  ],
+  "torques": [],
+  "fuentes": [
+    {
+      "titulo": "Overdrive: mantención de filtración en camiones",
+      "url": "https://www.overdriveonline.com/home/article/14881998/big-rig-basics"
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Revisa el indicador de restricción",
+      "detalle": [
+        "Mira el indicador de la caja del filtro o del tablero. Si no está en rojo y el filtro no está dañado, todavía no toca cambiarlo."
+      ],
+      "estadoEscena": 0
+    },
+    {
+      "titulo": "Abre la caja",
+      "detalle": [
+        "Limpia por fuera alrededor de la tapa y suelta los seguros."
+      ],
+      "estadoEscena": 1
+    },
+    {
+      "titulo": "Saca el elemento principal con cuidado",
+      "detalle": [
+        "Sácalo sin golpearlo contra la caja para que no caiga tierra al lado limpio.",
+        "Deja el elemento de seguridad en su lugar."
+      ],
+      "estadoEscena": 3
+    },
+    {
+      "titulo": "Limpia el interior",
+      "detalle": [
+        "Limpia la caja con paño húmedo. No uses aire comprimido hacia el lado limpio.",
+        "Revisa la válvula de descarga de polvo de goma: debe estar blanda y cerrada."
+      ],
+      "estadoEscena": 4
+    },
+    {
+      "titulo": "Monta el elemento nuevo y cierra",
+      "detalle": [
+        "Monta el elemento nuevo, verifica que el sello asiente parejo y cierra la tapa."
+      ],
+      "estadoEscena": 6
+    },
+    {
+      "titulo": "Resetea el indicador",
+      "detalle": [
+        "Presiona el botón del indicador de restricción para dejarlo en cero y anota el cambio."
+      ],
+      "estadoEscena": 7
+    }
+  ]
+}

@@ -42,9 +42,21 @@ function cumple(si, ctx) {
   return true;
 }
 
+/** Categoría del vehículo para elegir guías: auto (incluye camionetas) o la clase del camión. */
+const categoria = (v) => (v?.tipo === 'camion' ? v.clase || 'pesado' : 'auto');
+/** Para qué categorías sirve la guía. Por defecto, autos y camionetas. */
+const paraDe = (g) => g.para || ['auto'];
+/** true si la guía es de otro tipo de vehículo (por ejemplo, una guía de auto en un camión pesado). */
+const esDeOtroTipo = (g, ctx) => !!ctx?.vehiculo && !paraDe(g).includes(categoria(ctx.vehiculo));
+
 /** Por qué la guía no aplica (o null si aplica). */
 function motivoNoAplica(g, ctx) {
   const vid = ctx.vehiculo?.id;
+  if (esDeOtroTipo(g, ctx)) {
+    return ctx.vehiculo.tipo === 'camion'
+      ? 'Esta guía es para autos y camionetas. Los camiones tienen su propio procedimiento: revisa las guías de camión de este vehículo.'
+      : 'Esta guía es para camiones. Busca la guía equivalente para autos y camionetas.';
+  }
   if (vid && (g.excluye || []).includes(vid)) return g.excluyeMotivo || 'Esta guía no aplica a este vehículo.';
   for (const regla of g.excluyeSi || []) {
     if (cumple(regla.si, ctx)) return regla.motivo;
@@ -175,4 +187,4 @@ function resolverGuia(g, ctx) {
   );
 }
 
-module.exports = { resolverGuia, motivoNoAplica, cumple, fichaDe };
+module.exports = { resolverGuia, motivoNoAplica, cumple, fichaDe, esDeOtroTipo, categoria };

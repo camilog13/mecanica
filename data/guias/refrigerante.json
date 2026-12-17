@@ -166,5 +166,11 @@
       },
       "nota": "Los híbridos suelen tener un segundo circuito de refrigerante para el inversor, con su propio depósito. Confirma cuál de los dos estás tocando y usa el refrigerante que pide el manual."
     }
+  ],
+  "para": [
+    "auto",
+    "liviano",
+    "mediano",
+    "pesado"
   ]
 }

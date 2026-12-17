@@ -132,5 +132,9 @@
       },
       "nota": "Camioneta: en varias pickups el filtro va en el chasis, cerca de la cabina o del estanque. Revisa el manual antes de buscarlo en el motor."
     }
+  ],
+  "para": [
+    "auto",
+    "liviano"
   ]
 }

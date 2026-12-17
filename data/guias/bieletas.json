@@ -104,5 +104,8 @@
       },
       "nota": "Eje rígido: las bieletas son largas y unen la barra con el eje. En 4x4 con desconexión de barra, revisa el sistema de desconexión antes de cambiarlas."
     }
+  ],
+  "para": [
+    "auto"
   ]
 }

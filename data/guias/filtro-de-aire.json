@@ -110,5 +110,9 @@
       },
       "nota": "Híbrido: el motor a bencina puede arrancar solo aunque esté detenido si el auto está en modo READY. Antes de trabajar, apaga el sistema por completo y deja la llave lejos del auto."
     }
+  ],
+  "para": [
+    "auto",
+    "liviano"
   ]
 }

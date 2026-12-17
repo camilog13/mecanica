@@ -117,5 +117,9 @@
       },
       "nota": "Eje rígido: la barra de dirección une ambas ruedas y suele tener un amortiguador de dirección. Los terminales se cambian igual, contando vueltas, y hay que alinear."
     }
+  ],
+  "para": [
+    "auto",
+    "liviano"
   ]
 }

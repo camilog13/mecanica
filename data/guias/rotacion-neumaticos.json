@@ -146,5 +146,9 @@
       },
       "nota": "Si la rueda de repuesto es igual a las otras cuatro y no es de uso temporal, puedes incluirla en la rotación."
     }
+  ],
+  "para": [
+    "auto",
+    "liviano"
   ]
 }

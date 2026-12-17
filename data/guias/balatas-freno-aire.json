@@ -1,0 +1,134 @@
+{
+  "estado": "revision",
+  "aplicaA": "todos",
+  "para": [
+    "mediano",
+    "pesado"
+  ],
+  "id": "balatas-freno-aire",
+  "titulo": "Cambio de balatas en freno de aire de leva S",
+  "sistema": "frenos",
+  "pieza": "Balatas de freno de aire",
+  "escena": "freno-aire",
+  "dificultad": 3,
+  "tiempoMin": 180,
+  "excluyeSi": [
+    {
+      "si": {
+        "vehiculo": {
+          "frenos": "hidraulico"
+        }
+      },
+      "motivo": "Este camión tiene frenos hidráulicos: usa la guía de balatas de tambor o de pastillas."
+    }
+  ],
+  "resumen": "Las balatas del freno de leva S se cambian por eje completo. Además de las balatas, un trabajo bien hecho revisa el tambor, la leva S, sus bujes, los rodillos, los resortes y el ajustador. Si solo se cambian balatas sobre una leva gastada, el freno vuelve a quedar fuera de ajuste al poco tiempo.",
+  "cuandoCambiar": [
+    "Balata con menos de unos 6 mm sobre los remaches o sobre la zapata, o el mínimo que indique el fabricante.",
+    "Balatas contaminadas con aceite o grasa (por un retén de maza con fuga).",
+    "Grietas, balata suelta o desgaste disparejo."
+  ],
+  "herramientas": [
+    "Gata de camión y caballetes de capacidad adecuada",
+    "Cuñas",
+    "Llaves de maza y de ruedas",
+    "Herramienta para resortes de balatas",
+    "Calibrador de tambor",
+    "Llave del ajustador"
+  ],
+  "repuestos": [
+    "Juego de balatas del eje (las dos ruedas)",
+    "Kit de resortes, rodillos y pasadores",
+    "Bujes y sellos de la leva S si tienen juego",
+    "Ajustadores de holgura si no mantienen la carrera"
+  ],
+  "seguridad": [
+    "Calza las ruedas del otro eje y trabaja sobre caballetes, nunca solo sobre la gata.",
+    "Enjaula el resorte de estacionamiento con su perno antes de trabajar en un eje con cámaras de resorte.",
+    "No soples el polvo de las balatas con aire: aspíralo o límpialo húmedo."
+  ],
+  "torques": [
+    {
+      "componente": "Tuercas de rueda",
+      "valor": "según el fabricante del camión y la rueda (en ruedas centradas por maza M22x1,5 suele ser de 610 a 680 N·m)",
+      "verificar": true
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "Cummins Meritor: ¿estás haciendo un trabajo de frenos completo?",
+      "url": "https://www.cummins.com/news/2024/08/07/are-you-conducting-complete-brake-job"
+    },
+    {
+      "titulo": "FreightWaves: cómo ajustar correctamente los ajustadores de holgura",
+      "url": "https://www.freightwaves.com/news/how-to-correctly-adjust-slack-adjusters-and-when-its-actually-needed"
+    },
+    {
+      "titulo": "Gobierno de Ontario, manual oficial de frenos de aire: inspección del ajuste",
+      "url": "https://www.ontario.ca/document/official-air-brake-handbook/inspecting-air-brake-adjustment"
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Calza, levanta y enjaula el resorte",
+      "detalle": [
+        "Calza el otro eje, suelta las tuercas en el suelo y levanta el eje sobre caballetes.",
+        "Saca el aire de la cámara de resorte y enjaula el resorte de estacionamiento con su perno de liberación."
+      ],
+      "estadoEscena": 0
+    },
+    {
+      "titulo": "Retrocede el ajustador y saca rueda y tambor",
+      "detalle": [
+        "Retrocede el ajustador para que las balatas se separen del tambor.",
+        "Saca las ruedas y el tambor. Si el tambor va bajo la maza, sigue el procedimiento de la maza y cuida el retén."
+      ],
+      "estadoEscena": 8
+    },
+    {
+      "titulo": "Saca resortes y balatas",
+      "detalle": [
+        "Saca el resorte de retorno y los resortes de sujeción con la herramienta.",
+        "Gira las balatas para sacarlas de los pasadores de anclaje."
+      ],
+      "estadoEscena": 9
+    },
+    {
+      "titulo": "Revisa leva S, bujes y tambor",
+      "detalle": [
+        "Mueve la leva S de arriba abajo: si tiene juego en los bujes, cambia bujes y sellos.",
+        "Revisa la cara de la leva y los rodillos: si están planos o marcados, cámbialos.",
+        "Mide el diámetro del tambor: si pasa el máximo grabado en el tambor, o tiene grietas, se cambia."
+      ],
+      "herramientas": [
+        "Calibrador de tambor"
+      ],
+      "estadoEscena": 10
+    },
+    {
+      "titulo": "Monta balatas y resortes nuevos",
+      "detalle": [
+        "Engrasa poco los pasadores y los bujes de la leva, sin que la grasa toque la balata.",
+        "Monta las balatas nuevas con rodillos y resortes nuevos."
+      ],
+      "estadoEscena": 11
+    },
+    {
+      "titulo": "Monta tambor y rueda, y ajusta",
+      "detalle": [
+        "Monta el tambor y las ruedas.",
+        "Ajusta según el tipo de ajustador: los automáticos se ajustan al instalarlos siguiendo al fabricante; luego se ajustan solos al frenar."
+      ],
+      "estadoEscena": 12
+    },
+    {
+      "titulo": "Libera el resorte, mide la carrera y prueba",
+      "detalle": [
+        "Saca el perno de enjaulado y carga el aire.",
+        "Mide la carrera de cada cámara con 90 a 100 psi y el pedal a fondo, como en la guía de ajuste.",
+        "Prueba a baja velocidad y asienta las balatas con frenadas suaves."
+      ],
+      "estadoEscena": 13
+    }
+  ]
+}

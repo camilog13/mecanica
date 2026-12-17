@@ -130,5 +130,9 @@
       },
       "nota": "Suspensión trasera multibrazo: en algunas versiones el amortiguador y el espiral van juntos (como un McPherson). En ese caso se necesita compresor de espirales."
     }
+  ],
+  "para": [
+    "auto",
+    "liviano"
   ]
 }

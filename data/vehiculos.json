@@ -4874,7 +4874,10 @@
         "tipo": "mecanica",
         "nombre": "Mecánica de 5 velocidades"
       }
-    ]
+    ],
+    "tipo": "camion",
+    "clase": "liviano",
+    "frenos": "hidraulico"
   },
   {
     "id": "hyundai-ioniq-5-2022",
@@ -6766,5 +6769,727 @@
         "nombre": "Automática de 7 velocidades"
       }
     ]
+  },
+  {
+    "id": "jac-1040-2012",
+    "marca": "JAC",
+    "modelo": "1040",
+    "generacion": "HFC1040",
+    "anios": [
+      2012,
+      2022
+    ],
+    "motores": [
+      "cummins-isf-28"
+    ],
+    "tipo": "camion",
+    "clase": "liviano",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      }
+    ],
+    "frenos": "hidraulico",
+    "frenoTrasero": "tambor",
+    "voltaje": 12
+  },
+  {
+    "id": "foton-aumark-2014",
+    "marca": "Foton",
+    "modelo": "Aumark",
+    "generacion": "BJ1049 / BJ1069",
+    "anios": [
+      2014,
+      2023
+    ],
+    "motores": [
+      "cummins-isf-28",
+      "cummins-isf-38"
+    ],
+    "tipo": "camion",
+    "clase": "liviano",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      },
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      }
+    ],
+    "frenos": "hidraulico",
+    "frenoTrasero": "tambor",
+    "voltaje": 12
+  },
+  {
+    "id": "isuzu-nlr-2015",
+    "marca": "Isuzu",
+    "modelo": "NLR",
+    "generacion": "Serie N",
+    "anios": [
+      2015,
+      2024
+    ],
+    "motores": [
+      "isuzu-4jj1"
+    ],
+    "tipo": "camion",
+    "clase": "liviano",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      }
+    ],
+    "frenos": "hidraulico",
+    "frenoTrasero": "tambor",
+    "voltaje": 12
+  },
+  {
+    "id": "isuzu-npr-2010",
+    "marca": "Isuzu",
+    "modelo": "NPR / NQR",
+    "generacion": "Serie N",
+    "anios": [
+      2010,
+      2024
+    ],
+    "motores": [
+      "isuzu-4hk1"
+    ],
+    "tipo": "camion",
+    "clase": "liviano",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      }
+    ],
+    "frenos": "hidraulico",
+    "frenoTrasero": "tambor",
+    "voltaje": 12
+  },
+  {
+    "id": "fuso-canter-2012",
+    "marca": "Mitsubishi Fuso",
+    "modelo": "Canter",
+    "generacion": "Octava generación",
+    "anios": [
+      2012,
+      2023
+    ],
+    "motores": [
+      "fuso-4p10"
+    ],
+    "tipo": "camion",
+    "clase": "liviano",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      },
+      {
+        "id": "dct6",
+        "tipo": "doble-embrague",
+        "nombre": "Duonic de doble embrague, 6 velocidades"
+      }
+    ],
+    "frenos": "hidraulico",
+    "frenoTrasero": "tambor",
+    "voltaje": 12
+  },
+  {
+    "id": "hino-300-2011",
+    "marca": "Hino",
+    "modelo": "Serie 300",
+    "generacion": "Dutro",
+    "anios": [
+      2011,
+      2023
+    ],
+    "motores": [
+      "hino-n04c"
+    ],
+    "tipo": "camion",
+    "clase": "liviano",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      },
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      }
+    ],
+    "frenos": "hidraulico",
+    "frenoTrasero": "tambor",
+    "voltaje": 12
+  },
+  {
+    "id": "hyundai-hd65-2015",
+    "marca": "Hyundai",
+    "modelo": "HD65 / HD78",
+    "generacion": "Mighty",
+    "anios": [
+      2015,
+      2023
+    ],
+    "motores": [
+      "hyundai-d4ga"
+    ],
+    "tipo": "camion",
+    "clase": "liviano",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      }
+    ],
+    "frenos": "hidraulico",
+    "frenoTrasero": "tambor",
+    "voltaje": 12
+  },
+  {
+    "id": "hino-500-2015",
+    "marca": "Hino",
+    "modelo": "Serie 500",
+    "generacion": "FC / GH",
+    "anios": [
+      2015,
+      2024
+    ],
+    "motores": [
+      "hino-j05e",
+      "hino-j08e"
+    ],
+    "tipo": "camion",
+    "clase": "mediano",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      },
+      {
+        "id": "m9",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 9 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "isuzu-frr-2015",
+    "marca": "Isuzu",
+    "modelo": "FRR",
+    "generacion": "Serie F",
+    "anios": [
+      2015,
+      2024
+    ],
+    "motores": [
+      "isuzu-4hk1"
+    ],
+    "tipo": "camion",
+    "clase": "mediano",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "isuzu-fvr-2015",
+    "marca": "Isuzu",
+    "modelo": "FVR",
+    "generacion": "Serie F",
+    "anios": [
+      2015,
+      2024
+    ],
+    "motores": [
+      "isuzu-6hk1"
+    ],
+    "tipo": "camion",
+    "clase": "mediano",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      },
+      {
+        "id": "m9",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 9 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "volkswagen-delivery-2018",
+    "marca": "Volkswagen",
+    "modelo": "Delivery",
+    "generacion": "Segunda generación",
+    "anios": [
+      2018,
+      2024
+    ],
+    "motores": [
+      "cummins-isf-38"
+    ],
+    "tipo": "camion",
+    "clase": "mediano",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "cajas": [
+      {
+        "id": "m5",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 5 velocidades"
+      },
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "mercedes-benz-atego-2012",
+    "marca": "Mercedes-Benz",
+    "modelo": "Atego",
+    "generacion": "Atego 2",
+    "anios": [
+      2012,
+      2023
+    ],
+    "motores": [
+      "mb-om924",
+      "mb-om926"
+    ],
+    "tipo": "camion",
+    "clase": "mediano",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      },
+      {
+        "id": "m9",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 9 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "ford-cargo-2012",
+    "marca": "Ford",
+    "modelo": "Cargo",
+    "generacion": "Cargo 1723 / 2429",
+    "anios": [
+      2012,
+      2019
+    ],
+    "motores": [
+      "cummins-isb-67"
+    ],
+    "tipo": "camion",
+    "clase": "mediano",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "cajas": [
+      {
+        "id": "m6",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 6 velocidades"
+      },
+      {
+        "id": "m9",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 9 velocidades"
+      }
+    ]
+  },
+  {
+    "id": "volkswagen-constellation-2006",
+    "marca": "Volkswagen",
+    "modelo": "Constellation",
+    "generacion": "Constellation",
+    "anios": [
+      2006,
+      2022
+    ],
+    "motores": [
+      "man-d08",
+      "cummins-isl-89"
+    ],
+    "tipo": "camion",
+    "clase": "pesado",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "cajas": [
+      {
+        "id": "m9",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 9 velocidades"
+      },
+      {
+        "id": "m16",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 16 velocidades"
+      }
+    ],
+    "frenos": "aire",
+    "voltaje": 24
+  },
+  {
+    "id": "volvo-fh-2013",
+    "marca": "Volvo",
+    "modelo": "FH",
+    "generacion": "Cuarta generación",
+    "anios": [
+      2013,
+      2024
+    ],
+    "motores": [
+      "volvo-d13"
+    ],
+    "tipo": "camion",
+    "clase": "pesado",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "cajas": [
+      {
+        "id": "amt12",
+        "tipo": "amt",
+        "nombre": "I-Shift automatizada de 12 velocidades"
+      },
+      {
+        "id": "m16",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 16 velocidades"
+      }
+    ],
+    "frenos": "aire",
+    "voltaje": 24
+  },
+  {
+    "id": "volvo-fmx-2014",
+    "marca": "Volvo",
+    "modelo": "FM / FMX",
+    "generacion": "Cuarta generación",
+    "anios": [
+      2014,
+      2024
+    ],
+    "motores": [
+      "volvo-d11",
+      "volvo-d13"
+    ],
+    "tipo": "camion",
+    "clase": "pesado",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "cajas": [
+      {
+        "id": "amt12",
+        "tipo": "amt",
+        "nombre": "I-Shift automatizada de 12 velocidades"
+      }
+    ],
+    "frenos": "aire",
+    "voltaje": 24
+  },
+  {
+    "id": "scania-r-2017",
+    "marca": "Scania",
+    "modelo": "Serie R / G",
+    "generacion": "Nueva generación",
+    "anios": [
+      2017,
+      2024
+    ],
+    "motores": [
+      "scania-dc13"
+    ],
+    "tipo": "camion",
+    "clase": "pesado",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "cajas": [
+      {
+        "id": "amt12",
+        "tipo": "amt",
+        "nombre": "Opticruise automatizada de 12+2 velocidades"
+      }
+    ],
+    "frenos": "aire",
+    "voltaje": 24
+  },
+  {
+    "id": "mercedes-benz-actros-2012",
+    "marca": "Mercedes-Benz",
+    "modelo": "Actros",
+    "generacion": "Actros 4 (MP4)",
+    "anios": [
+      2012,
+      2022
+    ],
+    "motores": [
+      "mb-om471"
+    ],
+    "tipo": "camion",
+    "clase": "pesado",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "cajas": [
+      {
+        "id": "amt12",
+        "tipo": "amt",
+        "nombre": "PowerShift automatizada de 12 velocidades"
+      }
+    ],
+    "frenos": "aire",
+    "voltaje": 24
+  },
+  {
+    "id": "mercedes-benz-axor-2006",
+    "marca": "Mercedes-Benz",
+    "modelo": "Axor",
+    "generacion": "Axor",
+    "anios": [
+      2006,
+      2018
+    ],
+    "motores": [
+      "mb-om457"
+    ],
+    "tipo": "camion",
+    "clase": "pesado",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "cajas": [
+      {
+        "id": "m16",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 16 velocidades"
+      }
+    ],
+    "frenos": "aire",
+    "voltaje": 24
+  },
+  {
+    "id": "freightliner-cascadia-2008",
+    "marca": "Freightliner",
+    "modelo": "Cascadia",
+    "generacion": "Primera generación",
+    "anios": [
+      2008,
+      2017
+    ],
+    "motores": [
+      "detroit-dd15",
+      "cummins-isx-15"
+    ],
+    "tipo": "camion",
+    "clase": "pesado",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "cajas": [
+      {
+        "id": "m10",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 10 velocidades"
+      },
+      {
+        "id": "m18",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 18 velocidades"
+      }
+    ],
+    "frenos": "aire",
+    "voltaje": 24
+  },
+  {
+    "id": "kenworth-t800-2005",
+    "marca": "Kenworth",
+    "modelo": "T800",
+    "generacion": "T800",
+    "anios": [
+      2005,
+      2022
+    ],
+    "motores": [
+      "cummins-isx-15",
+      "paccar-mx13"
+    ],
+    "tipo": "camion",
+    "clase": "pesado",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "cajas": [
+      {
+        "id": "m10",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 10 velocidades"
+      },
+      {
+        "id": "m18",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 18 velocidades"
+      }
+    ],
+    "frenos": "aire",
+    "voltaje": 24
+  },
+  {
+    "id": "international-prostar-2008",
+    "marca": "International",
+    "modelo": "ProStar",
+    "generacion": "ProStar",
+    "anios": [
+      2008,
+      2017
+    ],
+    "motores": [
+      "cummins-isx-15"
+    ],
+    "tipo": "camion",
+    "clase": "pesado",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "cajas": [
+      {
+        "id": "m10",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 10 velocidades"
+      },
+      {
+        "id": "m18",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 18 velocidades"
+      }
+    ],
+    "frenos": "aire",
+    "voltaje": 24
+  },
+  {
+    "id": "iveco-stralis-2013",
+    "marca": "Iveco",
+    "modelo": "Stralis",
+    "generacion": "Hi-Way",
+    "anios": [
+      2013,
+      2019
+    ],
+    "motores": [
+      "iveco-cursor13"
+    ],
+    "tipo": "camion",
+    "clase": "pesado",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "cajas": [
+      {
+        "id": "amt12",
+        "tipo": "amt",
+        "nombre": "Hi-Tronix automatizada de 12 velocidades"
+      },
+      {
+        "id": "m16",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 16 velocidades"
+      }
+    ],
+    "frenos": "aire",
+    "voltaje": 24
+  },
+  {
+    "id": "sinotruk-howo-2010",
+    "marca": "Sinotruk",
+    "modelo": "HOWO",
+    "generacion": "HOWO A7 / ZZ",
+    "anios": [
+      2010,
+      2022
+    ],
+    "motores": [
+      "weichai-wd615"
+    ],
+    "tipo": "camion",
+    "clase": "pesado",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "cajas": [
+      {
+        "id": "m10",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 10 velocidades"
+      }
+    ],
+    "frenos": "aire",
+    "voltaje": 24
+  },
+  {
+    "id": "shacman-x3000-2016",
+    "marca": "Shacman",
+    "modelo": "X3000",
+    "generacion": "X3000",
+    "anios": [
+      2016,
+      2024
+    ],
+    "motores": [
+      "weichai-wp12"
+    ],
+    "tipo": "camion",
+    "clase": "pesado",
+    "traccion": "Trasera",
+    "carroceria": "camion",
+    "cajas": [
+      {
+        "id": "m12",
+        "tipo": "mecanica",
+        "nombre": "Mecánica de 12 velocidades"
+      }
+    ],
+    "frenos": "aire",
+    "voltaje": 24
   }
 ]

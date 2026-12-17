@@ -1506,5 +1506,213 @@
     "cilindros": 4,
     "cilindradaCc": 1984,
     "distribucion": "cadena"
+  },
+  {
+    "id": "cummins-isf-28",
+    "nombre": "2.8 ISF",
+    "fabricante": "Cummins",
+    "combustible": "diesel",
+    "cilindros": 4,
+    "cilindradaCc": 2776
+  },
+  {
+    "id": "cummins-isf-38",
+    "nombre": "3.8 ISF",
+    "fabricante": "Cummins",
+    "combustible": "diesel",
+    "cilindros": 4,
+    "cilindradaCc": 3760
+  },
+  {
+    "id": "cummins-isb-67",
+    "nombre": "6.7 ISB",
+    "fabricante": "Cummins",
+    "combustible": "diesel",
+    "cilindros": 6,
+    "cilindradaCc": 6690
+  },
+  {
+    "id": "cummins-isl-89",
+    "nombre": "8.9 ISL",
+    "fabricante": "Cummins",
+    "combustible": "diesel",
+    "cilindros": 6,
+    "cilindradaCc": 8900
+  },
+  {
+    "id": "cummins-isx-15",
+    "nombre": "15 ISX",
+    "fabricante": "Cummins",
+    "combustible": "diesel",
+    "cilindros": 6,
+    "cilindradaCc": 14950
+  },
+  {
+    "id": "isuzu-4jj1",
+    "nombre": "3.0 4JJ1-TC",
+    "fabricante": "Isuzu",
+    "combustible": "diesel",
+    "cilindros": 4,
+    "cilindradaCc": 2999
+  },
+  {
+    "id": "isuzu-4hk1",
+    "nombre": "5.2 4HK1-TC",
+    "fabricante": "Isuzu",
+    "combustible": "diesel",
+    "cilindros": 4,
+    "cilindradaCc": 5193
+  },
+  {
+    "id": "isuzu-6hk1",
+    "nombre": "7.8 6HK1-TC",
+    "fabricante": "Isuzu",
+    "combustible": "diesel",
+    "cilindros": 6,
+    "cilindradaCc": 7790
+  },
+  {
+    "id": "hino-n04c",
+    "nombre": "4.0 N04C",
+    "fabricante": "Hino",
+    "combustible": "diesel",
+    "cilindros": 4,
+    "cilindradaCc": 4009
+  },
+  {
+    "id": "hino-j05e",
+    "nombre": "5.1 J05E",
+    "fabricante": "Hino",
+    "combustible": "diesel",
+    "cilindros": 4,
+    "cilindradaCc": 5123
+  },
+  {
+    "id": "hino-j08e",
+    "nombre": "7.7 J08E",
+    "fabricante": "Hino",
+    "combustible": "diesel",
+    "cilindros": 6,
+    "cilindradaCc": 7684
+  },
+  {
+    "id": "fuso-4p10",
+    "nombre": "3.0 4P10",
+    "fabricante": "Mitsubishi Fuso",
+    "combustible": "diesel",
+    "cilindros": 4,
+    "cilindradaCc": 2998
+  },
+  {
+    "id": "hyundai-d4ga",
+    "nombre": "3.9 D4GA",
+    "fabricante": "Hyundai",
+    "combustible": "diesel",
+    "cilindros": 4,
+    "cilindradaCc": 3933
+  },
+  {
+    "id": "mb-om924",
+    "nombre": "4.8 OM924",
+    "fabricante": "Mercedes-Benz",
+    "combustible": "diesel",
+    "cilindros": 4,
+    "cilindradaCc": 4800
+  },
+  {
+    "id": "mb-om926",
+    "nombre": "7.2 OM926",
+    "fabricante": "Mercedes-Benz",
+    "combustible": "diesel",
+    "cilindros": 6,
+    "cilindradaCc": 7200
+  },
+  {
+    "id": "mb-om457",
+    "nombre": "12.0 OM457",
+    "fabricante": "Mercedes-Benz",
+    "combustible": "diesel",
+    "cilindros": 6,
+    "cilindradaCc": 11967
+  },
+  {
+    "id": "mb-om471",
+    "nombre": "12.8 OM471",
+    "fabricante": "Mercedes-Benz",
+    "combustible": "diesel",
+    "cilindros": 6,
+    "cilindradaCc": 12809
+  },
+  {
+    "id": "volvo-d13",
+    "nombre": "12.8 D13",
+    "fabricante": "Volvo",
+    "combustible": "diesel",
+    "cilindros": 6,
+    "cilindradaCc": 12777
+  },
+  {
+    "id": "volvo-d11",
+    "nombre": "10.8 D11",
+    "fabricante": "Volvo",
+    "combustible": "diesel",
+    "cilindros": 6,
+    "cilindradaCc": 10837
+  },
+  {
+    "id": "scania-dc13",
+    "nombre": "13 DC13",
+    "fabricante": "Scania",
+    "combustible": "diesel",
+    "cilindros": 6,
+    "cilindradaCc": 12740
+  },
+  {
+    "id": "detroit-dd15",
+    "nombre": "14.8 DD15",
+    "fabricante": "Detroit Diesel",
+    "combustible": "diesel",
+    "cilindros": 6,
+    "cilindradaCc": 14800
+  },
+  {
+    "id": "paccar-mx13",
+    "nombre": "12.9 MX-13",
+    "fabricante": "PACCAR",
+    "combustible": "diesel",
+    "cilindros": 6,
+    "cilindradaCc": 12900
+  },
+  {
+    "id": "iveco-cursor13",
+    "nombre": "12.9 Cursor 13",
+    "fabricante": "FPT Iveco",
+    "combustible": "diesel",
+    "cilindros": 6,
+    "cilindradaCc": 12880
+  },
+  {
+    "id": "man-d08",
+    "nombre": "6.9 D08",
+    "fabricante": "MAN",
+    "combustible": "diesel",
+    "cilindros": 6,
+    "cilindradaCc": 6871
+  },
+  {
+    "id": "weichai-wd615",
+    "nombre": "9.7 WD615",
+    "fabricante": "Weichai",
+    "combustible": "diesel",
+    "cilindros": 6,
+    "cilindradaCc": 9726
+  },
+  {
+    "id": "weichai-wp12",
+    "nombre": "11.6 WP12",
+    "fabricante": "Weichai",
+    "combustible": "diesel",
+    "cilindros": 6,
+    "cilindradaCc": 11596
   }
 ]

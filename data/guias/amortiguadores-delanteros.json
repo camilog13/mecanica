@@ -174,5 +174,8 @@
   "alternativas": [
     "amortiguadores-delanteros-horquilla",
     "amortiguadores-eje-rigido"
+  ],
+  "para": [
+    "auto"
   ]
 }

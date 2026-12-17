@@ -192,5 +192,8 @@
       },
       "nota": "Camioneta: el conjunto es pesado. Usa caballetes de 3 t o más y pide ayuda para sostenerlo al sacarlo."
     }
+  ],
+  "para": [
+    "auto"
   ]
 }

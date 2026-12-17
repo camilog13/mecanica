@@ -139,5 +139,11 @@
     "motivos": {
       "electrico": "Los vehículos 100 % eléctricos no tienen correa de accesorios: la bomba de agua y el compresor del aire acondicionado son eléctricos."
     }
-  }
+  },
+  "para": [
+    "auto",
+    "liviano",
+    "mediano",
+    "pesado"
+  ]
 }

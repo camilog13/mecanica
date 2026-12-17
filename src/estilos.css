@@ -88,6 +88,11 @@ button, select, input { font: inherit; color: inherit; }
   border-bottom: 6px solid var(--amarillo);
 }
 .portada__marco { max-width: 1180px; margin-inline: auto; text-align: center; }
+.tipo-vehiculo { display: inline-flex; gap: 4px; padding: 4px; margin: 0 auto 1.4rem; border-radius: 999px; background: #22343f; border: 1px solid #2f4554; }
+.tipo-vehiculo__op { min-height: 44px; padding: 0 1.2rem; border: 0; border-radius: 999px; background: transparent; color: #cfd9e0; font: inherit; font-weight: 750; cursor: pointer; }
+.tipo-vehiculo__op:hover { color: var(--lamina); }
+.tipo-vehiculo__op[aria-checked='true'] { background: var(--amarillo); color: var(--tinta); }
+.tipo-vehiculo__op:focus-visible { outline: 3px solid var(--amarillo); outline-offset: 2px; }
 .portada__titulo { font-stretch: 115%; font-weight: 850; font-size: clamp(1.9rem, 4.6vw, 3.2rem); line-height: 1.08; letter-spacing: -0.015em; margin: 0 0 0.6rem; color: var(--lamina); }
 .portada__intro { margin: 0 auto 1.8rem; color: #b9c6cf; font-size: 1.05rem; max-width: 50ch; }
 .selector { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.9rem; align-items: end; }

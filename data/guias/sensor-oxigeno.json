@@ -138,5 +138,8 @@
       },
       "nota": "Diésel: suele llevar un sensor de oxígeno de banda ancha antes del DPF, además de sensores de temperatura y presión diferencial. Confirma el sensor exacto con el código, porque son fáciles de confundir."
     }
+  ],
+  "para": [
+    "auto"
   ]
 }

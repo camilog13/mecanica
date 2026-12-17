@@ -173,5 +173,9 @@
       },
       "nota": "Muchos autos europeos tienen freno de mano eléctrico en el cáliper trasero: para cambiarlo hay que abrir el freno con escáner (modo servicio) antes de sacar el cáliper."
     }
+  ],
+  "para": [
+    "auto",
+    "liviano"
   ]
 }

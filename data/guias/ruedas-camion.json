@@ -1,0 +1,130 @@
+{
+  "estado": "revision",
+  "aplicaA": "todos",
+  "para": [
+    "mediano",
+    "pesado"
+  ],
+  "id": "ruedas-camion",
+  "titulo": "Desmontaje, montaje y torque de ruedas de camión",
+  "sistema": "neumaticos",
+  "pieza": "Ruedas de camión",
+  "escena": "rueda-camion",
+  "dificultad": 2,
+  "tiempoMin": 60,
+  "resumen": "Las ruedas de camión se sujetan por la fuerza de apriete de 8 o 10 tuercas grandes. Si las caras están sucias o pintadas, o las tuercas se aprietan sin orden, la rueda pierde apriete al rodar y se puede soltar. Por eso importan la limpieza, la lubricación correcta, el orden en estrella y el reapriete después de los primeros kilómetros.",
+  "cuandoCambiar": [
+    "Cambio de neumático o de rueda.",
+    "Trabajo en frenos o mazas.",
+    "Marcas de óxido saliendo de las tuercas, o tuercas o espárragos dañados."
+  ],
+  "herramientas": [
+    "Cuñas",
+    "Gata de camión y caballetes",
+    "Llave de impacto solo para soltar",
+    "Multiplicador o llave de torque de rango alto",
+    "Cepillo de acero"
+  ],
+  "repuestos": [
+    "Tuercas o espárragos nuevos si tienen hilos dañados o fueron sobreapretados"
+  ],
+  "seguridad": [
+    "Antes de soltar una rueda con neumático desinflado o dañado, desinflala por completo.",
+    "No te pongas frente al neumático al inflarlo: usa jaula de inflado y extensión.",
+    "Nunca trabajes bajo un camión sostenido solo por la gata."
+  ],
+  "torques": [
+    {
+      "componente": "Tuercas de rueda",
+      "valor": "según el fabricante. En ruedas centradas por maza con tuercas M22x1,5, Accuride indica 450 a 500 lb·pie (unos 610 a 680 N·m)",
+      "verificar": true,
+      "dato": "ruedas.pernosRuedaNm"
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "Accuride: buenas prácticas de torque y apriete de ruedas",
+      "url": "https://www.accuridecorp.com/sites/default/files/resources/2025-05/ACC1.009%20Best%20Practice%20for%20Wheel%20Torque%20and%20Clamping.pdf"
+    },
+    {
+      "titulo": "Alcoa Wheels: secuencia de apriete de ruedas",
+      "url": "https://www.alcoawheels.com/australia/en/wp-content/uploads/sites/6/2023/07/Alcoa-Wheels-Torque-Sequence-Factsheet.pdf"
+    },
+    {
+      "titulo": "Heavy Duty Trucking: torque de tuercas de rueda",
+      "url": "https://www.truckinginfo.com/150688/wheel-ends-torque-your-nuts"
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Calza y suelta las tuercas en el suelo",
+      "detalle": [
+        "Calza las ruedas del otro eje.",
+        "Suelta las tuercas media vuelta con la rueda en el suelo, en cruz."
+      ],
+      "estadoEscena": 0
+    },
+    {
+      "titulo": "Levanta el eje y saca las ruedas",
+      "detalle": [
+        "Levanta con gata de camión y pon caballetes.",
+        "Saca las tuercas y luego la rueda exterior y la interior si es dual. Usa carro o barra para no cargarlas a pulso."
+      ],
+      "estadoEscena": 2
+    },
+    {
+      "titulo": "Limpia las caras de contacto",
+      "detalle": [
+        "Limpia con cepillo el óxido y la suciedad de la cara de la maza, el tambor, la rueda y los espárragos.",
+        "Si la rueda tiene mucha pintura en la cara de apoyo (más de 3,5 milésimas de pulgada según Accuride), hay que dejarla a metal."
+      ],
+      "estadoEscena": 4
+    },
+    {
+      "titulo": "Lubrica como pide el fabricante",
+      "detalle": [
+        "En ruedas centradas por maza con tuercas de flange, Accuride indica dos o tres gotas de aceite SAE 30 en los dos últimos hilos de cada espárrago y una gota entre el cuerpo de la tuerca y su flange.",
+        "No lubriques las caras de apoyo de la rueda contra la maza."
+      ],
+      "estadoEscena": 5
+    },
+    {
+      "titulo": "Monta la rueda y apriete a mano",
+      "detalle": [
+        "Pon una de las guías de centrado de la maza a las 12 en punto y monta la rueda.",
+        "Apreta todas las tuercas a mano hasta que asienten."
+      ],
+      "estadoEscena": 6
+    },
+    {
+      "titulo": "Apriete en estrella, en dos pasadas",
+      "detalle": [
+        "Da una primera pasada suave en cruz o estrella, y luego la pasada final al torque del fabricante, en el mismo orden.",
+        "No uses la llave de impacto para el apriete final."
+      ],
+      "torque": {
+        "componente": "Tuercas de rueda",
+        "valor": "según el fabricante",
+        "verificar": true,
+        "dato": "ruedas.pernosRuedaNm"
+      },
+      "estadoEscena": 7
+    },
+    {
+      "titulo": "Baja y verifica el torque",
+      "detalle": [
+        "Baja el camión y verifica cada tuerca con la llave de torque."
+      ],
+      "estadoEscena": 8
+    },
+    {
+      "titulo": "Reaprieta después de los primeros kilómetros",
+      "detalle": [
+        "Vuelve a verificar el torque entre los primeros 5 y 160 km, según la recomendación del fabricante de la rueda.",
+        "Anota en la orden de trabajo cuándo se reapretó."
+      ],
+      "advertencia": "Una rueda que pierde apriete en ruta se suelta sin aviso. El reapriete no es opcional.",
+      "estadoEscena": 9
+    }
+  ]
+}

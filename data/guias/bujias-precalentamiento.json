@@ -161,5 +161,9 @@
       },
       "nota": "Motor de 5 cilindros: son 5 bujías. La del extremo trasero suele ser la de acceso más difícil."
     }
+  ],
+  "para": [
+    "auto",
+    "liviano"
   ]
 }

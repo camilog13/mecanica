@@ -124,5 +124,11 @@
       },
       "nota": "Caja automática: el motor de partida puede ser distinto al de la versión mecánica (otra posición o largo). Compra con el VIN."
     }
+  ],
+  "para": [
+    "auto",
+    "liviano",
+    "mediano",
+    "pesado"
   ]
 }

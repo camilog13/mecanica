@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import { Link, useNavigate } from 'react-router';
+import { Link, useNavigate, useSearchParams } from 'react-router';
 import { COMBUSTIBLE, rangoAnios, useApi } from '../api';
 import { cajasDe, type Vehiculo } from '../tipos';
 
@@ -21,7 +21,11 @@ function filtrar(lista: Vehiculo[], texto: string) {
 }
 
 export default function Inicio() {
-  const { datos: vehiculos = [], cargando, error } = useApi<Vehiculo[]>('/vehiculos');
+  const { datos: todos = [], cargando, error } = useApi<Vehiculo[]>('/vehiculos');
+  const [q, setQ] = useSearchParams();
+  const camiones = q.get('tipo') === 'camion';
+  const vehiculos = useMemo(() => todos.filter((v) => (v.tipo === 'camion') === camiones), [todos, camiones]);
+  const palabra = camiones ? 'camión' : 'auto';
   const [marca, setMarca] = useState('');
   const [vid, setVid] = useState('');
   const [anio, setAnio] = useState('');
@@ -38,7 +42,7 @@ export default function Inicio() {
     ? Array.from({ length: (elegido.anios[1] ?? new Date().getFullYear()) - elegido.anios[0] + 1 }, (_, i) => elegido.anios[0] + i).reverse()
     : [];
   const recientes = (JSON.parse(localStorage.getItem(CLAVE_RECIENTES) ?? '[]') as string[])
-    .map((id) => vehiculos.find((v) => v.id === id)).filter((v): v is Vehiculo => !!v);
+    .map((id) => todos.find((v) => v.id === id)).filter((v): v is Vehiculo => !!v);
   const resultados = filtrar(vehiculos, busca);
 
   const ir = () => {
@@ -56,8 +60,18 @@ export default function Inicio() {
     <div className="inicio">
       <section className="portada" aria-labelledby="portada-titulo">
         <div className="portada__marco">
-          <h1 id="portada-titulo" className="portada__titulo">¿En qué auto vas a trabajar?</h1>
-          <p className="portada__intro">Elige el vehículo y te mostramos las guías paso a paso que corresponden a su motor.</p>
+          <div className="tipo-vehiculo" role="radiogroup" aria-label="Tipo de vehículo">
+            {[{ v: false, t: 'Autos y camionetas' }, { v: true, t: 'Camiones' }].map((o) => (
+              <button key={o.t} type="button" role="radio" aria-checked={camiones === o.v} className="tipo-vehiculo__op"
+                onClick={() => { setQ((p) => { if (o.v) p.set('tipo', 'camion'); else p.delete('tipo'); return p; }, { replace: true }); setMarca(''); setVid(''); setAnio(''); setMotor(''); setCaja(''); }}>
+                {o.t}
+              </button>
+            ))}
+          </div>
+          <h1 id="portada-titulo" className="portada__titulo">¿En qué {palabra} vas a trabajar?</h1>
+          <p className="portada__intro">{camiones
+            ? 'Camiones livianos, medianos y pesados: frenos de aire, ruedas de 10 pernos, sistemas de 24 V y engrase de chasis.'
+            : 'Elige el vehículo y te mostramos las guías paso a paso que corresponden a su motor.'}</p>
           {error && <p className="alerta">No se pudo cargar el catálogo. Revisa la conexión y vuelve a intentar.</p>}
           <form className="selector" aria-busy={cargando} onSubmit={(e) => { e.preventDefault(); ir(); }}>
             <Campo n={1} etiqueta="Marca" valor={marca} vacio="Elige la marca"
@@ -72,7 +86,7 @@ export default function Inicio() {
               opciones={(elegido?.motores ?? []).map((m) => ({ valor: m.id, texto: `${m.nombre}, ${COMBUSTIBLE[m.combustible].toLowerCase()}` }))} />
             <Campo n={5} etiqueta="Caja" valor={caja} vacio="Elige la caja" bloqueado={!elegido ? 'Primero el modelo' : ''} onCambio={setCaja}
               opciones={cajasDe(elegido, motor || null).map((c) => ({ valor: c.id, texto: c.nombre }))} />
-            <button className="boton boton--grande selector__ir" disabled={!elegido}>Ver guías de este auto</button>
+            <button className="boton boton--grande selector__ir" disabled={!elegido}>Ver guías de este {palabra}</button>
             {!elegido && <p className="selector__ayuda">Con marca y modelo basta para empezar. Año, motor y caja afinan los pasos y los datos.</p>}
           </form>
         </div>
@@ -100,7 +114,7 @@ export default function Inicio() {
           <h2 id="catalogo-titulo" className="bloque__titulo">Catálogo <span className="bloque__cuenta">{vehiculos.length} modelos de {marcas.length} marcas</span></h2>
           <label className="buscador">
             <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" strokeWidth="2.2" /><path d="m15.5 15.5 5 5" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" /></svg>
-            <input type="search" placeholder="Hilux, Corolla 1.8, diésel…" value={busca} onChange={(e) => setBusca(e.target.value)} aria-label="Buscar por marca, modelo, motor o combustible" />
+            <input type="search" placeholder={camiones ? 'FH, Actros, NPR, Cummins…' : 'Hilux, Corolla 1.8, diésel…'} value={busca} onChange={(e) => setBusca(e.target.value)} aria-label="Buscar por marca, modelo, motor o combustible" />
           </label>
         </div>
         {busca && resultados.length === 0 && <p className="vacio">Ningún modelo coincide con “{busca}”. Prueba solo con la marca o el modelo.</p>}

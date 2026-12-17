@@ -1,0 +1,149 @@
+{
+  "estado": "revision",
+  "aplicaA": "todos",
+  "para": [
+    "mediano",
+    "pesado"
+  ],
+  "id": "ajuste-frenos-aire",
+  "titulo": "Revisión y ajuste de frenos de aire",
+  "sistema": "frenos",
+  "pieza": "Ajuste de frenos de aire",
+  "escena": "freno-aire",
+  "dificultad": 2,
+  "tiempoMin": 60,
+  "excluyeSi": [
+    {
+      "si": {
+        "vehiculo": {
+          "frenos": "hidraulico"
+        }
+      },
+      "motivo": "Este camión tiene frenos hidráulicos: no tiene cámaras de aire ni ajustadores de holgura. Usa las guías de pastillas, discos y balatas."
+    }
+  ],
+  "resumen": "En un freno de aire con leva S, la cámara empuja un vástago que mueve el ajustador de holgura (chicharra) y gira la leva que abre las balatas contra el tambor. Si la carrera del vástago es muy larga, el freno pierde fuerza aunque las balatas estén buenas. Medir la carrera es la forma correcta de saber si un freno está bien ajustado.",
+  "cuandoCambiar": [
+    "En cada mantención preventiva y antes de viajes largos.",
+    "El camión frena desparejo o tira hacia un lado.",
+    "Se nota un freno más caliente que los demás después de bajar una cuesta.",
+    "Revisión técnica o control en ruta con observación de frenos."
+  ],
+  "herramientas": [
+    "Cuñas para las ruedas",
+    "Regla o calibrador de carrera de vástago",
+    "Tiza o marcador",
+    "Llave del perno de ajuste del ajustador (normalmente 9/16\" o 14 mm)",
+    "Ayudante para pisar el pedal"
+  ],
+  "repuestos": [
+    "Ninguno para la revisión. Si el ajustador automático no mantiene la carrera, se reemplaza (no se ajusta a mano para disimular la falla)."
+  ],
+  "seguridad": [
+    "Calza las ruedas antes de soltar el freno de estacionamiento.",
+    "Nunca te metas bajo el camión con el motor en marcha.",
+    "No desarmes una cámara con resorte de estacionamiento: el resorte interno tiene una fuerza enorme. Si hay que cambiarla, se enjaula el resorte con su perno y se cambia completa."
+  ],
+  "torques": [],
+  "fuentes": [
+    {
+      "titulo": "Gobierno de Ontario, manual oficial de frenos de aire: inspección del ajuste",
+      "url": "https://www.ontario.ca/document/official-air-brake-handbook/inspecting-air-brake-adjustment"
+    },
+    {
+      "titulo": "FreightWaves: cómo ajustar correctamente los ajustadores de holgura",
+      "url": "https://www.freightwaves.com/news/how-to-correctly-adjust-slack-adjusters-and-when-its-actually-needed"
+    },
+    {
+      "titulo": "CVSA: carrera del vástago de la cámara de freno",
+      "url": "https://cvsa.org/programs/operation-airbrake/air-brake-chamber-pushrod-stroke/"
+    },
+    {
+      "titulo": "Cummins Meritor: ¿estás haciendo un trabajo de frenos completo?",
+      "url": "https://www.cummins.com/news/2024/08/07/are-you-conducting-complete-brake-job"
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Calza el camión y carga el aire",
+      "detalle": [
+        "Estaciona en plano, calza las ruedas por delante y por detrás y apaga el motor.",
+        "Arranca y deja que los estanques lleguen a 90 a 100 psi (620 a 690 kPa). Luego apaga y suelta el freno de estacionamiento."
+      ],
+      "estadoEscena": 0
+    },
+    {
+      "titulo": "Marca el vástago con el freno suelto",
+      "detalle": [
+        "Pon una marca fina con tiza en el vástago justo donde sale de la cámara, o mide desde un punto del vástago hasta la cara de la cámara.",
+        "Esa es la medida en reposo."
+      ],
+      "estadoEscena": 1
+    },
+    {
+      "titulo": "Aplica el freno a fondo y mide la carrera",
+      "detalle": [
+        "Con los estanques entre 90 y 100 psi, el ayudante pisa el pedal a fondo y lo mantiene.",
+        "Mide desde la cara de la cámara hasta la marca: esa es la carrera aplicada."
+      ],
+      "herramientas": [
+        "Regla o calibrador de carrera"
+      ],
+      "estadoEscena": 2
+    },
+    {
+      "titulo": "Compara con el límite de esa cámara",
+      "detalle": [
+        "El límite depende del tamaño de la cámara (16, 20, 24, 30, 36) y de si es de carrera normal o larga. El tamaño viene marcado en la cámara o en la abrazadera.",
+        "Las cámaras de carrera larga se reconocen por la toma de aire cuadrada y una placa trapezoidal bajo el perno de la abrazadera.",
+        "Como referencia, una cámara tipo 30 normal tiene límite de 2 pulgadas (51 mm) y una tipo 30 de carrera larga, 2,5 pulgadas (64 mm)."
+      ],
+      "advertencia": "Si la carrera pasa el límite, ese freno está fuera de ajuste y el camión no debe salir a ruta.",
+      "estadoEscena": 3
+    },
+    {
+      "titulo": "Ajustador manual: aprieta hasta que las balatas toquen",
+      "detalle": [
+        "Si el ajustador es manual, gira el perno de ajuste en el sentido que acerca las balatas hasta que topen el tambor y sientas resistencia.",
+        "En los ajustadores manuales hay que presionar o soltar el seguro del perno antes de girarlo."
+      ],
+      "herramientas": [
+        "Llave del perno de ajuste"
+      ],
+      "estadoEscena": 4
+    },
+    {
+      "titulo": "Retrocede un cuarto a media vuelta",
+      "detalle": [
+        "Devuelve el perno entre un cuarto y media vuelta para dejar luz entre balatas y tambor.",
+        "Gira la rueda a mano si está levantada: no debe arrastrar."
+      ],
+      "advertencia": "No dejes el ajustador apretado a fondo: el freno queda arrastrando, se calienta y se cristaliza.",
+      "estadoEscena": 5
+    },
+    {
+      "titulo": "Vuelve a medir",
+      "detalle": [
+        "Repite la medición con 90 a 100 psi y el pedal a fondo. La carrera debe quedar bajo el límite y parecida en todas las ruedas de un mismo eje."
+      ],
+      "estadoEscena": 6
+    },
+    {
+      "titulo": "Ajustador automático: busca la causa, no lo ajustes",
+      "detalle": [
+        "Los ajustadores automáticos se ajustan solos al frenar. Si uno queda fuera de ajuste, el problema suele ser la leva S gastada, bujes de la leva sueltos, resortes de retorno débiles, el soporte doblado o una instalación mal hecha.",
+        "Ajustarlo a mano solo esconde la falla por unos días. Revisa la leva, los bujes y el ajustador, y cambia lo que esté malo."
+      ],
+      "consejo": "El ajuste manual de un automático solo corresponde al instalarlo o al cambiar balatas, siguiendo las instrucciones del fabricante del ajustador.",
+      "estadoEscena": 7
+    },
+    {
+      "titulo": "Prueba y registra",
+      "detalle": [
+        "Pon el freno de estacionamiento, saca las cuñas y prueba a baja velocidad que el camión frene derecho.",
+        "Anota la carrera medida en cada rueda en la orden de trabajo."
+      ],
+      "estadoEscena": 13
+    }
+  ]
+}

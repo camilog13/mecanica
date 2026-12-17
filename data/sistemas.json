@@ -12,6 +12,11 @@
       "Cáliper",
       "Cilindro de rueda",
       "Flexibles de freno"
+    ],
+    "piezasCamion": [
+      "Ajuste de frenos de aire",
+      "Balatas de freno de aire",
+      "Secador de aire"
     ]
   },
   {
@@ -29,6 +34,9 @@
       "Empaquetadura de tapa de válvulas",
       "Empaquetadura de culata",
       "Sensor de oxígeno"
+    ],
+    "piezasCamion": [
+      "Aceite de motor diésel de camión"
     ]
   },
   {
@@ -42,6 +50,9 @@
       "Ampolletas de focos",
       "Fusibles y relés",
       "Sensor ABS"
+    ],
+    "piezasCamion": [
+      "Baterías de camión"
     ]
   },
   {
@@ -93,6 +104,11 @@
       "Filtro de combustible",
       "Plumillas",
       "Líquido limpiaparabrisas"
+    ],
+    "piezasCamion": [
+      "Filtro de aire de camión",
+      "Filtros de combustible diésel de camión",
+      "Filtro de AdBlue"
     ]
   },
   {
@@ -104,6 +120,18 @@
       "Rotación de neumáticos",
       "Presión de neumáticos",
       "Pernos de rueda"
+    ],
+    "piezasCamion": [
+      "Ruedas de camión"
+    ]
+  },
+  {
+    "id": "chasis",
+    "nombre": "Chasis y engrase",
+    "icono": "🚚",
+    "piezas": [],
+    "piezasCamion": [
+      "Engrase de chasis"
     ]
   }
 ]

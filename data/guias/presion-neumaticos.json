@@ -93,5 +93,9 @@
       },
       "nota": "Eléctrico: la presión baja afecta directamente la autonomía. Revísala con más frecuencia."
     }
+  ],
+  "para": [
+    "auto",
+    "liviano"
   ]
 }

@@ -1,0 +1,87 @@
+{
+  "estado": "revision",
+  "aplicaA": "todos",
+  "para": [
+    "mediano",
+    "pesado"
+  ],
+  "id": "filtro-adblue",
+  "titulo": "Cambio del filtro de AdBlue (urea)",
+  "sistema": "filtros",
+  "pieza": "Filtro de AdBlue",
+  "escena": "adblue",
+  "dificultad": 2,
+  "tiempoMin": 40,
+  "resumen": "Los camiones con sistema SCR (normalmente Euro 5 y Euro 6) inyectan AdBlue en el escape para bajar las emisiones. El módulo de suministro tiene un filtro que se tapa con cristales de urea e impurezas. Si se tapa, el sistema da falla y el camión puede limitar su potencia.",
+  "cuandoCambiar": [
+    "Según el plan del fabricante (suele ir por kilometraje u horas).",
+    "Códigos de falla de presión o dosificación de AdBlue.",
+    "Después de cargar AdBlue contaminado."
+  ],
+  "herramientas": [
+    "Llave o dado especial para la tapa del filtro del módulo",
+    "Bandeja",
+    "Guantes y gafas",
+    "Escáner para borrar códigos y verificar dosificación"
+  ],
+  "repuestos": [
+    "Filtro de AdBlue con su igualador o compensador (viene en el kit)",
+    "Sello de la tapa"
+  ],
+  "seguridad": [
+    "El AdBlue irrita la piel y los ojos: usa guantes y gafas.",
+    "El AdBlue corroe el cobre, el bronce y el aluminio: limpia lo que se derrame con agua.",
+    "Nunca pongas otro líquido en el estanque de AdBlue."
+  ],
+  "torques": [
+    {
+      "componente": "Tapa del filtro de AdBlue",
+      "valor": "según el fabricante del módulo (es plástica: torque bajo)",
+      "verificar": true
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "Fleet Maintenance: sistemas de postratamiento de escape explicados",
+      "url": "https://www.fleetmaintenance.com/equipment/emissions-and-efficiency/article/20982808/truck-exhaust-and-emission-aftertreatment-systems-explained"
+    },
+    {
+      "titulo": "Overdrive: mantención del postratamiento diésel",
+      "url": "https://www.overdriveonline.com/15736753"
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Ubica el módulo de suministro",
+      "detalle": [
+        "Apaga el motor y espera a que el sistema termine de purgar el AdBlue de las líneas (algunos lo hacen solos al apagar).",
+        "Ubica el módulo de suministro, normalmente junto al estanque de AdBlue."
+      ],
+      "estadoEscena": 7
+    },
+    {
+      "titulo": "Saca la tapa y el filtro",
+      "detalle": [
+        "Limpia la zona, pon la bandeja y suelta la tapa del filtro con la herramienta.",
+        "Saca el igualador y el filtro."
+      ],
+      "estadoEscena": 8
+    },
+    {
+      "titulo": "Monta el filtro nuevo",
+      "detalle": [
+        "Monta el filtro y el igualador nuevos, con el sello nuevo de la tapa.",
+        "Aprieta la tapa al torque del fabricante: es plástica."
+      ],
+      "estadoEscena": 9
+    },
+    {
+      "titulo": "Verifica con escáner",
+      "detalle": [
+        "Arranca, deja que el sistema se cebe y borra los códigos.",
+        "Si el escáner lo permite, haz la prueba de dosificación."
+      ],
+      "estadoEscena": 10
+    }
+  ]
+}

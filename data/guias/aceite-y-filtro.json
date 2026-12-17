@@ -228,5 +228,9 @@
     "motivos": {
       "electrico": "Los vehículos 100 % eléctricos no tienen aceite de motor ni filtro de aceite. Su mantenimiento sigue el plan del fabricante (por ejemplo, aceite del reductor en algunos modelos)."
     }
-  }
+  },
+  "para": [
+    "auto",
+    "liviano"
+  ]
 }

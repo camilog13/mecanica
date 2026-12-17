@@ -3,6 +3,7 @@ import { CARROCERIA, CLASE_CAMION, COMBUSTIBLE, SUSPENSION, TIPO_CAJA, conMotor,
 import TarjetaGuia from '../componentes/TarjetaGuia';
 import FichaMotor from '../componentes/FichaMotor';
 import { cajasDe, type Sistema, type VehiculoConGuias } from '../tipos';
+import { useTitulo } from '../titulo';
 
 export default function PaginaVehiculo() {
   const { vid } = useParams();
@@ -11,6 +12,8 @@ export default function PaginaVehiculo() {
   const cajaQ = q.get('caja');
   const { datos: v, error } = useApi<VehiculoConGuias>(conMotor(`/vehiculos/${vid}`, motorQ, cajaQ));
   const { datos: sistemas = [] } = useApi<Sistema[]>('/sistemas');
+  useTitulo(v ? `${v.marca} ${v.modelo} ${v.generacion ?? ''}: guías de mantención y reparación`.replace(/\s+:/, ':') : null,
+    v ? `Guías paso a paso para ${v.marca} ${v.modelo} (${rangoAnios(v.anios)}): frenos, motor, suspensión, refrigeración y más, adaptadas a su motor y caja.` : undefined);
   if (error) return <div className="vacio"><p>No encontramos ese vehículo.</p><Link className="boton" to="/">Elegir otro vehículo</Link></div>;
   if (!v) return <p className="cargando">Cargando vehículo…</p>;
 

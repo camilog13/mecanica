@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import { Link, useParams, useSearchParams } from 'react-router';
 import SelloEstado from '../componentes/SelloEstado';
+import { useTitulo } from '../titulo';
 import { COMBUSTIBLE, DIFICULTAD, TIPO_CAJA, conMotor, nombreVehiculo, tiempo, useApi } from '../api';
 import FichaMotor from '../componentes/FichaMotor';
 import AprieteCulata from '../componentes/AprieteCulata';
@@ -21,10 +22,12 @@ export default function VisorGuia() {
   if (cajaQ) consulta.set('caja', cajaQ);
   const { datos: g, error } = useApi<Guia>(`/guias/${gid}${consulta.size ? `?${consulta}` : ''}`);
   const { datos: v } = useApi<Vehiculo>(vid ? `/vehiculos/${vid}` : null);
+  useTitulo(g ? (v ? `${g.titulo} en ${nombreVehiculo(v)}${g.motor ? ` ${g.motor.nombre}` : ''}` : g.titulo) : null, g?.resumen);
   const [i, setI] = useState(-1); // -1 = antes de empezar
   const [ciclo, setCiclo] = useState(0);
   const [auto, setAuto] = useState(false);
   const [hechos, setHechos] = useState<Set<number>>(new Set());
+  const [verIgual, setVerIgual] = useState(false);
 
   useEffect(() => { setI(-1); setHechos(new Set()); }, [gid, motorQ, cajaQ]);
 
@@ -86,7 +89,11 @@ export default function VisorGuia() {
       {g.noAplica && (
         <div className="aviso aviso--bloqueo">
           <p>{g.noAplica}</p>
-          {g.alternativa && vid && <Link className="boton" to={conMotor(`/v/${vid}/guia/${g.alternativa.id}`, motorQ, cajaQ)}>Abrir {g.alternativa.titulo.toLowerCase()}</Link>}
+          <div className="aviso__acciones">
+            {g.alternativa && vid && <Link className="boton" to={conMotor(`/v/${vid}/guia/${g.alternativa.id}`, motorQ, cajaQ)}>Abrir {g.alternativa.titulo.toLowerCase()}</Link>}
+            {v && <Link className="boton boton--claro" to={conMotor(`/v/${v.id}`, g.motor?.id, g.caja?.id)}>Ver los trabajos de este vehículo</Link>}
+            {!verIgual && <button type="button" className="enlace" onClick={() => setVerIgual(true)}>Ver la guía de todas formas</button>}
+          </div>
         </div>
       )}
       {g.necesitaMotor && v && (
@@ -116,6 +123,7 @@ export default function VisorGuia() {
         </div>
       )}
 
+      {(!g.noAplica || verIgual) && <>
       <div className="visor__cuerpo">
         <div className="escenario">
           <div className="escenario__lienzo">
@@ -175,6 +183,7 @@ export default function VisorGuia() {
           <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round" /></svg>
         </button>
       </div>
+      </>}
     </div>
   );
 }
@@ -197,7 +206,7 @@ function AntesDeEmpezar({ g }: { g: Guia }) {
     <div className="antes">
       <p className="panel__num">Antes de empezar</p>
       <p className="antes__resumen">{g.resumen}</p>
-      {g.notas?.map((n) => <p key={n} className="nota nota--vehiculo"><b>Para este {g.motor ? 'motor' : 'vehículo'}:</b> {n}</p>)}
+      {g.notas?.map((n) => <p key={n} className="nota nota--vehiculo"><b>En este vehículo:</b> {n}</p>)}
       {g.motor && (
         <details open>
           <summary>Ficha del motor {g.motor.nombre}</summary>

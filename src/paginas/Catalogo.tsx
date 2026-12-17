@@ -2,12 +2,14 @@ import { useState } from 'react';
 import { useApi } from '../api';
 import TarjetaGuia from '../componentes/TarjetaGuia';
 import type { ResumenGuia, Sistema } from '../tipos';
+import { useTitulo } from '../titulo';
 
 const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 
 export default function Catalogo() {
   const { datos: guias = [] } = useApi<ResumenGuia[]>('/guias');
   const { datos: sistemas = [] } = useApi<Sistema[]>('/sistemas');
+  useTitulo('Todas las guías de mecánica', 'Catálogo completo de guías de mecánica paso a paso para autos, camionetas y camiones.');
   const [q, setQ] = useState('');
   const [tipo, setTipo] = useState<'auto' | 'camion'>('auto');
   const esDeTipo = (para?: string[]) => (tipo === 'auto' ? (para ?? ['auto']).includes('auto') : (para ?? ['auto']).some((x) => x !== 'auto'));

@@ -1,8 +1,8 @@
-/* Service worker de Mecánica Paso a Paso.
+/* Service worker de Appriete.
    Páginas: red primero, con respaldo offline. Archivos de /assets: caché primero.
    API: responde desde caché y actualiza en segundo plano. */
-const VERSION = 'v1';
-const CACHE = `paso-a-paso-${VERSION}`;
+const VERSION = 'v2';
+const CACHE = `appriete-${VERSION}`;
 const BASE = ['/', '/manifest.webmanifest', '/favicon.svg', '/iconos/icono-192.png'];
 
 self.addEventListener('install', (e) => {
@@ -12,7 +12,7 @@ self.addEventListener('install', (e) => {
 self.addEventListener('activate', (e) => {
   e.waitUntil(
     caches.keys()
-      .then((ks) => Promise.all(ks.filter((k) => k.startsWith('paso-a-paso-') && k !== CACHE).map((k) => caches.delete(k))))
+      .then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });

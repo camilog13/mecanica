@@ -1,5 +1,5 @@
 /*
- * Paso a Paso: hoja de taller.
+ * Appriete: hoja de taller.
  * Gris galvanizado de fondo, tinta petróleo para el texto, amarillo de seguridad solo para la acción principal
  * y lo que está en curso. Las animaciones viven en "pantallas" oscuras, como el monitor del banco de trabajo.
  * Una sola familia (Archivo variable): ancha y pesada para nombres de vehículos y títulos, normal para leer,
@@ -48,7 +48,10 @@ button, select, input { font: inherit; color: inherit; }
   background: var(--tinta); color: var(--lamina);
 }
 .logo { display: flex; align-items: center; gap: 0.6rem; color: inherit; text-decoration: none; }
-.logo__texto { font-stretch: 125%; font-weight: 850; font-size: 1.05rem; letter-spacing: -0.01em; white-space: nowrap; }
+.logo__texto { font-stretch: 125%; font-weight: 850; font-size: 1.2rem; letter-spacing: -0.01em; white-space: nowrap; }
+.logo__descriptor { color: #8fa1ad; font-stretch: 85%; font-weight: 600; font-size: 0.82rem; padding-left: 0.65rem; border-left: 1px solid #3a4f5c; white-space: nowrap; }
+@media (max-width: 560px) { .logo__descriptor, .nav__metodo { display: none; } }
+@media (max-width: 360px) { .logo__texto { display: none; } }
 .barra__nav { display: flex; align-items: center; gap: 0.25rem; }
 .barra__nav a { color: #b9c6cf; text-decoration: none; font-weight: 600; padding: 0.45rem 0.7rem; border-radius: 8px; }
 .barra__nav a:hover { color: var(--lamina); }
@@ -62,6 +65,8 @@ button, select, input { font: inherit; color: inherit; }
 .instalar--barra { margin-left: 0.4rem; }
 
 /* ---------- Estructura ---------- */
+.app { min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; }
+.app > .contenido { flex: 1 0 auto; width: 100%; }
 .contenido {
   max-width: var(--ancho); margin: 0 auto;
   padding: 0 max(var(--margen), env(safe-area-inset-right)) 3rem max(var(--margen), env(safe-area-inset-left));
@@ -271,6 +276,8 @@ button, select, input { font: inherit; color: inherit; }
 .aviso { background: var(--lamina); border-left: 5px solid var(--azul); padding: 0.9rem 1.1rem; margin-bottom: 1rem; display: grid; gap: 0.7rem; justify-items: start; }
 .aviso p { margin: 0; }
 .aviso--bloqueo { border-left-color: var(--rojo); }
+.aviso__acciones { display: flex; flex-wrap: wrap; gap: 0.6rem 1rem; align-items: center; }
+.enlace { background: none; border: 0; padding: 0.4rem 0; font: inherit; font-weight: 700; color: var(--azul); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 
 .visor__cuerpo { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(320px, 1fr); gap: 1.4rem; align-items: start; }
 .escenario { position: sticky; top: calc(var(--barra-alto) + env(safe-area-inset-top) + 0.8rem); }
@@ -364,7 +371,7 @@ button, select, input { font: inherit; color: inherit; }
 }
 @media (max-width: 640px) {
   :root { font-size: 16px; --barra-alto: 52px; }
-  .logo__texto { display: none; }
+  .logo__texto { font-size: 1.05rem; }
   .solo-ancho { display: none; }
   .barra__nav a { padding: 0.45rem 0.5rem; }
   .fila__enlace { grid-template-columns: 1fr auto; gap: 0.5rem 0.8rem; }
@@ -392,3 +399,40 @@ button, select, input { font: inherit; color: inherit; }
 .apriete__texto { margin: 0; font-size: 0.88rem; line-height: 1.45; }
 .apriete__fuente { margin: 0; font-size: 0.75rem; color: #b9c6cf; }
 .apriete__fuente a { color: inherit; }
+
+/* ---------- Así funciona ---------- */
+.como { margin: 3rem 0 1rem; }
+.como__titulo { font-stretch: 115%; font-weight: 850; font-size: clamp(1.4rem, 2.6vw, 1.9rem); margin-bottom: 1.1rem; }
+.como__pasos { list-style: none; counter-reset: como; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 2rem; }
+.como__pasos li { counter-increment: como; position: relative; padding-top: 3.2rem; border-top: 3px solid var(--tinta); color: var(--tinta-2); }
+.como__pasos li::before { content: counter(como); position: absolute; top: 0.7rem; left: 0; font-stretch: 125%; font-weight: 900; font-size: 1.9rem; line-height: 1; color: var(--amarillo-osc); }
+.como__pasos b { display: block; color: var(--tinta); font-size: 1.08rem; margin-bottom: 0.25rem; }
+.como__mas { margin: 1.2rem 0 0; font-weight: 700; }
+@media (max-width: 760px) { .como__pasos { grid-template-columns: 1fr; gap: 1.4rem; } }
+
+/* ---------- Método ---------- */
+.metodo { max-width: 72ch; padding-top: 2rem; }
+.metodo__entrada { font-size: 1.15rem; color: var(--tinta-2); }
+.metodo section { margin: 2.2rem 0; }
+.metodo h2 { font-stretch: 112%; font-weight: 800; font-size: 1.35rem; margin-bottom: 0.6rem; }
+.metodo__claves { display: grid; gap: 0.9rem; margin: 0; }
+.metodo__claves dt { font-weight: 800; }
+.metodo__claves dd { margin: 0.15rem 0 0; color: var(--tinta-2); }
+
+/* ---------- Pie del sitio ---------- */
+.pie-sitio { background: var(--tinta); color: #b9c6cf; margin-top: 4rem; border-top: 4px solid var(--amarillo); }
+.pie-sitio__dentro {
+  max-width: var(--ancho); margin: 0 auto; display: grid; grid-template-columns: 1.1fr 1fr; gap: 1.6rem 3rem;
+  padding: 2.6rem max(var(--margen), env(safe-area-inset-right)) calc(2rem + env(safe-area-inset-bottom)) max(var(--margen), env(safe-area-inset-left));
+}
+.pie-sitio__marca { display: flex; gap: 0.8rem; align-items: center; }
+.pie-sitio__nombre { margin: 0; color: var(--lamina); font-stretch: 125%; font-weight: 900; font-size: 1.35rem; line-height: 1.1; }
+.pie-sitio__lema { margin: 0.1rem 0 0; font-size: 0.92rem; }
+.pie-sitio__nav { display: flex; flex-wrap: wrap; gap: 0.4rem 1.4rem; align-content: center; justify-content: flex-end; }
+.pie-sitio__nav a { color: var(--lamina); font-weight: 650; text-decoration: none; }
+.pie-sitio__nav a:hover { text-decoration: underline; }
+.pie-sitio__aviso { grid-column: 1 / -1; margin: 0; font-size: 0.88rem; max-width: 80ch; border-top: 1px solid #2f4554; padding-top: 1.2rem; }
+.pie-sitio__legal { grid-column: 1 / -1; margin: 0; font-size: 0.82rem; color: #8fa1ad; }
+@media (max-width: 760px) { .pie-sitio__dentro { grid-template-columns: 1fr; } .pie-sitio__nav { justify-content: flex-start; } }
+.boton--claro { background: transparent; color: var(--tinta); box-shadow: inset 0 0 0 2px var(--tinta); }
+.boton--claro:hover:not(:disabled) { background: var(--lamina); }

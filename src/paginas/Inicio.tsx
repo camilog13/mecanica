@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router';
 import { COMBUSTIBLE, rangoAnios, useApi } from '../api';
 import { cajasDe, type Vehiculo } from '../tipos';
+import { useTitulo } from '../titulo';
 
 const CLAVE_RECIENTES = 'mecanica:recientes';
 export const recordarVehiculo = (id: string) => {
@@ -33,6 +34,7 @@ export default function Inicio() {
   const [caja, setCaja] = useState('');
   const [busca, setBusca] = useState('');
   const ancho = useAncho();
+  useTitulo(camiones ? 'Guías de mecánica para camiones' : null);
   const navegar = useNavigate();
 
   const marcas = useMemo(() => [...new Set(vehiculos.map((v) => v.marca))].sort((a, b) => a.localeCompare(b, 'es')), [vehiculos]);
@@ -109,6 +111,16 @@ export default function Inicio() {
         </section>
       )}
 
+      <section className="como" aria-labelledby="como-titulo">
+        <h2 id="como-titulo" className="como__titulo">Así funciona</h2>
+        <ol className="como__pasos">
+          <li><b>Elige el vehículo.</b> Marca, modelo, motor y caja. Con eso sabemos si lleva correa o cadena, disco o tambor, caja mecánica o automática.</li>
+          <li><b>Elige el trabajo.</b> Solo ves las guías que corresponden a ese vehículo, con los datos de su ficha cuando existen.</li>
+          <li><b>Sigue la animación.</b> Cada paso muestra qué soltar, en qué orden y con qué torque. Puedes avanzar solo o en modo automático.</li>
+        </ol>
+        <p className="como__mas"><Link to="/metodo">Cómo investigamos y revisamos cada guía</Link></p>
+      </section>
+
       <section className="bloque" aria-labelledby="catalogo-titulo">
         <div className="bloque__cabeza">
           <h2 id="catalogo-titulo" className="bloque__titulo">Catálogo <span className="bloque__cuenta">{vehiculos.length} modelos de {marcas.length} marcas</span></h2>
@@ -134,7 +146,6 @@ export default function Inicio() {
           ))}
         </div>
       </section>
-      <p className="pie">Contenido en revisión por mecánicos del equipo. Confirma torques y capacidades en el manual de servicio de cada modelo. Paso a Paso es una herramienta interna del taller.</p>
     </div>
   );
 }

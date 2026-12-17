@@ -1,5 +1,4 @@
 import { Link } from 'react-router';
-import SelloEstado from './SelloEstado';
 import { DIFICULTAD, conMotor, tiempo } from '../api';
 import type { ResumenGuia } from '../tipos';
 
@@ -24,7 +23,6 @@ export default function TarjetaGuia({ g, vid, motor, caja }: { g: ResumenGuia; v
           <span className="fila__titulo">{g.titulo}</span>
           <span className="fila__sellos">
             {g.adaptada && <span className="sello sello--adaptada">Adaptada a este vehículo</span>}
-            <SelloEstado estado={g.estado} />
           </span>
         </div>
         <dl className="fila__datos">

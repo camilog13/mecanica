@@ -5,3 +5,4 @@ dist/
 .env.*
 .DS_Store
 dist-app/
+!.env.example

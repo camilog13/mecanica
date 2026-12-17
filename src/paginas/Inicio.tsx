@@ -3,9 +3,11 @@ import { Link, useNavigate, useSearchParams } from 'react-router';
 import { COMBUSTIBLE, rangoAnios, useApi } from '../api';
 import { cajasDe, type Vehiculo } from '../tipos';
 import { useTitulo } from '../titulo';
+import { ajustes } from '../ajustes';
 
 const CLAVE_RECIENTES = 'mecanica:recientes';
 export const recordarVehiculo = (id: string) => {
+  if (!ajustes().recordarVehiculo) return;
   const prev: string[] = JSON.parse(localStorage.getItem(CLAVE_RECIENTES) ?? '[]');
   localStorage.setItem(CLAVE_RECIENTES, JSON.stringify([id, ...prev.filter((x) => x !== id)].slice(0, 6)));
 };

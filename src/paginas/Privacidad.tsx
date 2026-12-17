@@ -9,30 +9,35 @@ export default function Privacidad() {
       <header className="metodo__cabeza">
         <h1 className="titulo-pagina">Política de privacidad</h1>
         <p className="metodo__entrada">
-          {MARCA.nombre} es una herramienta de consulta para el taller. No te pide crear una cuenta y no guarda información personal tuya.
+          {MARCA.nombre} pide solo los datos necesarios para tu cuenta y tu plan. No mostramos publicidad ni vendemos datos.
         </p>
       </header>
 
       <section>
-        <h2>Qué datos usamos</h2>
+        <h2>Qué datos guardamos</h2>
+        <ul>
+          <li><b>Cuenta:</b> tu nombre, tu correo y tu contraseña cifrada, para que puedas iniciar sesión.</li>
+          <li><b>Plan:</b> los vehículos que usaste cada mes en el plan gratis y si tienes una suscripción activa, con su fecha de renovación.</li>
+          <li><b>En tu equipo:</b> tus ajustes y los vehículos vistos hace poco. Esto no sale de tu teléfono y lo puedes borrar desde la app.</li>
+        </ul>
         <p>
-          La app trae adentro las guías, los vehículos y las fichas técnicas. El vehículo, motor y caja que eliges se usan solo en tu teléfono para mostrarte
-          los pasos que corresponden, y no se envían a ningún servidor.
-        </p>
-        <p>
-          En la versión web, el servidor que entrega las páginas registra datos técnicos habituales, como la dirección IP y la página visitada, para mantener
-          el servicio funcionando y detectar fallas. No los usamos para publicidad ni los vendemos.
+          En la versión web, el servidor registra datos técnicos habituales, como la dirección IP y la página visitada, para mantener el servicio y detectar fallas.
         </p>
       </section>
 
       <section>
-        <h2>Qué no hacemos</h2>
+        <h2>Quién nos ayuda a tratarlos</h2>
         <ul>
-          <li>No pedimos nombre, correo, teléfono ni ubicación.</li>
-          <li>No usamos la cámara, el micrófono ni tus contactos.</li>
-          <li>No mostramos publicidad ni compartimos datos con terceros para fines comerciales.</li>
-          <li>No usamos herramientas de seguimiento entre apps o sitios.</li>
+          <li><b>Supabase</b> guarda las cuentas y el estado del plan.</li>
+          <li><b>RevenueCat</b> recibe la confirmación de compra de la tienda y nos avisa si la suscripción está activa. No recibe datos de tu tarjeta.</li>
+          <li><b>Apple y Google</b> procesan el pago de la suscripción con sus propias políticas.</li>
         </ul>
+        <p>No usamos herramientas de seguimiento entre apps o sitios, ni compartimos datos con fines publicitarios. No usamos la cámara, el micrófono, los contactos ni tu ubicación.</p>
+      </section>
+
+      <section>
+        <h2>Tus derechos</h2>
+        <p>Puedes ver y corregir tus datos en Cuenta, y eliminar tu cuenta con todos sus datos desde la misma pantalla. El borrado es inmediato y definitivo.</p>
       </section>
 
       <section>

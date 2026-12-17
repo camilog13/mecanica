@@ -7,9 +7,10 @@ import { COMBUSTIBLE, DIFICULTAD, TIPO_CAJA, conMotor, nombreVehiculo, tiempo, u
 import FichaMotor from '../componentes/FichaMotor';
 import AprieteCulata from '../componentes/AprieteCulata';
 import { ESCENAS } from '../escenas';
+import { conLbPie, useAjustes } from '../ajustes';
+import AccesoVehiculo from '../componentes/AccesoVehiculo';
 import { cajasDe, type Guia, type Torque, type Vehiculo } from '../tipos';
 
-const AUTO_MS = 9000;
 
 export default function VisorGuia() {
   const { gid, vid } = useParams();
@@ -28,6 +29,8 @@ export default function VisorGuia() {
   const [auto, setAuto] = useState(false);
   const [hechos, setHechos] = useState<Set<number>>(new Set());
   const [verIgual, setVerIgual] = useState(false);
+  const { segundosAuto } = useAjustes();
+  const AUTO_MS = segundosAuto * 1000;
 
   useEffect(() => { setI(-1); setHechos(new Set()); }, [gid, motorQ, cajaQ]);
 
@@ -62,7 +65,7 @@ export default function VisorGuia() {
     if (i >= total - 1) { setAuto(false); return; }
     const t = setTimeout(() => ir(i + 1), AUTO_MS);
     return () => clearTimeout(t);
-  }, [auto, i, total, ir]);
+  }, [auto, i, total, ir, AUTO_MS]);
 
   if (error) return <p className="alerta">{error}. <Link to="/">Volver</Link></p>;
   if (!g) return <p className="cargando">Cargando guía…</p>;
@@ -123,7 +126,7 @@ export default function VisorGuia() {
         </div>
       )}
 
-      {(!g.noAplica || verIgual) && <>
+      {(!g.noAplica || verIgual) && <AccesoVehiculo vid={vid} nombre={v ? `${nombreVehiculo(v)}` : undefined}>
       <div className="visor__cuerpo">
         <div className="escenario">
           <div className="escenario__lienzo">
@@ -175,7 +178,7 @@ export default function VisorGuia() {
         <button className="mando__atras" onClick={() => ir(i - 1)} disabled={i < 0} aria-label="Paso anterior">
           <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" /></svg>
         </button>
-        <button className={`mando__auto ${auto ? 'activo' : ''}`} onClick={() => { setAuto(!auto); if (!auto && i < 0) ir(0); }} aria-pressed={auto} title="Avanza solo cada 9 segundos">
+        <button className={`mando__auto ${auto ? 'activo' : ''}`} onClick={() => { setAuto(!auto); if (!auto && i < 0) ir(0); }} aria-pressed={auto} title={`Avanza solo cada ${segundosAuto} segundos`}>
           {auto ? 'Pausar' : 'Automático'}
         </button>
         <button className="mando__sigue" onClick={() => ir(i + 1)} disabled={i >= total - 1}>
@@ -183,17 +186,18 @@ export default function VisorGuia() {
           <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round" /></svg>
         </button>
       </div>
-      </>}
+      </AccesoVehiculo>}
     </div>
   );
 }
 
 function CajaTorque({ t }: { t: Torque }) {
+  const { torque } = useAjustes();
   return (
     <div className="torque">
       <div>
         <span className="torque__comp">{t.componente}</span>
-        <strong className="torque__valor">{t.valor}</strong>
+        <strong className="torque__valor">{torque === 'ambos' ? conLbPie(t.valor) : t.valor}</strong>
         {t.verificar && <span className="torque__aviso">Valor típico. Confírmalo en el manual de servicio de este modelo.</span>}
         {t.delVehiculo && <span className="torque__aviso">Dato del manual de este vehículo (fuente en la ficha técnica).</span>}
       </div>

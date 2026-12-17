@@ -4,6 +4,10 @@ import TarjetaGuia from '../componentes/TarjetaGuia';
 import FichaMotor from '../componentes/FichaMotor';
 import { cajasDe, type Sistema, type VehiculoConGuias } from '../tipos';
 import { useTitulo } from '../titulo';
+import { useEffect } from 'react';
+import { anotarReciente } from '../recientes';
+import { useCuenta } from '../cuenta/contexto';
+import { PLAN } from '../cuenta/config';
 
 export default function PaginaVehiculo() {
   const { vid } = useParams();
@@ -14,6 +18,9 @@ export default function PaginaVehiculo() {
   const { datos: sistemas = [] } = useApi<Sistema[]>('/sistemas');
   useTitulo(v ? `${v.marca} ${v.modelo} ${v.generacion ?? ''}: guías de mantención y reparación`.replace(/\s+:/, ':') : null,
     v ? `Guías paso a paso para ${v.marca} ${v.modelo} (${rangoAnios(v.anios)}): frenos, motor, suspensión, refrigeración y más, adaptadas a su motor y caja.` : undefined);
+  useEffect(() => {
+    if (v) anotarReciente({ vid: v.id, nombre: `${v.marca} ${v.modelo}${v.generacion ? ` ${v.generacion}` : ''}`, motor: v.motorElegido, caja: v.cajaElegida });
+  }, [v]);
   if (error) return <div className="vacio"><p>No encontramos ese vehículo.</p><Link className="boton" to="/">Elegir otro vehículo</Link></div>;
   if (!v) return <p className="cargando">Cargando vehículo…</p>;
 
@@ -56,6 +63,7 @@ export default function PaginaVehiculo() {
         </ul>
         <Link to="/" className="placa__cambiar">Cambiar vehículo</Link>
       </header>
+      <EstadoAcceso vid={v.id} />
 
       <section className={`motor ${!motor ? 'motor--pendiente' : ''}`} aria-labelledby="motor-titulo">
         <h2 id="motor-titulo" className="motor__titulo">{motor ? 'Motor' : 'Elige el motor para ver pasos, repuestos y capacidades exactos'}</h2>
@@ -101,4 +109,15 @@ export default function PaginaVehiculo() {
       ))}
     </div>
   );
+}
+
+/** Le dice al usuario si este vehículo ya está incluido en su mes o si abrir una guía gastará un cupo. */
+function EstadoAcceso({ vid }: { vid: string }) {
+  const { listo, usuario, plan, tieneAcceso, quedan } = useCuenta();
+  if (!listo) return null;
+  if (!usuario) return <p className="franja">Las guías completas son gratis para {PLAN.limiteGratis} vehículos al mes. <Link to="/registro">Crea tu cuenta</Link></p>;
+  if (plan?.pro) return null;
+  if (tieneAcceso(vid)) return <p className="franja franja--ok">Este vehículo ya está incluido en tu mes. Puedes abrir todas sus guías.</p>;
+  if (quedan > 0) return <p className="franja">Al abrir una guía, este vehículo usará 1 de tus {quedan} vehículos gratis que quedan este mes.</p>;
+  return <p className="franja franja--tope">Ya usaste tus vehículos gratis de este mes. <Link to="/planes">Ver {PLAN.nombrePro}</Link></p>;
 }

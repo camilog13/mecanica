@@ -1,4 +1,5 @@
 import type { Etapa, Motor } from '../tipos';
+import { conLbPie, useAjustes } from '../ajustes';
 
 /** Arco que dibuja cuántos grados se gira el perno en una etapa angular. */
 function Arco({ grados }: { grados: string }) {
@@ -15,7 +16,8 @@ function Arco({ grados }: { grados: string }) {
 }
 
 function TextoEtapa({ e }: { e: Etapa }) {
-  if (e.tipo === 'torque') return <><strong>{e.nm} N·m</strong><span>con llave de torque</span></>;
+  const { torque } = useAjustes();
+  if (e.tipo === 'torque') return <><strong>{torque === 'ambos' ? conLbPie(`${e.nm} N·m`) : `${e.nm} N·m`}</strong><span>con llave de torque</span></>;
   if (e.tipo === 'angulo') return <><strong>+{e.grados}°</strong><span>con goniómetro, giro continuo</span></>;
   return <><strong>Soltar a 0</strong><span>todos, en orden inverso</span></>;
 }
